@@ -3,13 +3,13 @@
 :root{color-scheme:dark;--gold:#edbc72;--line:#70543c;--panel:#302720;--muted:#c4a88b;--green:#a5bf80}*{box-sizing:border-box}body{margin:0;background:#211c19;color:#f3dfbd;font:13px ui-monospace,monospace;overscroll-behavior:none}main{max-width:510px;margin:auto;padding:8px 8px max(8px,env(safe-area-inset-bottom))}h1,h2,h3,p{margin:0}h1{color:var(--gold);font-size:20px}h2{color:var(--gold);font-size:16px}h3{color:var(--gold);font-size:13px}p,small{color:var(--muted);line-height:1.4}small{font-size:10px}header,.row{display:flex;align-items:center;justify-content:space-between;gap:6px}header{border-bottom:2px solid var(--line);padding-bottom:6px;margin-bottom:6px}button{font:inherit;color:inherit;background:#423228;border:1px solid var(--line);border-radius:4px;min-height:43px;padding:6px;touch-action:manipulation;cursor:pointer}button:disabled{opacity:.4}button.on,button.primary{background:#715033;border-color:#d3a365;color:#ffdf9d}button:focus-visible{outline:2px solid var(--gold)}.panel{padding:9px;border:1px solid var(--line);border-radius:4px;background:var(--panel);margin:7px 0}.panel h3{margin-bottom:6px}.tabs{display:flex;gap:5px}.tabs button{flex:1}.shop{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 0;border-bottom:1px solid #4e3d30}.shop:last-child{border:0}.shop b,.shop small{display:block}.shop button{min-width:80px}.chips{display:flex;flex-wrap:wrap;gap:4px;margin:8px 0}.chip{background:#493629;border:1px solid var(--line);padding:5px;color:var(--gold);font-size:11px}.route{display:block;text-align:left;width:100%;margin:5px 0}.route small{display:block}.wide{width:100%}.note{color:var(--gold);font-size:11px;margin:6px 0;min-height:15px}.money{font-size:19px;color:var(--gold)}[hidden]{display:none!important}.stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px}.stat{background:var(--panel);border:1px solid var(--line);padding:4px;min-width:0}.stat small,.stat b{display:block;white-space:nowrap;overflow:hidden}.stat b{font-size:15px}.field{position:relative;display:flex;justify-content:center;background:#171715;border:1px solid var(--line);height:clamp(185px,calc(100dvh - 318px),530px);margin:5px 0;overflow:hidden}canvas{height:100%;width:auto;max-width:100%;object-fit:contain;image-rendering:pixelated;touch-action:none}.cards{display:grid;gap:3px;margin:5px 0}.car{min-width:0;padding:4px;text-align:left;font-size:10px;min-height:42px}.car b{display:block;overflow:hidden;white-space:nowrap}.hp{background:#713c34;height:5px;margin:4px 0}.hp i{display:block;height:100%;background:var(--green)}.actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.actions button{font-size:11px;min-height:40px;text-align:left}.actions small{display:block;font-size:9px}.detail{min-height:19px;font-size:11px;margin:4px 0}.detail b{color:var(--gold)}.overlay{position:absolute;inset:0;display:grid;place-items:center;background:#17120fc7;padding:12px}.dialog{background:#30251f;border:2px solid #c79860;padding:12px;max-width:270px;text-align:center}.dialog p{margin:8px 0}.dialog button{width:100%;margin-top:4px}.stars{color:var(--gold);font-size:29px;letter-spacing:4px}.report{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0}.report div{background:#44342a;padding:8px}.report b{display:block;font-size:19px;color:var(--gold)}.check{display:flex;gap:8px;align-items:center;margin:8px 0}.check input{width:20px;height:20px;accent-color:var(--gold)}.mini{min-height:29px;font-size:10px}.foot{margin:8px 0;font-size:10px}@media(max-height:650px){.field{height:clamp(165px,calc(100dvh - 285px),350px)}.actions button{min-height:35px}.car{min-height:36px}}
 
 :root{--gold:#f1cb80;--line:#8e6b3f;--panel:#30231c;--muted:#cdb18b}body{background:radial-gradient(ellipse at 50% 5%,#493426 0,#211b18 55%,#151410 100%);font-family:ui-monospace,Consolas,monospace}main{max-width:540px}header{border-image:linear-gradient(90deg,#51432c,#ddb576,#51432c) 1}h1{letter-spacing:1px;text-shadow:2px 2px #150d09,0 0 14px #f3bc6a33}h2,h3{letter-spacing:.4px}.panel,.dialog{position:relative;background:repeating-linear-gradient(0deg,#5b35192a 0px,#5b35192a 1px,#38251b00 2px,#38251b00 4px),linear-gradient(120deg,#432b1b,#30251f 50%,#38251b);border:2px solid #89693d;box-shadow:inset 0 0 0 2px #251a13,0 3px 0 #100e0a}.panel:before,.panel:after{content:"";position:absolute;top:2px;width:7px;height:7px;background:#bc9454;box-shadow:inset 1px 1px #f9d99d;pointer-events:none}.panel:before{left:2px}.panel:after{right:2px}button{background:linear-gradient(#5c412b,#38271e);border-color:#927149;box-shadow:inset 0 1px #b48d5a55,0 2px #16110d;border-radius:3px}button.primary{background:linear-gradient(#87603b,#684124);color:#fff0c4;border-color:#e3b978}button.on{background:linear-gradient(#795936,#543a28);box-shadow:inset 0 0 0 1px #d7ac65}.field{border:3px ridge #ac854a;background:#29231b;height:clamp(180px,calc(100dvh - 342px),560px)}.stats .stat{background:linear-gradient(#382b21,#251c17);border-color:#87643c}.stat b{color:#f5d797}.cards{grid-template-columns:repeat(3,minmax(0,1fr))}.car{min-height:43px}.hp{height:6px;border:1px solid #201914}.car small{font-size:9px}.weaponbar{margin-top:5px}#crewSources{margin:5px 0;font-size:10px;gap:4px}#crewSources label{flex:1;min-width:0}#crewSources select{display:block;width:100%;height:32px;color:#efdcba;background:#33261e;border:1px solid #927149;font:11px monospace}.weaponbar #meter{flex:1;font-size:10px;color:#d4c097;text-align:center}.shop{padding:9px 0}.shop button{font-size:11px}.trainrow{display:flex;gap:4px;overflow-x:auto;padding:4px 0}.trainrow button{flex:1;min-width:70px;font-size:10px;padding:4px}.trainrow canvas{width:50px;height:54px;margin:auto;display:block;image-rendering:pixelated}.shopgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:4px}.shopgrid button{font-size:11px;text-align:left}.shopgrid small{display:block}.depotTools{display:flex;gap:4px;margin:6px 0}.depotTools button{flex:1;font-size:11px}.label{color:#f1cb80;font-size:12px}.muted{color:#b59b7b}.foot{font-size:10px}@media(max-height:650px){.field{height:clamp(150px,calc(100dvh - 300px),360px)}.actions button,.car{min-height:34px}.weaponbar button{min-height:28px}}@media(min-width:720px){main{max-width:620px}.field{height:560px}}
-</style></head><body><main>
+.trainrow{background:repeating-linear-gradient(0deg,#2f302a 0px,#2f302a 5px,#3a3b33 5px,#3a3b33 7px);border:1px solid #735b3c;padding:7px 3px 5px;box-shadow:inset 0 0 12px #151713}.trainrow button{background:linear-gradient(#33382f,#24251f);border:1px solid #6f6348;min-width:72px}.trainrow button.on{border-color:#f1c376;background:linear-gradient(#5c5135,#34372a);box-shadow:inset 0 0 0 1px #b49151}.trainrow canvas{width:38px;height:50px;image-rendering:pixelated}.panel{border-color:#a18144;box-shadow:inset 0 0 0 2px #26190e,inset 0 0 0 3px #684621,0 3px 0 #100e0a}.panel:before,.panel:after{width:8px;height:8px;background:#d1a64e;box-shadow:inset 1px 1px #ffe4a1}.panel h3{color:#f7d47d;text-shadow:1px 1px #24150d}.field{border:3px ridge #b18b46}h1{color:#f6d185}.shop b{color:#e7c992}</style></head><body><main>
 <section id="depot"><header><div><small>AMERICAN WEST · 1885</small><h1>TUMBLEWEED EXPRESS</h1><small>RAILROAD COMMAND · PIXEL EDITION</small></div><div><small>FUNDS</small><div class="money" id="cash"></div></div></header><div class="panel"><h2>Company Warehouse</h2><p>Dirigibaus rules the sky. Restore the railway and deliver freight to isolated settlements. Begin with a cannon-equipped caboose and one engineer. Ship Out opens the first route; enable Fire Lock in battle to manage crew while shooting.</p><div class="chips" id="train"></div><small id="crew"></small></div><div class="tabs"><button id="equipmentTab" class="on">EQUIPMENT</button><button id="routesTab">SHIP OUT</button><button id="mailTab">MAIL</button></div><div class="panel" id="equipmentPanel"><h3>Outfit the train</h3><div id="shop"></div></div><div class="panel" id="routesPanel" hidden><h3>Route map</h3><div id="routes"></div><label class="check"><input type="checkbox" id="contract">Accept bonus shipping contract</label><p id="brief"></p><button id="depart" class="wide primary">DEPART →</button></div><div class="panel" id="mailPanel" hidden><h3>Recovered telegrams</h3><div id="mail"></div></div><div class="note" id="depotNote"></div><div class="row"><small>Progress saved on this device</small><button id="reset" class="mini">RESET CAMPAIGN</button></div><p class="foot">Unofficial, source-informed browser demake of the 2016 game. Original procedural pixel art; compact prototype campaign.</p></section>
 <section id="battle" hidden><header><div><small>TRAVEL DEFENSE</small><h2 id="title"></h2></div><button id="pause" class="mini">PAUSE</button></header><div class="stats"><div class="stat"><small>ROUTE</small><b id="progress"></b></div><div class="stat"><small>SUPPLIES</small><b id="ammo"></b></div><div class="stat"><small>SALVAGE</small><b id="parts"></b></div><div class="stat"><small>STEAM</small><b id="steam"></b></div><div class="stat"><small>TIME</small><b id="time"></b></div></div><div class="field"><canvas id="canvas" width="512" height="704" aria-label="Vertical train combat; touch to aim and fire"></canvas><div id="overlay" class="overlay" hidden><div class="dialog"><h2>Train command</h2><p>Battle paused. Reassign crew and manage supplies below, or return to combat.</p><button id="resume" class="primary">RESUME</button><button id="abort">ABANDON ROUTE</button></div></div></div><div id="cards" class="cards"></div><div class="detail row"><b id="carName"></b><small id="carInfo"></small></div><div class="actions"><button id="weapon"></button><button id="engineer"></button><button id="marshal"></button><button id="priority"></button><button id="boost"></button><button id="lock"></button></div><div class="row" id="crewSources"><label class="muted">Engineer from <select id="engSource" aria-label="Engineer donor car"></select></label><label class="muted">Marshal from <select id="marSource" aria-label="Marshal donor car"></select></label></div><div class="row weaponbar"><button id="alt" class="mini"></button><span id="meter"></span><button id="combo" class="mini"></button></div><div class="note" id="log" role="status"></div><div class="row"><small id="objective"></small><button id="sound" class="mini">SFX ON</button></div><p class="foot">Drag to fire · Fire lock keeps firing while you command crew · Select a car to change targeting.</p></section>
 <section id="results" hidden><header><h1 id="resultTitle"></h1><small>DISPATCH REPORT</small></header><div class="panel"><div id="stars" class="stars"></div><p id="summary"></p><div id="report" class="report"></div></div><div class="tabs"><button id="replay">REPLAY</button><button id="back" class="primary">WAREHOUSE →</button></div></section></main>
 <script>
 'use strict';
-const $=id=>document.getElementById(id),cv=$('canvas'),g=cv.getContext('2d'),W=256,H=352,X=128;
+const $=id=>document.getElementById(id),cv=$('canvas'),W=256,H=352,X=128;let g=cv.getContext('2d');
 g.imageSmoothingEnabled=false;g.setTransform(2,0,0,2,0,0);
 const clamp=(x,a,b)=>Math.max(a,Math.min(b,x)), rnd=(a,b)=>a+Math.random()*(b-a),dist=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y);
 const ROUTES=[
@@ -40,7 +40,7 @@ function button(parent,label,caption,enabled,action){const b=document.createElem
 function depot(msg=''){
  $('cash').textContent='$'+save.cash;$('train').className='trainrow';$('train').innerHTML='';
  selectedDepot=clamp(selectedDepot,0,save.cars.length-1);
- save.cars.forEach((c,i)=>{const b=button($('train'),carName(c,i).split(' ')[0],'E'+c.eng+' M'+c.mar,true,()=>{selectedDepot=i;depot()});b.classList.toggle('on',i===selectedDepot)});
+ save.cars.forEach((c,i)=>{const b=button($('train'),carName(c,i).split(' ')[0],'E'+c.eng+' M'+c.mar,true,()=>{selectedDepot=i;depot()});b.classList.toggle('on',i===selectedDepot);b.prepend(depotSprite(c))});
  $('crew').textContent=save.cars.length+'/6 cars · '+save.cars.reduce((n,c)=>n+(c.kind==='freight'?200:0),0)+' supplies · select a car above';
  const c=save.cars[selectedDepot],shop=$('shop');shop.innerHTML='';
  function heading(t,sub){const e=document.createElement('div');e.innerHTML='<h3>'+t+'</h3><p class="muted">'+sub+'</p>';shop.append(e)}
@@ -195,27 +195,90 @@ function terrain(){
 }
 function turret(c,w){const x=c.x,y=c.y,a=c.angle,tier=c.tier||1;iron(x-8.5,y-8.5,17,17);brass(x-7,y-7,14,14);iron(x-5.5,y-5.5,11,11);if(w==='tesla'){rect(x-4,y-4,8,8,'#547b7b');rect(x-2,y-2,4,4,'#d1ffec');for(let k=1;k<=3;k++){let bx=x+Math.cos(a)*k*4,by=y+Math.sin(a)*k*4;rect(bx-2,by-2,4,4,k%2?'#9ed8d4':'#465f5d')}}else{for(let j=0;j<Math.min(4,tier===3?4:tier);j++){const off=(j-(Math.min(4,tier===3?4:tier)-1)/2)*2.8,xx=x+Math.cos(a+Math.PI/2)*off,yy=y+Math.sin(a+Math.PI/2)*off;line(xx,yy,xx+Math.cos(a)*17,yy+Math.sin(a)*17,'#222a27',w==='tnt'?6:3.8);line(xx,yy,xx+Math.cos(a)*17,yy+Math.sin(a)*17,'#91948a',w==='tnt'?3:1.5)}if(w==='flame'){brass(x-10,y-5,4,10);brass(x+6,y-5,4,10)}if(w==='tnt'){rect(x-3,y-4,6,8,'#92543b');rect(x-3,y-1,6,1,'#e3b66a')}}
  rivet(x-6,y-6);rivet(x+4,y-6);rivet(x-6,y+4);rivet(x+4,y+4)}
-function drawCar(c){const x=c.x,y=c.y,k=c.kind,w=k==='cab'?s.weapon:c.weapon,col=c.paint?'#607b79':'#a4613b';shadow(x-15,y-20,30,41);
- for(const a of [-15,10])for(const b of [-15,8]){iron(x+a,y+b,5,11);rect(x+a+1,y+b+1,3,2,'#929284');rect(x+a+1,y+b+8,3,1,'#1d2420')}
- rect(x-13,y-20,26,40,'#29251f');rect(x-11.5,y-18.5,23,37,c.hp<=0?'#504039':c.flash?'#f0ce9c':col);rect(x-11,y-18,22,1.5,'#e4b475');rect(x-11,y+16.5,22,1.5,'#513b2b');for(let j=-15;j<18;j+=5){rect(x-11,y+j,2,3,'#69513b');rect(x+9,y+j,2,3,'#d4a969');rivet(x-10.5,y+j+.5);rivet(x+9,y+j+.5)}
- if(c.hp>0){if(k==='engine'){
-  brass(x-10,y-18,20,6);iron(x-8.5,y-12,17,25);for(let j=-7;j<8;j+=1.5)rect(x+j,y-10,1,21,j<-3?'#78847b':j<2?'#56645b':'#394840');
-  brass(x-8,y-7,16,2);brass(x-8,y+3,16,2);iron(x-5,y-14,10,8);rect(x-3.5,y-12.5,7,5,'#212a26');brass(x-9,y+9,18,8);rect(x-6,y+10.5,12,3,'#553b29');rect(x-4,y-23,8,3,'#f5d28a');for(let j=0;j<3;j++){const d=(Math.floor(s.t*12+j*3)%12);rect(x-2-j,y-25-d,4+j,3+j*.5,s.boost?'#e8aa5a':'#a9a69a')}}
- else if(k==='freight'){rect(x-8.5,y-15,17,30,'#60432c');for(let j=-7;j<=7;j+=2)rect(x+j,y-14,1,28,'#ad8350');for(let a of [-7,1])for(let b of [-12,4]){brass(x+a,y+b,6,8);line(x+a+1,y+b+1,x+a+5,y+b+7,'#684731',.8)}if(w!=='none')turret(c,w)}
- else{iron(x-8,y-14,16,28);brass(x-8,y+8,16,5);turret(c,w)}
- if(c.armor){for(let j=0;j<c.armor;j++){rect(x-12+j*.7,y-16,1,32,'#9ba095');rect(x+11-j*.7,y-16,1,32,'#777e74')}}
- if(c.hp/c.max<.55){const q=(Math.floor(s.t*6+c.i)%6);rect(x+4+q*.5,y-13-q,3+q*.5,4+q*.5,'#5d5349aa');if(c.hp/c.max<.2)rect(x+2,y-11,2,4,'#f6a346')}
- }else{for(let j=0;j<4;j++){rect(x-8+j*4,y-14+(j%2)*6,3,20,'#302824');rect(x-7+j*4,y+1,2,5,'#8f4c2e')}line(x-8,y-13,x+8,y+13,'#271d19',2)}
+
+// Original-inspired pixel silhouettes. The original FBX meshes were not present in the MHT snapshots.
+// Steam reference: copper-orange locomotive, charcoal enclosed freight wagons, orange panel braces.
+function pixEllipse(x,y,rx,ry,col){for(let iy=-Math.floor(ry*2);iy<=Math.floor(ry*2);iy++){const d=iy/2,dx=Math.sqrt(Math.max(0,1-d*d/(ry*ry)))*rx;rect(x-Math.floor(dx*2)/2,y+d,Math.floor(dx*4)/2+.5,.5,col)}}
+function panelMetal(x,y,w,h){rect(x,y,w,h,'#202321');rect(x+.5,y+.5,w-1,h-1,'#484a43');rect(x+1,y+1,w-2,.7,'#77796e');rect(x+1,y+2,w-2,h-3,'#55574d');rect(x+1,y+h-1.5,w-2,.5,'#2d302a')}
+function copper(x,y,w,h,paint=false){rect(x,y,w,h,'#3d2922');rect(x+.5,y+.5,w-1,h-1,paint?'#4c7371':'#a95328');rect(x+1,y+1,w-2,1,paint?'#9bb7a7':'#ef9a51');rect(x+1,y+2,w-2,Math.max(.5,h-4),paint?'#5d8581':'#cc7338');rect(x+1,y+h-1.5,w-2,.5,paint?'#37534f':'#783d26')}
+function vents(x,y,w,h){rect(x,y,w,h,'#202722');for(let a=1;a<w-1;a+=2)rect(x+a,y+.5,.6,h-1,'#7d8071')}
+function railChassis(x,y,paint,engine=false){
+ shadow(x-16,y-20,32,42);
+ rect(x-14,y-20,28,40,'#242624');rect(x-12,y-19,24,38,'#3a3d37');
+ for(const side of [-1,1]){const a=x+side*13;
+  for(const b of [-13,9]){rect(a-3,y+b-3,6,10,'#1d211e');rect(a-2,y+b-2,4,8,'#454b43');rect(a-1.5,y+b-1,3,6,'#60655b');rect(a-1,y+b,2,4,'#343832');rect(a-2.5,y+b+1,5,.5,'#838677')}
+  if(engine){rect(a-1.2,y-12,2.4,23,'#252c28');rect(a-.7,y-11,1.4,21,paint?'#6c9390':'#cb743b');}
+  else{rect(a-1.3,y-16,2.6,32,'#32362f');rect(a-.9,y-15,1,30,'#68695d');}
+ }
+}
+function carBody(c,w,t=0,boosting=false,preview=false){
+ const x=c.x,y=c.y,k=c.kind,p=!!c.paint;
+ railChassis(x,y,p,k==='engine');
+ if(c.hp<=0){rect(x-11,y-18,22,36,'#40332e');for(let j=0;j<4;j++){rect(x-9+j*4.5,y-16+j%2*7,3,22,'#252723');rect(x-8+j*4.5,y-2,2,5,'#9c542c')}line(x-10,y-15,x+10,y+15,'#1a201c',2);line(x+10,y-15,x-10,y+15,'#1a201c',2);return}
+ if(k==='engine'){
+  // Large black boiler and copper-orange rings, dark cowcatcher, curved copper cab.
+  for(let i=0;i<6;i++){const wid=6+i*1.8;rect(x-wid,y-23+i*.85,wid*2,1,'#292d29');rect(x-wid,y-22.5+i*.85,wid*2,.5,p?'#68908b':'#c16d38')}
+  pixEllipse(x,y-13,10,6,'#202622');pixEllipse(x,y-13,9,5,p?'#476b67':'#8e4a2b');pixEllipse(x,y-13,7.5,4.5,p?'#7c9e95':'#d88345');
+  rect(x-8.5,y-13,17,19,'#1e2927');
+  for(let j=0;j<15;j++){const xx=x-7.5+j,shade=j<2?'#3c4b45':j<5?'#56625a':j<8?'#46534b':j<12?'#303c37':'#24312d';rect(xx,y-12.5,1,18.5,shade)}
+  for(const yy of [-10,1]){copper(x-9.5,y+yy,19,2,p);rect(x-7,y+yy+.5,12,.5,p?'#b4c4aa':'#f6b77d')}
+  for(const side of [-1,1]){rect(x+side*7-1,y-9,2,13,'#1a2421');rect(x+side*7-.5,y-8,1,12,p?'#75a198':'#d47b3e')}
+  pixEllipse(x,y-8,4.3,4.6,'#202823');pixEllipse(x,y-8,3.5,3.5,p?'#8da89b':'#c2763e');pixEllipse(x,y-8,2.6,2.6,'#121d19');
+  pixEllipse(x,y-1,2.8,2.8,'#1e2721');pixEllipse(x-.5,y-1.4,2,1.8,'#c3894d');
+  copper(x-11,y+7,22,11,p);rect(x-10,y+9,20,6,'#2b312b');rect(x-8,y+9.5,5,4.5,'#808a78');rect(x+3,y+9.5,5,4.5,'#808a78');
+  rect(x-9,y+14.5,18,2,p?'#719990':'#d58145');rect(x-2,y+9,4,6,'#d08a4f');
+  pixEllipse(x,y-18,3.5,2.5,'#262c27');pixEllipse(x,y-18.3,2.5,1.8,'#f2d59a');
+  if(!preview)for(let j=0;j<4;j++){const d=(Math.floor(t*15+j*3)%15),xx=x-1+Math.sin(d*.4)*2;pixEllipse(xx,y-9-d,1.3+d*.16,1+d*.12,boosting?'#cba05f99':'#b9b9a699')}
+ }else if(k==='freight'){
+  // Enclosed steel freight bodies, contrasting braces and segmented roofs rather than exposed crates.
+  panelMetal(x-12,y-18,24,36);
+  for(let a=0;a<3;a++){let yy=y-15+a*10;panelMetal(x-8.5,yy,17,9);rect(x-7.5,yy+1,15,1,'#8b8a7a');rect(x-7.5,yy+2,15,5,a===1?'#5e6257':'#6d7064');rect(x-7.5,yy+7.5,15,.6,'#353a33')}
+  for(const side of [-1,1]){let a=x+side*10;rect(a-1.7,y-15,3.4,30,'#2a2d29');for(let j=-13;j<15;j+=8){line(a-1,y+j+5,a+1,y+j+1,p?'#74a59b':'#b06b3e',.8);line(a+1,y+j+1,a+1.4,y+j+5,p?'#5c837f':'#9c532f',.7)}}
+  copper(x-11,y-17.5,22,1.5,p);copper(x-11,y+16,22,1.5,p);
+  if(w!=='none'){panelMetal(x-9,y-9,18,18);turret(c,w)}
+ }else{
+  // Armored rear platform. Shape is an interpretation; the caboose texture was incomplete.
+  panelMetal(x-12,y-18,24,36);copper(x-11,y-17,22,5,p);copper(x-11,y+12,22,5,p);
+  panelMetal(x-9,y-12,18,24);for(let j=-10;j<=10;j+=4){rect(x-10,y+j,2,2,'#a86d3f');rect(x+8,y+j,2,2,'#a86d3f')}
+  vents(x-7,y+9,14,3);turret(c,w);
+ }
+ if(c.armor){for(let j=0;j<c.armor;j++){rect(x-12+j*.8,y-16,1,32,'#969b8d');rect(x+11-j*.8,y-16,1,32,'#777f72')}}
+ if(c.flash)rect(x-11,y-18,22,36,'#ffe1ae55');
+ if(!preview&&c.hp/c.max<.55){const q=Math.floor(t*7+c.i)%6;pixEllipse(x+4+q*.5,y-13-q,2+q*.4,2+q*.4,'#65594e99');if(c.hp/c.max<.2)rect(x+2,y-11,2,4,'#ffae4a')}
+}
+function drawCar(c){const x=c.x,y=c.y,w=c.kind==='cab'?s.weapon:c.weapon;carBody(c,w,s.t,s.boost||s.boostCombo>0);
  rect(x-18,y-18,2.5,36,'#754637');rect(x-18,y+18-36*c.hp/c.max,2.5,36*c.hp/c.max,c.hp/c.max<.35?'#ed795b':'#b5ce83');
  if(c.capacity){rect(x+16,y-18,1.5,36,'#594331');rect(x+16,y+18-36*c.supplies/c.capacity,1.5,36*c.supplies/c.capacity,'#efc371')}
  if(c.i===s.sel){line(x-20,y-22,x-14,y-22,'#fff2bc');line(x-20,y-22,x-20,y-16,'#fff2bc');line(x+14,y+22,x+20,y+22,'#fff2bc');line(x+20,y+16,x+20,y+22,'#fff2bc')}
  if(c.eng)rect(x+13,y-13,2.5,4,'#b7d67f');if(c.mar)rect(x+13,y-6,2.5,4,'#ebc075');if(c.i<s.cars.length-1){iron(x-2,y+19,4,8);rect(x-1,y+24,2,4,'#262720')}}
+function depotSprite(c){const node=document.createElement('canvas');node.width=76;node.height=100;node.setAttribute('aria-hidden','true');const prev=g;try{g=node.getContext('2d');g.imageSmoothingEnabled=false;g.setTransform(2,0,0,2,0,0);carBody({...c,x:19,y:26,hp:150,max:150,angle:-Math.PI/2,flash:0},c.kind==='cab'?'cannon':c.weapon,0,false,true)}finally{g=prev}return node}
+
+function drawDirigible(e){const x=e.x,y=e.y,b=e.k==='boss',rx=b?28:15,ry=b?18:11;
+ shadow(x-rx,y-ry,rx*2,ry*2);
+ pixEllipse(x,y,rx,ry,'#262b27');pixEllipse(x,y-.5,rx-1,ry-1,'#806042');pixEllipse(x-.5,y-1,rx-2,ry-2,'#ad8454');
+ for(let iy=-ry+3;iy<ry-2;iy+=.5){const a=iy/ry,ww=Math.sqrt(Math.max(0,1-a*a))*(rx-2);rect(x-ww,y+iy,ww*2,.5,a<-.45?'#d4b581':a<-.1?'#c29d69':a<.45?'#ad8454':'#8a613e')}
+ for(const t of [-.62,-.32,0,.32,.62]){const xx=x+rx*t,yy=ry*Math.sqrt(1-t*t)-1;line(xx,y-yy,xx,y+yy,'#72543d',.7);line(xx+.5,y-yy+.6,xx+.5,y+yy-.6,'#d2b07a',.5)}
+ for(const side of [-1,1]){const xx=x+side*(rx-3);iron(xx-2.5,y+2,5,7);rect(xx-1,y+2.5,2,5,'#c7a779');const a=Math.floor(e.age*15)%2;line(xx-3,y+6-a,xx+3,y+6+a,'#d5c8a4',1)}
+ panelMetal(x-rx*.44,y+ry-4,rx*.88,7);for(let j=-rx*.34;j<rx*.34;j+=3)rect(x+j,y+ry-2,1.5,2,'#d1ad65');
+ if(b){copper(x-10,y-3,20,8);panelMetal(x-7,y-2,14,6);for(const a of [-1,1]){iron(x+a*15-3,y+2,6,10);rect(x+a*15-1,y+7,2,6,'#333a34')}rect(x-2,y-.5,4,2,'#ffce83')}
+}
+function drawDrill(e){const x=e.x,y=e.y,dir=e.side<0?1:-1;shadow(x-9,y-11,18,22);
+ // Orange metal palette sampled visually from the intact TEX_DrillcarBase texture; geometry is newly drawn.
+ for(const side of [-1,1]){const a=y+side*8;rect(x-9,a-3.5,18,7,'#1d2521');rect(x-8,a-2.5,16,5,'#3f4940');for(let j=-7;j<8;j+=2)rect(x+j,a-2,1,4,'#6a7160')}
+ rect(x-10,y-7,20,14,'#433020');rect(x-9,y-6,18,12,'#bd710d');rect(x-8,y-5,16,10,'#e29213');rect(x-8,y-5,16,1.5,'#ffbf3d');rect(x-8,y+3,16,1.5,'#ac5c08');
+ for(let j=0;j<10;j++)rect(x-7+(j*7)%14,y-3+(j*3)%6,1,.5,j%2?'#f0a326':'#c7790c');
+ panelMetal(x-5*dir-3,y-3,6,6);rect(x-5*dir-2,y-2,4,2,'#8eaba0');copper(x+dir*4-2,y-4,4,8);
+ const spin=Math.floor(e.age*20)%4;
+ for(let j=0;j<13;j++){const half=Math.max(.5,5.5-j*.4),xx=x+dir*(8+j);rect(xx-.5,y-half,1,half*2,'#343c35');rect(xx-.5,y-half+.5,1,Math.max(.5,half*2-1),((j+spin)%4<2)?'#9da49a':'#6c756d');if((j+spin)%4===0)rect(xx-.5,y-half+.5,.5,Math.max(.5,half),'#c1c6b4')}
+ rect(x+dir*21,y-.5,1,1,'#d7d5ba');
+}
 function drawEnemy(e){const x=e.x,y=e.y,k=e.k;
  if(k==='mail'){shadow(x-8,y-5,16,10);rect(x-8,y-5,16,10,'#f2dfb3');line(x-8,y-5,x,y+1,'#8e5f42');line(x+8,y-5,x,y+1,'#8e5f42');rect(x+3,y-4,3,3,'#a34c3b');return}
  if(k==='generator'){shadow(x-11,y-12,22,24);iron(x-11,y-12,22,24);brass(x-8,y-9,16,18);for(let j=-6;j<=6;j+=3){rect(x+j,y-6,1.5,12,'#554c34');rect(x+j,y-5,.7,10,'#ffd37d')}rect(x-3,y-3,6,6,'#84ddd0');rect(x-1,y-2,2,4,'#edffee')}
  else if(e.event){shadow(x-13,y-6,26,12);iron(x-13,y-5,26,10);if(k==='charge'){rect(x-8,y-5,16,10,'#b54c36');rect(x-1,y-5,2,10,'#e0c47d');rect(x+4,y-8,3,3,'#f5c56a')}else if(k==='bridge'||k==='switch'){brass(x-3,y-12,6,17);rect(x-6,y-13,12,7,'#a84c38');rect(x-4,y-12,8,3,'#e5a05a')}else for(let j=-12;j<12;j+=5){rect(x+j,y-7,2,14,'#d2a86b');rivet(x+j,y-5)}return}
- else if(k==='airship'||k==='boss'){const b=k==='boss',w=b?58:31,h=b?37:23;shadow(x-w/2,y-h/2,w,h);rect(x-w/2+5,y-h/2,w-10,h,'#433530');rect(x-w/2,y-h/2+5,w,h-10,'#8b4d32');rect(x-w/2+2,y-h/2+3,w-4,h-6,'#b77e4d');rect(x-w/2+5,y-h/2+2,w-10,4,'#efc184');for(let j=-w/2+6;j<w/2-3;j+=5){rect(x+j,y-h/2+5,1,h-10,'#885439');rect(x+j+.5,y-h/2+6,.5,h-12,'#d49c62')}rect(x-w/3,y+h/2-6,w*2/3,10,'#293b37');iron(x-w/4,y+h/2-4,w/2,8);for(let j=-w/4+3;j<w/4-1;j+=4)rect(x+j,y+h/2-2,2,2,'#c8ad6a');for(const a of [-1,1]){iron(x+a*(w/2-5)-3,y+3,6,10);rect(x+a*(w/2-5)-2,y+10,4,2,'#c9a467')}if(b){brass(x-8,y-4,16,9);iron(x-5,y-1,10,5);rect(x-2,y,4,2,'#f5b85e')}}
- else{shadow(x-8,y-11,16,22);iron(x-8,y-11,16,22);rect(x-6,y-9,12,18,k==='looter'?'#987a4e':'#9d583a');brass(x-5,y-8,10,5);iron(x-5,y+1,10,9);for(const a of [-9,6]){iron(x+a,y-7,4,5);iron(x+a,y+4,4,6)}if(k==='drill'){for(let j=0;j<5;j++)rect(x-5+j*2,y-13-j%2*2,2,8,'#b0b6a1')}else{iron(x-3,y-2,6,6);line(x,y,x-e.side*12,y+3,'#393e36',2.5)}}
+ else if(k==='airship'||k==='boss')drawDirigible(e);
+ else if(k==='drill')drawDrill(e);
+ else{shadow(x-8,y-11,16,22);panelMetal(x-8,y-11,16,22);copper(x-6,y-9,12,18,k==='looter');panelMetal(x-5,y-7,10,7);rect(x-3,y-5,6,3,'#86978a');for(const a of [-9,6]){iron(x+a,y-7,4,5);iron(x+a,y+4,4,6)}iron(x-3,y+1,6,6);line(x,y+3,x-e.side*12,y+3,'#343d34',2.5)}
  const w=k==='boss'?52:19;rect(x-w/2,y-(k==='boss'?24:17),w,2,'#6f3f32');rect(x-w/2,y-(k==='boss'?24:17),w*e.hp/e.max,2,'#eac47a')}
 function draw(){terrain();for(const c of s.cars)drawCar(c);for(const e of s.enemies)drawEnemy(e);
  for(const p of s.pickups){if(p.k==='gear'){brass(p.x-3,p.y-3,6,6);rect(p.x-1,p.y-1,2,2,'#38291d')}else{rect(p.x-2,p.y-4,4,8,'#517c6c');rect(p.x-1,p.y-3,2,5,'#bdf1c2')}}
