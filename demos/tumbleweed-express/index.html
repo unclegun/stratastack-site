@@ -117,7 +117,7 @@ const $=id=>document.getElementById(id),cv=$('canvas'),W=256,H=352,X=128;let g=c
 g.imageSmoothingEnabled=false;g.setTransform(2,0,0,2,0,0);
 const clamp=(x,a,b)=>Math.max(a,Math.min(b,x)), rnd=(a,b)=>a+Math.random()*(b-a),dist=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y);
 const ROUTES=[
-{name:'1–1 Cactus Plains',land:0,len:2350,par:65,pay:600,goal:10,desc:'Frontier freight, bandit speeders and scout dirigibles.'},
+{name:'1–1 Cactus Plains',land:0,len:2350,par:65,pay:600,goal:10,desc:'Wind through Twin Buttes before the raiders close in.'},
 {name:'1–2 Copper Canyon',land:1,len:2880,par:90,pay:850,goal:15,desc:'Bridge controls, track explosives and a fortified gate.'},
 {name:'1–3 Dirigibaus Oilworks',land:2,len:3350,par:115,pay:1200,goal:20,desc:'Generator blockade and the command dirigible.'}];
 const WEAPONS={
@@ -268,11 +268,27 @@ function arrival(win){
  finish(win,true,'',!motion.matches&&!document.hidden);
 }
 
+// Track geometry is evaluated in route space. The world scrolls vertically;
+ // the same centerline and tangent drive sleepers, rails, cars and collisions.
+const BEND={start:90,half:112,offset:29,anchor:144};
+function trackAt(d){
+ if(s?.r.land!==0)return {x:X,a:0};
+ const u=(d-BEND.start)/BEND.half;
+ if(u<=0||u>=2)return {x:X,a:0};
+ const sign=u<1?1:-1,t=(u<1?u:u-1)*Math.PI*2;
+ return {x:X+sign*BEND.offset*(1-Math.cos(t))/2,a:Math.atan(sign*BEND.offset*Math.PI/BEND.half*Math.sin(t))};
+}
+function trackRow(y){return trackAt(s.d+BEND.anchor-y)}
+function alignCars(){for(const c of s.cars){const {x,a}=trackRow(c.y);c.x=x;c.heading=a}}
+function hitCar(c,b){
+ const dx=b.x-c.x,dy=b.y-c.y,a=c.heading||0;
+ return Math.abs(dx*Math.cos(a)+dy*Math.sin(a))<13&&Math.abs(-dx*Math.sin(a)+dy*Math.cos(a))<19;
+}
 function start(){
  if(chosen>save.unlocked)return;
  const r=ROUTES[chosen],spacing=save.cars.length===6?44:47,cars=save.cars.map((c,i)=>({...c,i,x:X,y:Math.round(176+(i-(save.cars.length-1)/2)*spacing),max:150,hp:150,supplies:c.kind==='freight'?200:0,capacity:c.kind==='freight'?200:0,charge:100,cd:0,heal:HEAL[Math.max(0,c.eng-1)],angle:-Math.PI/2,flash:0}));
  s={r,index:chosen,cars,contract:$('contract').checked,d:0,t:0,scroll:0,fuel:1,boost:false,ramp:0,cooldown:0,kills:0,bounty:0,mail:false,sel:0,aim:{x:55,y:100},lock:false,paused:false,ended:false,weapon:save.owned[0],alt:false,resources:{},next:70,events:[[.17,'barrier'],[.32,'mail'],[.43,'charge'],[.58,chosen?'gate':'switch'],[.75,chosen?'bridge':'barrier'],...(chosen===2?[[.86,'boss']]:[])].map(([a,k])=>({d:a*r.len,k,done:false})),enemies:[],shots:[],bad:[],fx:[],pickups:[],bossDead:false,gate:false,gateCount:0,checkpoint:0,combo:0,comboCount:0,comboTime:0,comboType:0,boostCombo:0,notice:'Protect the supplies. Hold or drag to fire.',until:5,visual:0,visualSeed:1193,steamIn:0,motes:[],labels:[],rings:[],shake:0,impact:0,transition:null};
- for(const k of save.owned)s.resources[k]=100;
+ for(const k of save.owned)s.resources[k]=100;alignCars();
  held=null;show('battle');$('overlay').hidden=true;$('pause').textContent='PAUSE';$('title').textContent=r.name;buildCards();sync();last=0;flag('DEPARTURE · '+r.name,'good',1.8);chime('depart')
 }
 function active(){return screen==='battle'&&s&&!s.ended&&!s.transition}
@@ -336,7 +352,7 @@ function fire(c,t,manual){
 function hurt(c,d,cargo=0){if(c.hp<=0)return;const before=c.hp,freight=c.supplies;c.hp=Math.max(0,c.hp-Math.max(1,Math.floor(d*(1-c.armor*.1))));c.supplies=Math.max(0,c.supplies-cargo);c.flash=.22;s.shake=Math.max(s.shake,c.kind==='engine'?.19:.12);s.impact=Math.max(s.impact,.2);floatText(c.x-20,c.y-17,'−'+(before-c.hp)+' HP','#ffd0a3',-1);if(c.supplies<freight)floatText(c.x+22,c.y-9,'−'+(freight-c.supplies)+' CARGO','#ffba8d',1);burst(c.x,c.y,'#e68e46',5);if(!c.hp){c.supplies=0;msg(carName(c,c.i)+' destroyed — supplies lost!');burst(c.x,c.y,'#f49a53',20);if(c.kind==='cab')s.lock=false;if(c.kind==='engine')finish(false)}}
 function heal(c,dt){c.repairFlash=Math.max(0,(c.repairFlash||0)-dt);if(c.hp<=0||!c.eng)return;const interval=HEAL[clamp(c.eng-1,0,4)];if(c.hp>=c.max){c.heal=interval;return}c.heal-=dt;if(c.heal<=0){c.heal=interval;const p=c.hp/c.max;const n=p<.1?6:p<.3?4:p<.6?3:p<.8?2:1;const hp=c.hp;c.hp=Math.min(c.max,c.hp+n);floatText(c.x+19,c.y-17,'+'+(c.hp-hp)+' HP','#dcf3a8',1);c.repairFlash=.5;burst(c.x+8,c.y-6,'#a4d77e',2)}}
 function spawn(k){const side=Math.random()<.5?-1:1,alive=s.cars.filter(c=>c.hp>0),freight=alive.filter(c=>c.kind==='freight'),pool=freight.length&&Math.random()<.7?freight:alive,t=pool[Math.floor(Math.random()*pool.length)],hp={speeder:4,looter:5,airship:7,drill:9,turret:10,boss:95}[k]*(s.contract?1.2:1);s.enemies.push({k,x:k==='boss'?X:X+side*rnd(65,108),y:-24,side,target:t.i,hp,max:hp,age:0,cd:rnd(.9,2.2),phase:rnd(0,6.28)})}
-function obstacle(k){if(k==='boss'){spawn(k);msg('COMMAND DIRIGIBLE APPROACHING!');flag('COMMAND DIRIGIBLE APPROACHING','danger',2.25);chime('alarm');return}if(k==='gate'){s.gate=true;s.boost=false;s.gateCount=4;for(let i=0;i<4;i++)s.enemies.push({k:'generator',x:i%2?206:50,y:25+Math.floor(i/2)*37,hp:10,max:10,event:true});msg('GATE LOCKED — destroy all four generators');flag('GATE LOCKED · 4 GENERATORS','danger',2.05);chime('alarm');return}const hp={barrier:5,charge:3,bridge:4,switch:2,mail:1}[k];s.enemies.push({k,x:k==='mail'?X+59:X,y:-12,hp,max:hp,event:true});msg(({barrier:'Barricade ahead — shoot to clear!',charge:'Explosives on the rails!',bridge:'Bridge control ahead — shoot!',switch:'Track switch ahead — shoot the signal!',mail:'Shoot the envelope to recover it!'})[k])}
+function obstacle(k){if(k==='boss'){spawn(k);msg('COMMAND DIRIGIBLE APPROACHING!');flag('COMMAND DIRIGIBLE APPROACHING','danger',2.25);chime('alarm');return}if(k==='gate'){s.gate=true;s.boost=false;s.gateCount=4;for(let i=0;i<4;i++)s.enemies.push({k:'generator',x:i%2?206:50,y:25+Math.floor(i/2)*37,hp:10,max:10,event:true});msg('GATE LOCKED — destroy all four generators');flag('GATE LOCKED · 4 GENERATORS','danger',2.05);chime('alarm');return}const hp={barrier:5,charge:3,bridge:4,switch:2,mail:1}[k];s.enemies.push({k,x:k==='mail'?X+59:trackRow(-12).x,y:-12,hp,max:hp,event:true});msg(({barrier:'Barricade ahead — shoot to clear!',charge:'Explosives on the rails!',bridge:'Bridge control ahead — shoot!',switch:'Track switch ahead — shoot the signal!',mail:'Shoot the envelope to recover it!'})[k])}
 function kill(e){if(e.dead)return;e.dead=true;e.hp=0;if(e.k==='mail'){s.mail=true;msg('Telegram recovered!');flag('TELEGRAM RECOVERED');ring(e.x,e.y,'#fbebad',13);chime('good');return}if(e.k==='generator'){s.gateCount--;burst(e.x,e.y,'#faad54',15);if(!s.gateCount){s.gate=false;msg('Gate open — proceed!');flag('GATE OPEN · ALL CLEAR');chime('good')}return}if(e.event){s.bounty+=10;msg('Track cleared');burst(e.x,e.y,'#e8bb77',10);return}
  s.kills++;s.comboCount=s.comboTime>0?s.comboCount+1:1;s.comboTime=5;if(s.comboCount>=5){s.combo=Math.min(3,s.combo+1);s.comboCount=0;msg('Combo earned!');flag('COMBO READY');chime('good')}
  s.pickups.push({x:e.x,y:e.y,k:'gear',value:e.k==='boss'?180:e.k==='airship'?30:20,age:0});if(Math.random()<.3)s.pickups.push({x:e.x+5,y:e.y,k:'juice',value:.12,age:0});if(e.k==='boss'){s.bossDead=true;msg('Command dirigible destroyed!');flag('COMMAND DIRIGIBLE DOWN','good',2);s.shake=.24;chime('good')}ring(e.x,e.y,'#ffe0a0',e.k==='boss'?32:17);burst(e.x,e.y,'#f28f43',e.k==='boss'?30:12);sfx(85,.09)
@@ -364,7 +380,7 @@ function update(dt){
  s.t+=dt;const engine=s.cars[0];s.comboTime=Math.max(0,s.comboTime-dt);s.damageCombo=Math.max(0,(s.damageCombo||0)-dt);s.boostCombo=Math.max(0,s.boostCombo-dt);s.cooldown=Math.max(0,s.cooldown-dt);s.fuel=clamp(s.fuel+dt*.02-(s.boost?dt*.1/1.33*[0,1,.66,.33][save.boost]:0),0,1);if(s.boost&&s.fuel<=.01){s.boost=false;s.cooldown=5;s.fuel=0;msg('Boost exhausted · cooling down')}
  s.ramp=clamp(s.ramp+dt*((s.boost||s.boostCombo>0)&&!s.gate?.5:-1),0,1);
  const speed=s.gate?0:(42)*(engine.hp/engine.max<.35?.65:engine.hp/engine.max<.65?.85:1)*(1+1.5*s.ramp);
- s.running=speed;const previous=s.d;if(s.d<s.r.len)s.scroll=(s.scroll+speed*dt)%8192;s.d=Math.min(s.r.len,s.d+speed*dt);
+ s.running=speed;const previous=s.d;if(s.d<s.r.len)s.scroll=(s.scroll+speed*dt)%8192;s.d=Math.min(s.r.len,s.d+speed*dt);alignCars();
  const pulse=Math.floor(s.d/9);if(pulse!==Math.floor(previous/9))railBeat(pulse%2===0);
  const check=Math.min(3,Math.floor(s.d/s.r.len*4));if(check>s.checkpoint){s.checkpoint=check;msg('Checkpoint '+check+' reached');flag('CHECKPOINT '+check+' / 3');chime('checkpoint')}
  for(const k of save.owned)s.resources[k]=Math.min(100,s.resources[k]+dt*WEAPONS[k].regen*(1+.15*cab().resource));
@@ -374,15 +390,15 @@ function update(dt){
  if(s.d>=s.next&&s.d<s.r.len-90&&s.enemies.filter(e=>!e.event&&e.k!=='boss').length<8){const n=Math.random();spawn(s.index>0&&n<.13?'drill':n<.35?'airship':n<.58?'looter':n<.67&&s.index>0?'turret':'speeder');s.next=s.d+rnd(82,124)/(1+s.index*.10+(s.contract?.30:0))}
  const m=cab(),t=held!==null?s.aim:s.lock?target(m,true):null;if(t&&m.hp>0){m.angle=Math.atan2(t.y-m.y,t.x-m.x);if(m.cd<=0)fire(m,t,true)}
  for(const e of s.enemies){
-  if(e.hp<=0)continue;if(e.event){if(e.k==='generator')continue;e.y+=dt*speed*1.15;if(e.k!=='mail'&&e.y>=engine.y-14){hurt(engine,e.k==='charge'?32:e.k==='bridge'?40:22);e.hp=0;if(s.ended)return;msg('Track collision!')}else if(e.y>H+16)e.hp=0;continue}
+  if(e.hp<=0)continue;if(e.event){if(e.k==='generator')continue;e.y+=dt*speed*1.15;if(e.k!=='mail')e.x=trackRow(e.y).x;if(e.k!=='mail'&&e.y>=engine.y-14){hurt(engine,e.k==='charge'?32:e.k==='bridge'?40:22);e.hp=0;if(s.ended)return;msg('Track collision!')}else if(e.y>H+16)e.hp=0;continue}
   e.age+=dt;e.cd-=dt;let c=s.cars[e.target];if(c.hp<=0){c=s.cars.find(v=>v.hp>0);if(!c)continue;e.target=c.i}
   if(e.k==='boss'){e.x=X+Math.sin(e.age*.8)*67;e.y+=clamp(37-e.y,-30*dt,30*dt);if(e.cd<=0){for(const v of s.cars.filter(v=>v.hp>0).slice(0,e.hp<e.max/2?3:2))hostile(e,v,13);e.cd=e.hp<e.max/2?1.25:2.1}continue}
-  const tx=X+e.side*(e.k==='drill'?39:78)+Math.sin(e.age*1.6+e.phase)*12,ty=c.y+Math.sin(e.age*1.7+e.phase)*34;e.x+=clamp(tx-e.x,-55*dt,55*dt);e.y+=clamp(ty-e.y,-75*dt,75*dt);
+  const tx=clamp(c.x+e.side*(e.k==='drill'?39:78)+Math.sin(e.age*1.6+e.phase)*12,14,W-14),ty=c.y+Math.sin(e.age*1.7+e.phase)*34;e.x+=clamp(tx-e.x,-55*dt,55*dt);e.y+=clamp(ty-e.y,-75*dt,75*dt);
   if(e.cd<=0&&e.y>0&&Math.abs(e.y-c.y)<85){if(e.k==='looter'&&Math.abs(e.y-c.y)<24&&c.supplies){c.supplies=Math.max(0,c.supplies-12);msg('Looter stole supplies!')}hostile(e,c,e.k==='drill'?14:e.k==='airship'?10:e.k==='turret'?12:6);e.cd=e.k==='airship'?1.9:2.5}
  }
  for(const b of s.shots){b.x+=b.vx*dt;b.y+=b.vy*dt;b.life-=dt;if(b.life<=0)continue;for(const e of s.enemies){if(e.hp>0&&Math.abs(e.x-b.x)<(e.k==='boss'?29:e.k==='airship'?15:11)&&Math.abs(e.y-b.y)<(e.k==='boss'?19:12)){e.hp-=b.d;e.impact=.09;b.life=0;burst(e.x,e.y,b.color,3);if(e.hp<=0)kill(e);if(b.radius)for(const other of s.enemies){if(other!==e&&other.hp>0&&dist(e,other)<b.radius){other.hp-=b.d*.65;if(other.hp<=0)kill(other)}}break}}}
- for(const b of s.bad){b.x+=b.vx*dt;b.y+=b.vy*dt;b.life-=dt;if(b.life<=0)continue;for(const c of s.cars){if(c.hp>0&&Math.abs(c.x-b.x)<13&&Math.abs(c.y-b.y)<19){b.life=0;hurt(c,b.d,b.cargo);break}}if(s.ended)return}
- for(const p of s.pickups){p.age+=dt;p.x+=(X-p.x)*dt*5;p.y+=(engine.y-p.y)*dt*4;if(dist(p,engine)<9||p.age>1.4){p.collected=true;if(p.k==='gear'){s.bounty+=p.value;floatText(X+17,engine.y-22,'+$'+p.value,'#ffe19b',1)}else{s.fuel=Math.min(1,s.fuel+p.value);floatText(X-17,engine.y-15,'+ STEAM','#c6ebca',-1)}}}
+ for(const b of s.bad){b.x+=b.vx*dt;b.y+=b.vy*dt;b.life-=dt;if(b.life<=0)continue;for(const c of s.cars){if(c.hp>0&&hitCar(c,b)){b.life=0;hurt(c,b.d,b.cargo);break}}if(s.ended)return}
+ for(const p of s.pickups){p.age+=dt;p.x+=(engine.x-p.x)*dt*5;p.y+=(engine.y-p.y)*dt*4;if(dist(p,engine)<9||p.age>1.4){p.collected=true;if(p.k==='gear'){s.bounty+=p.value;floatText(engine.x+17,engine.y-22,'+$'+p.value,'#ffe19b',1)}else{s.fuel=Math.min(1,s.fuel+p.value);floatText(engine.x-17,engine.y-15,'+ STEAM','#c6ebca',-1)}}}
  const live=b=>b.life>0&&b.x>-32&&b.x<W+32&&b.y>-32&&b.y<H+32;s.shots=s.shots.filter(live);s.bad=s.bad.filter(live);s.enemies=s.enemies.filter(e=>e.hp>0);s.pickups=s.pickups.filter(p=>!p.collected);
  for(const p of s.fx){p.x+=p.vx*dt;p.y+=p.vy*dt;p.life-=dt}s.fx=s.fx.filter(p=>p.life>0);
  const recovery=gateRecovery();if(recovery==='blocked'){finish(false,false,'Caboose lost. No crewed turret can clear the gate.');return}
@@ -462,6 +478,35 @@ function routeLandmarks(c){
   if(y>-55&&y<H+30)landmark(kind,label,kind==='yard'||kind==='mill'?X-64:X+57,y);
  }
 }
+function curvedRails(){
+ // Draw the gravel and rails as filled strips sampled from the normal of the centerline.
+ const path=[];
+ for(let y=-21;y<=H+24;y+=3){const {x,a}=trackRow(y);path.push({x,y,nx:Math.cos(a),ny:Math.sin(a)})}
+ function strip(l,r,color){
+  const corners=(p,v)=>[p.x+p.nx*v,p.y+p.ny*v];
+  g.fillStyle=color;g.beginPath();g.moveTo(...corners(path[0],l));
+  for(const p of path)g.lineTo(...corners(p,l));
+  for(let i=path.length-1;i>=0;i--)g.lineTo(...corners(path[i],r));
+  g.closePath();g.fill();
+ }
+ strip(-24,24,'#a17b54');strip(-20,20,'#8a735b');
+ for(let y=-14+s.scroll%14;y<H+14;y+=14){
+  const {x,a}=trackRow(y);g.save();g.translate(x,y);g.rotate(a);
+  for(let j=0;j<9;j++){const xx=-19+j*4.5;rect(xx,(j%3)*3,1.5,1,'#665b4b');rect(xx+2,6,1,.5,'#b5a181')}
+  rect(-20,0,40,4.5,'#493b30');rect(-20,0,40,1,'#ac8a60');rect(-20,3.5,40,.7,'#2e2b25');
+  for(const xx of [-12,10]){rect(xx-2,1,5,2,'#4b4941');rect(xx-1.5,1,.8,1,'#b6aa86')}g.restore();
+ }
+ for(const x of [-11,9]){strip(x,x+3,'#424940');strip(x+.5,x+2,'#c8c5ae');strip(x+1,x+1.5,'#f2e2b6')}
+}
+function twinButtes(){
+ for(const [d,x,sign] of [[146,112,-1],[258,145,1]]){
+  const y=s.d+BEND.anchor-d;if(y<-48||y>H+48)continue;
+  strata(x-(sign<0?33:0),y-16,34,COUNTRY[0],sign<0);
+  for(const [dx,dy] of [[-2,-9],[7,7],[14,19],[-6,25]])rock(x+sign*dx,y+dy);
+ }
+ const y=s.d+BEND.anchor-112;
+ if(y>-55&&y<H+14){const x=80;line(x,y,x,y+11,'#69452f',2);rect(x-20,y-8,40,9,'#4d3629');rect(x-19,y-7,38,7,'#d5a76b');pixelText('TWIN BUTTES',x-18,y-1.5,'#32231c')}
+}
 function terrain(){
  const land=s.r.land,country=COUNTRY[land];rect(0,0,W,H,country.base);countryLayer(country);const r0=Math.floor(s.scroll/40),off=s.scroll%40;
  for(let i=-1;i<11;i++){const y=i*40+off,n=((r0-i)%193+193)%193;
@@ -472,9 +517,13 @@ function terrain(){
  if(n%4===0){shadow(163,y+3,3,21);rect(164,y+3,2.5,19,'#684c36');rect(164.5,y+4,.5,17,'#be9b68');rect(158,y+3,14,2,'#684c36');for(const a of [159,170])rect(a,y+2,1.5,2,'#d3c3a1')}
  }
  routeLandmarks(country);
+ if(land===0)twinButtes();
+ const curveVisible=land===0&&s.d+BEND.anchor+24>BEND.start&&s.d+BEND.anchor-H-24<BEND.start+BEND.half*2;
+ if(curveVisible)curvedRails();else{
  rect(X-24,0,48,H,'#a17b54');rect(X-20,0,40,H,'#8a735b');
  for(let y=-14+s.scroll%14;y<H;y+=14){for(let j=0;j<9;j++){const x=X-19+j*4.5;rect(x,y+(j%3)*3,1.5,1,'#665b4b');rect(x+2,y+6,1,.5,'#b5a181')}rect(X-20,y,40,4.5,'#493b30');rect(X-20,y,40,1,'#ac8a60');rect(X-20,y+3.5,40,.7,'#2e2b25');for(const x of [X-12,X+10]){rect(x-2,y+1,5,2,'#4b4941');rect(x-1.5,y+1,.8,1,'#b6aa86')}}
  for(const x of [X-11,X+9]){rect(x,0,3,H,'#424940');rect(x+.5,0,1.5,H,'#c8c5ae');rect(x+1,0,.5,H,'#f2e2b6')}
+ }
  if(s.gate){const y=s.cars[0].y-34;for(const x of [X-32,X+19]){iron(x,y-8,13,20);brass(x-1,y-9,15,4)}iron(X-21,y,42,7);for(let x=X-19;x<X+20;x+=6)rect(x,y+1,3,5,'#d5a352')}
 }
 function turret(c,w){const recoil=motion.matches?0:Math.max(0,(c.kick||0)-.035)*14;const a=c.angle,x=c.x-Math.cos(a)*recoil,y=c.y-Math.sin(a)*recoil,tier=c.tier||1;iron(x-8.5,y-8.5,17,17);brass(x-7,y-7,14,14);iron(x-5.5,y-5.5,11,11);if(w==='tesla'){rect(x-4,y-4,8,8,'#547b7b');rect(x-2,y-2,4,4,'#d1ffec');for(let k=1;k<=3;k++){let bx=x+Math.cos(a)*k*4,by=y+Math.sin(a)*k*4;rect(bx-2,by-2,4,4,k%2?'#9ed8d4':'#465f5d')}}else{for(let j=0;j<Math.min(4,tier===3?4:tier);j++){const off=(j-(Math.min(4,tier===3?4:tier)-1)/2)*2.8,xx=x+Math.cos(a+Math.PI/2)*off,yy=y+Math.sin(a+Math.PI/2)*off;line(xx,yy,xx+Math.cos(a)*17,yy+Math.sin(a)*17,'#222a27',w==='tnt'?6:3.8);line(xx,yy,xx+Math.cos(a)*17,yy+Math.sin(a)*17,'#91948a',w==='tnt'?3:1.5)}if(w==='flame'){brass(x-10,y-5,4,10);brass(x+6,y-5,4,10)}if(w==='tnt'){rect(x-3,y-4,6,8,'#92543b');rect(x-3,y-1,6,1,'#e3b66a')}}
@@ -530,11 +579,23 @@ function carBody(c,w,t=0,boosting=false,preview=false){
  if(c.flash)rect(x-11,y-18,22,36,'#ffe1ae55');
  if(!preview&&c.hp/c.max<.55){const q=Math.floor(t*7+c.i)%6;pixEllipse(x+4+q*.5,y-13-q,2+q*.4,2+q*.4,'#65594e99');if(c.hp/c.max<.2)rect(x+2,y-11,2,4,'#ffae4a')}
 }
-function drawCar(c){const x=c.x,y=c.y,w=c.kind==='cab'?s.weapon:c.weapon;carBody(c,w,s.t,s.boost||s.boostCombo>0);
+function drawCouplers(){
+ for(let i=1;i<s.cars.length;i++){
+  const a=s.cars[i-1],b=s.cars[i];
+  const x1=a.x-17*Math.sin(a.heading),y1=a.y+17*Math.cos(a.heading);
+  const x2=b.x+17*Math.sin(b.heading),y2=b.y-17*Math.cos(b.heading);
+  line(x1,y1,x2,y2,'#262720',4);line(x1,y1,x2,y2,'#77776a',1.5);
+ }
+}
+function drawCar(c){const x=c.x,y=c.y,w=c.kind==='cab'?s.weapon:c.weapon;
+ const a=c.heading||0;
+ if(a){g.save();g.translate(x,y);g.rotate(a);g.translate(-x,-y)}
+ carBody(a?{...c,angle:c.angle-a}:c,w,s.t,s.boost||s.boostCombo>0);
  if(c.kind==='engine'&&c.hp>0){
   const phase=(s.scroll*.8)%5;
   for(const side of [-1,1]){const xx=x+side*11;line(xx,y-11+phase,xx,y+11+phase,side<0?'#efae62':'#a85f39',1.2);rect(xx-.7,y-12+phase,1.5,2,'#f2bf78');}
  }
+ if(a)g.restore();
  if(c.repairFlash>0&&c.hp>0){const a=1-Math.min(1,c.repairFlash/.5),dy=9*a;
   line(x+7,y-14-dy,x+13,y-14-dy,'#d6efaa',1.2);line(x+10,y-17-dy,x+10,y-11-dy,'#d6efaa',1.2);
  }
@@ -542,7 +603,7 @@ function drawCar(c){const x=c.x,y=c.y,w=c.kind==='cab'?s.weapon:c.weapon;carBody
  rect(x-18,y-18,2.5,36,'#754637');rect(x-18,y+18-36*c.hp/c.max,2.5,36*c.hp/c.max,c.hp/c.max<.35?'#ed795b':'#b5ce83');
  if(c.capacity){rect(x+16,y-18,1.5,36,'#594331');rect(x+16,y+18-36*c.supplies/c.capacity,1.5,36*c.supplies/c.capacity,'#efc371')}
  if(c.i===s.sel){line(x-20,y-22,x-14,y-22,'#fff2bc');line(x-20,y-22,x-20,y-16,'#fff2bc');line(x+14,y+22,x+20,y+22,'#fff2bc');line(x+20,y+16,x+20,y+22,'#fff2bc')}
- if(c.eng)rect(x+13,y-13,2.5,4,'#b7d67f');if(c.mar)rect(x+13,y-6,2.5,4,'#ebc075');if(c.i<s.cars.length-1){iron(x-2,y+19,4,8);rect(x-1,y+24,2,4,'#262720')}}
+ if(c.eng)rect(x+13,y-13,2.5,4,'#b7d67f');if(c.mar)rect(x+13,y-6,2.5,4,'#ebc075');}
 function depotSprite(c){const node=document.createElement('canvas');node.width=76;node.height=100;node.setAttribute('aria-hidden','true');const prev=g;try{g=node.getContext('2d');g.imageSmoothingEnabled=false;g.setTransform(2,0,0,2,0,0);carBody({...c,x:19,y:26,hp:150,max:150,angle:-Math.PI/2,flash:0},c.kind==='cab'?'cannon':c.weapon,0,false,true)}finally{g=prev}return node}
 
 function drawDirigible(e){const x=e.x,y=e.y,b=e.k==='boss',rx=b?28:15,ry=b?18:11;
@@ -576,7 +637,7 @@ function draw(){
  // Translate only the landscape+sprites; inputs and gauges remain in world coordinates.
  const shake=motion.matches?0:s.shake*7;
  rect(0,0,W,H,'#352720');g.save();g.translate(shake*Math.sin(s.visual*99),shake*Math.cos(s.visual*111)*.6);
- terrain();for(const c of s.cars)drawCar(c);atmosphere();
+ terrain();drawCouplers();for(const c of s.cars)drawCar(c);atmosphere();
  for(const e of s.enemies){drawEnemy(e);if(e.impact>0&&!motion.matches){const r=e.k==='boss'?15:8;g.globalAlpha=e.impact*5;line(e.x-r,e.y-4,e.x+r,e.y+4,'#fff2cd',1.5);g.globalAlpha=1}}
  for(const c of s.cars)if(c.kick>.068&&c.hp>0){
   const a=c.angle,x=c.x+Math.cos(a)*17,y=c.y+Math.sin(a)*17;
