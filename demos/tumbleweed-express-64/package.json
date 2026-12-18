@@ -1,0 +1,12 @@
+{
+  "name": "tumbleweed-express-64",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tools/*.test.mjs",
+    "check": "node --check src/game.js && node --check src/world.js && node --check src/rules.js",
+    "build:vendor": "esbuild src/vendor-entry.js --bundle --format=esm --minify --outfile=vendor.js"
+  },
+  "devDependencies": {"three": "0.187.0", "esbuild": "0.28.2"}
+}
