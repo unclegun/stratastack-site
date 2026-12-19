@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><meta name="build" content="tactical-rail-20261218b"><title>Tumbleweed Express — Railroad Command</title><style>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><meta name="build" content="layered-raiders-20261218"><title>Tumbleweed Express — Railroad Command</title><style>
 :root{color-scheme:dark;--gold:#edbc72;--line:#70543c;--panel:#302720;--muted:#c4a88b;--green:#a5bf80}*{box-sizing:border-box}body{margin:0;background:#211c19;color:#f3dfbd;font:13px ui-monospace,monospace;overscroll-behavior:none}main{max-width:510px;margin:auto;padding:8px 8px max(8px,env(safe-area-inset-bottom))}h1,h2,h3,p{margin:0}h1{color:var(--gold);font-size:20px}h2{color:var(--gold);font-size:16px}h3{color:var(--gold);font-size:13px}p,small{color:var(--muted);line-height:1.4}small{font-size:10px}header,.row{display:flex;align-items:center;justify-content:space-between;gap:6px}header{border-bottom:2px solid var(--line);padding-bottom:6px;margin-bottom:6px}button{font:inherit;color:inherit;background:#423228;border:1px solid var(--line);border-radius:4px;min-height:43px;padding:6px;touch-action:manipulation;cursor:pointer}button:disabled{opacity:.4}button.on,button.primary{background:#715033;border-color:#d3a365;color:#ffdf9d}button:focus-visible{outline:2px solid var(--gold)}.panel{padding:9px;border:1px solid var(--line);border-radius:4px;background:var(--panel);margin:7px 0}.panel h3{margin-bottom:6px}.tabs{display:flex;gap:5px}.tabs button{flex:1}.shop{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 0;border-bottom:1px solid #4e3d30}.shop:last-child{border:0}.shop b,.shop small{display:block}.shop button{min-width:80px}.chips{display:flex;flex-wrap:wrap;gap:4px;margin:8px 0}.chip{background:#493629;border:1px solid var(--line);padding:5px;color:var(--gold);font-size:11px}.route{display:block;text-align:left;width:100%;margin:5px 0}.route small{display:block}.wide{width:100%}.note{color:var(--gold);font-size:11px;margin:6px 0;min-height:15px}.money{font-size:19px;color:var(--gold)}[hidden]{display:none!important}.stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px}.stat{background:var(--panel);border:1px solid var(--line);padding:4px;min-width:0}.stat small,.stat b{display:block;white-space:nowrap;overflow:hidden}.stat b{font-size:15px}.field{position:relative;display:flex;justify-content:center;background:#171715;border:1px solid var(--line);height:clamp(185px,calc(100dvh - 318px),530px);margin:5px 0;overflow:hidden}canvas{height:100%;width:auto;max-width:100%;object-fit:contain;image-rendering:pixelated;touch-action:none}.cards{display:grid;gap:3px;margin:5px 0}.car{min-width:0;padding:4px;text-align:left;font-size:10px;min-height:42px}.car b{display:block;overflow:hidden;white-space:nowrap}.hp{background:#713c34;height:5px;margin:4px 0}.hp i{display:block;height:100%;background:var(--green)}.actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.actions button{font-size:11px;min-height:40px;text-align:left}.actions small{display:block;font-size:9px}.detail{min-height:19px;font-size:11px;margin:4px 0}.detail b{color:var(--gold)}.overlay{position:absolute;inset:0;display:grid;place-items:center;background:#17120fc7;padding:12px}.dialog{background:#30251f;border:2px solid #c79860;padding:12px;max-width:270px;text-align:center}.dialog p{margin:8px 0}.dialog button{width:100%;margin-top:4px}.stars{color:var(--gold);font-size:29px;letter-spacing:4px}.report{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0}.report div{background:#44342a;padding:8px}.report b{display:block;font-size:19px;color:var(--gold)}.check{display:flex;gap:8px;align-items:center;margin:8px 0}.check input{width:20px;height:20px;accent-color:var(--gold)}.mini{min-height:29px;font-size:10px}.foot{margin:8px 0;font-size:10px}@media(max-height:650px){.field{height:clamp(165px,calc(100dvh - 285px),350px)}.actions button{min-height:35px}.car{min-height:36px}}
 
 :root{--gold:#f1cb80;--line:#8e6b3f;--panel:#30231c;--muted:#cdb18b}body{background:radial-gradient(ellipse at 50% 5%,#493426 0,#211b18 55%,#151410 100%);font-family:ui-monospace,Consolas,monospace}main{max-width:540px}header{border-image:linear-gradient(90deg,#51432c,#ddb576,#51432c) 1}h1{letter-spacing:1px;text-shadow:2px 2px #150d09,0 0 14px #f3bc6a33}h2,h3{letter-spacing:.4px}.panel,.dialog{position:relative;background:repeating-linear-gradient(0deg,#5b35192a 0px,#5b35192a 1px,#38251b00 2px,#38251b00 4px),linear-gradient(120deg,#432b1b,#30251f 50%,#38251b);border:2px solid #89693d;box-shadow:inset 0 0 0 2px #251a13,0 3px 0 #100e0a}.panel:before,.panel:after{content:"";position:absolute;top:2px;width:7px;height:7px;background:#bc9454;box-shadow:inset 1px 1px #f9d99d;pointer-events:none}.panel:before{left:2px}.panel:after{right:2px}button{background:linear-gradient(#5c412b,#38271e);border-color:#927149;box-shadow:inset 0 1px #b48d5a55,0 2px #16110d;border-radius:3px}button.primary{background:linear-gradient(#87603b,#684124);color:#fff0c4;border-color:#e3b978}button.on{background:linear-gradient(#795936,#543a28);box-shadow:inset 0 0 0 1px #d7ac65}.field{border:3px ridge #ac854a;background:#29231b;height:clamp(180px,calc(100dvh - 342px),560px)}.stats .stat{background:linear-gradient(#382b21,#251c17);border-color:#87643c}.stat b{color:#f5d797}.cards{grid-template-columns:repeat(3,minmax(0,1fr))}.car{min-height:43px}.hp{height:6px;border:1px solid #201914}.car small{font-size:9px}.weaponbar{margin-top:5px}#crewSources{margin:5px 0;font-size:10px;gap:4px}#crewSources label{flex:1;min-width:0}#crewSources select{display:block;width:100%;height:32px;color:#efdcba;background:#33261e;border:1px solid #927149;font:11px monospace}.weaponbar #meter{flex:1;font-size:10px;color:#d4c097;text-align:center}.shop{padding:9px 0}.shop button{font-size:11px}.trainrow{display:flex;gap:4px;overflow-x:auto;padding:4px 0}.trainrow button{flex:1;min-width:70px;font-size:10px;padding:4px}.trainrow canvas{width:50px;height:54px;margin:auto;display:block;image-rendering:pixelated}.shopgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:4px}.shopgrid button{font-size:11px;text-align:left}.shopgrid small{display:block}.depotTools{display:flex;gap:4px;margin:6px 0}.depotTools button{flex:1;font-size:11px}.label{color:#f1cb80;font-size:12px}.muted{color:#b59b7b}.foot{font-size:10px}@media(max-height:650px){.field{height:clamp(150px,calc(100dvh - 300px),360px)}.actions button,.car{min-height:34px}.weaponbar button{min-height:28px}}@media(min-width:720px){main{max-width:620px}.field{height:560px}}
@@ -123,6 +123,8 @@ button:focus-visible{outline-offset:2px}
 #battle #cards .car[data-wreck="true"] .hp{background:#3c2822}
 #battle .weaponbar #meter{max-width:none}
 #battle .stat[data-critical="true"] .gauge i{background:#ff8f73}
+#battle .command-car[data-drill="true"]{border-color:#f9a24f;box-shadow:inset 0 0 0 1px #dc8f3f;background:linear-gradient(#644128,#44291d)}
+#battle .command-car[data-drill="true"] b{color:#ffcb83}
 @media(max-width:540px){#battle .field{height:clamp(180px,calc(100dvh - 387px),540px)}#battle .actions button{min-height:42px}}
 @media(max-height:650px){#battle .field{height:clamp(155px,calc(100dvh - 345px),350px)}}
 
@@ -142,7 +144,7 @@ button:focus-visible{outline-offset:2px}
 @media(max-width:365px){#battle .header-tools button{padding-inline:4px;min-width:53px}#battle .actions button{font-size:9px;padding-inline:3px}}
 </style></head><body><main>
 <section id="depot"><header><div><small>AMERICAN WEST · 1885</small><h1>TUMBLEWEED EXPRESS</h1><small>RAILROAD COMMAND · WESTERN DIVISION</small></div><div><small>FUNDS</small><div class="money" id="cash"></div></div></header><div class="tabs dispatch-tabs"><button id="equipmentTab" class="on">EQUIPMENT</button><button id="routesTab"><i aria-hidden="true"></i>SHIP OUT</button><button id="mailTab">MAIL</button></div><div class="panel"><h2>Company Warehouse</h2><p>Dirigibaus rules the sky. Restore the railway and deliver freight to isolated settlements. Your crew defends the freight while you operate the caboose gun. Move engineers to damaged cars, assign marshals to turrets, and buy upgrades between deliveries. Ship Out opens the route map.</p><div class="chips" id="train"></div><small id="crew"></small></div><div class="panel" id="equipmentPanel"><h3>Outfit the train</h3><div id="shop"></div></div><div class="panel" id="routesPanel" hidden><h3>Route map</h3><div id="routes"></div><label class="check"><input type="checkbox" id="contract">Accept bonus shipping contract</label><p id="brief"></p><button id="depart" class="wide primary">DEPART →</button></div><div class="panel" id="mailPanel" hidden><h3>Recovered telegrams</h3><div id="mail"></div></div><div class="note" id="depotNote"></div><div class="row"><small>Progress saved on this device</small><button id="reset" class="mini">RESET CAMPAIGN</button></div><p class="foot">Unofficial, source-informed browser demake of the 2016 game. Original procedural pixel art; compact prototype campaign.</p></section>
-<section id="battle" hidden><header><div><small>TRAVEL DEFENSE</small><h2 id="title"></h2></div><div class="header-tools"><button id="sound" class="mini">SFX ON</button><button id="pause" class="mini">PAUSE</button></div></header><div class="stats"><div class="stat"><small>ROUTE</small><b id="progress"></b><span class="gauge" aria-hidden="true"><i id="routeGauge"></i></span></div><div class="stat"><small>SUPPLIES</small><b id="ammo"></b><span class="gauge cargo" aria-hidden="true"><i id="cargoGauge"></i></span></div><div class="stat"><small>SALVAGE</small><b id="parts"></b></div><div class="stat"><small>STEAM</small><b id="steam"></b><span class="gauge" aria-hidden="true"><i id="steamGauge"></i></span></div><div class="stat"><small>TIME</small><b id="time"></b><span class="gauge" aria-hidden="true"><i id="timeGauge"></i></span></div></div><div class="cabstrip"><div><small id="objective"></small><div class="note" id="log" role="status"></div></div><button id="lock"></button></div><div class="field"><canvas id="canvas" width="512" height="704" aria-label="Vertical train combat; touch to aim and fire"></canvas><div class="frame-trim" aria-hidden="true"></div><div id="callout" class="callout" hidden aria-hidden="true"></div><div id="overlay" class="overlay" hidden><div class="dialog"><h2>Train command</h2><p>Battle paused. Reassign crew and manage supplies below, or return to combat.</p><button id="resume" class="primary">RESUME</button><button id="abort">ABANDON ROUTE</button></div></div></div><div id="cards" class="cards"></div><div class="detail row"><b id="carName"></b><small id="carInfo"></small></div><div class="actions"><button id="weapon"></button><button id="engineer" aria-label="Move an engineer to the selected car"></button><button id="marshal" aria-label="Move a marshal to the selected car"></button><button id="priority"></button><button id="boost"></button></div><div class="row" id="crewSources"><label class="muted">Engineer from <select id="engSource" aria-label="Engineer donor car"></select></label><label class="muted">Marshal from <select id="marSource" aria-label="Marshal donor car"></select></label></div><div id="arms" class="arms" hidden aria-label="Caboose weapons"></div><div class="row weaponbar"><button id="alt" class="mini"></button><div id="meter"><span id="meterLabel"></span><span class="gauge" aria-hidden="true"><i id="weaponGauge"></i></span></div><button id="combo" class="mini"></button></div><p class="foot">Drag to aim and fire · Red attack lines warn of incoming raids · Fire Lock: tap a hostile to track it while moving crew · Shift fire between sides to keep cargo safe.</p></section>
+<section id="battle" hidden><header><div><small>TRAVEL DEFENSE</small><h2 id="title"></h2></div><div class="header-tools"><button id="sound" class="mini">SFX ON</button><button id="pause" class="mini">PAUSE</button></div></header><div class="stats"><div class="stat"><small>ROUTE</small><b id="progress"></b><span class="gauge" aria-hidden="true"><i id="routeGauge"></i></span></div><div class="stat"><small>SUPPLIES</small><b id="ammo"></b><span class="gauge cargo" aria-hidden="true"><i id="cargoGauge"></i></span></div><div class="stat"><small>SALVAGE</small><b id="parts"></b></div><div class="stat"><small>STEAM</small><b id="steam"></b><span class="gauge" aria-hidden="true"><i id="steamGauge"></i></span></div><div class="stat"><small>TIME</small><b id="time"></b><span class="gauge" aria-hidden="true"><i id="timeGauge"></i></span></div></div><div class="cabstrip"><div><small id="objective"></small><div class="note" id="log" role="status"></div></div><button id="lock"></button></div><div class="field"><canvas id="canvas" width="512" height="704" aria-label="Vertical train combat; touch to aim and fire"></canvas><div class="frame-trim" aria-hidden="true"></div><div id="callout" class="callout" hidden aria-hidden="true"></div><div id="overlay" class="overlay" hidden><div class="dialog"><h2>Train command</h2><p>Battle paused. Reassign crew and manage supplies below, or return to combat.</p><button id="resume" class="primary">RESUME</button><button id="abort">ABANDON ROUTE</button></div></div></div><div id="cards" class="cards"></div><div class="detail row"><b id="carName"></b><small id="carInfo"></small></div><div class="actions"><button id="weapon"></button><button id="engineer" aria-label="Move an engineer to the selected car"></button><button id="marshal" aria-label="Move a marshal to the selected car"></button><button id="priority"></button><button id="boost"></button></div><div class="row" id="crewSources"><label class="muted">Engineer from <select id="engSource" aria-label="Engineer donor car"></select></label><label class="muted">Marshal from <select id="marSource" aria-label="Marshal donor car"></select></label></div><div id="arms" class="arms" hidden aria-label="Caboose weapons"></div><div class="row weaponbar"><button id="alt" class="mini"></button><div id="meter"><span id="meterLabel"></span><span class="gauge" aria-hidden="true"><i id="weaponGauge"></i></span></div><button id="combo" class="mini"></button></div><p class="foot">Drag to aim and fire · Red attack lines warn of raids · Destroy drillcars before they board · Fire Lock: tap a hostile to track it while moving crew · Shift fire between sides to keep cargo safe.</p></section>
 <section id="results" hidden><header><h1 id="resultTitle"></h1><small>DISPATCH REPORT</small></header><div class="panel dispatch"><div id="stars" class="stars"></div><p id="summary"></p><div id="report" class="report"></div></div><div class="tabs"><button id="replay">REPLAY</button><button id="back">WAREHOUSE</button><button id="nextRoute" class="primary" hidden>NEXT ROUTE →</button></div></section></main>
 <script>
 'use strict';
@@ -164,12 +166,14 @@ const MIN_DELIVERY=.501;
 const COMBO_NAMES=['FIELD REPAIR','SHOCKWAVE','SPEED BURST','FUEL REFILL','DAMAGE SURGE'];
 // Distance-based encounters keep a boosted train from bypassing attacks. Each route is original.
 const WAVES=[
- [[.035,'speeder','L'],[.13,'speeder','R'],[.24,'looter','LR'],[.35,'airship','R'],[.45,'speeder','LR'],[.55,'looter','L'],[.64,'airship','LR'],[.79,'speeder','LR'],[.90,'looter','R']],
+ [[.035,'speeder','L'],[.13,'speeder','R'],[.24,'drill','L'],[.35,'airship','R'],[.45,'speeder','LR'],[.55,'looter','LR'],[.64,'airship','LR'],[.79,'speeder','LR'],[.90,'looter','R']],
  [[.045,'speeder','LR'],[.15,'looter','R'],[.24,'turret','LR'],[.33,'airship','LR'],[.44,'drill','L'],[.52,'looter','LR'],[.65,'speeder','LR'],[.75,'drill','LR'],[.87,'airship','RR'],[.93,'looter','L']],
  [[.035,'speeder','LR'],[.12,'airship','LR'],[.22,'looter','LR'],[.32,'turret','LR'],[.41,'drill','LR'],[.50,'airship','LR'],[.59,'looter','LR'],[.69,'drill','LR'],[.77,'airship','LR'],[.83,'speeder','LR']]
 ];
-const ENEMIES={speeder:{hp:4,damage:7,range:78,delay:3.2,life:19,label:'RAIDERS'},looter:{hp:5,damage:7,range:31,delay:3.5,life:20,label:'LOOTERS · PROTECT FREIGHT'},airship:{hp:8,damage:12,range:67,delay:3.6,life:22,label:'AIR RAID'},drill:{hp:10,damage:15,range:33,delay:3.8,life:20,label:'DRILL ATTACK'},turret:{hp:10,damage:12,range:66,delay:2.8,life:24,label:'TRACKSIDE GUNS'}};
+const ENEMIES={speeder:{hp:4,damage:7,range:78,delay:3.2,life:19,label:'RAIDERS'},looter:{hp:5,damage:7,range:31,delay:3.5,life:20,label:'LOOTERS · PROTECT FREIGHT'},airship:{hp:8,damage:12,range:67,delay:3.6,life:22,label:'AIR RAID'},drill:{hp:10,damage:4,range:39,delay:3.8,life:20,label:'DRILLCAR · PROTECT FREIGHT'},turret:{hp:10,damage:12,range:66,delay:2.8,life:24,label:'TRACKSIDE GUNS'}};
 // The manual gun needs bursts and cooling. Automated turrets retain their separate charge economy.
+// The boarding animation is simulation-driven; no cargo drains until the bit actually reaches the hull.
+const DRILL={dock:39,approach:62,extend:.65,extract:1.8,interval:.45,cargo:4,damage:4,retract:.55,rest:.75,boostBreak:.85,restTip:22,travel:14};
 const MANUAL={cannon:{delay:.36,draw:23},flame:{delay:.12,draw:8},tnt:{delay:.88,draw:45},tesla:{delay:.24,draw:18}};
 const MAIL=['Supplies are scarce beyond the desert. Reopen the old trade line before the sky fleet notices.','The canyon bridge crew reports a blockade and charges along the rails. Clear a path.','The air fleet is gathering at the oilworks. Break the blockade to reopen the railway.'];
 const KEY='tumbleweed_railroad_command_1', makeCar=(kind='freight')=>({kind,weapon:kind==='cab'?'cannon':'none',tier:kind==='cab'?1:0,armor:0,damage:0,resource:0,refire:0,eng:0,mar:0,priority:'Any',paint:0});
@@ -354,7 +358,7 @@ function alt(){if(!active()||!save.alts.includes(s.weapon))return;s.alt=!s.alt;s
 function boost(){if(!active()||!save.boost||s.paused||s.cooldown>0||(!s.boost&&s.fuel<.05)||s.gate)return;s.boost=!s.boost;msg(s.boost?'Full steam ahead!':'Boost disengaged');sfx(70,.15,'sawtooth');sync()}
 function lockedTarget(){const e=s.lockTarget;if(!s.lock||!e||e.hp<=0||e.retreat||!s.enemies.includes(e)||e.y<0||e.y>H)return null;const reach=s.weapon==='flame'&&!s.alt?WEAPONS.flame.range:340;return dist(cab(),e)<=reach?e:null}
 function designate(point,clear=false){
- const e=s.enemies.filter(v=>v.hp>0&&!v.retreat&&v.y>=0&&v.y<=H&&dist(v,point)<(v.k==='boss'?34:22)).sort((a,b)=>dist(a,point)-dist(b,point))[0];
+ const e=s.enemies.filter(v=>v.hp>0&&!v.retreat&&v.y>=0&&v.y<=H&&enemyAimDistance(v,point)<(v.k==='boss'?34:22)).sort((a,b)=>enemyAimDistance(a,point)-enemyAimDistance(b,point))[0];
  if(e)s.lockTarget=e;else if(clear)s.lockTarget=null
 }
 function lock(){if(!active()||cab().hp<=0)return;s.lock=!s.lock;if(!s.lock)s.lockTarget=null;else msg('Fire Lock armed · tap a hostile to track it.');sfx(s.lock?355:195,.06,'triangle');sync()}
@@ -379,8 +383,8 @@ function sync(){
  $('ammo').parentElement.dataset.critical=cargo<.65;$('time').parentElement.dataset.critical=s.t>s.r.par;
  $('objective').closest('.cabstrip').dataset.tone=s.gate||cargo<.65?'danger':s.mail?'good':'';
  for(const [k,id] of [['eng','engSource'],['mar','marSource']]){const node=$(id),prev=node.value,options=s.cars.filter(v=>v!==c&&v.hp>0&&v[k]>0).map(v=>({i:v.i,n:carName(v,v.i)+' ('+v[k]+')'}));const markup=options.length?options.map(v=>'<option value="'+v.i+'">'+v.n+'</option>').join(''):'<option value="-1">No available crew</option>';if(node.dataset.options!==markup){node.innerHTML=markup;node.dataset.options=markup;if(options.some(v=>String(v.i)===prev))node.value=prev;}node.disabled=!options.length;node.parentElement.hidden=options.length<2||(k==='mar'&&c.kind!=='freight')||c.hp<=0||c[k]>=5;} $('crewSources').hidden=$('engSource').parentElement.hidden&&$('marSource').parentElement.hidden;$('progress').textContent=Math.floor(s.d/s.r.len*100)+'%';$('ammo').textContent=totalSupply()+'/'+capacity();$('parts').textContent='$'+s.bounty;$('steam').textContent=(save.boost?Math.round(s.fuel*100)+'%':'—');$('time').textContent=Math.floor(s.t/60)+':'+String(Math.floor(s.t%60)).padStart(2,'0');
- [...$('cards').children].forEach((b,i)=>{const v=s.cars[i];b.classList.toggle('on',i===s.sel);b.setAttribute('aria-pressed',String(i===s.sel));b.dataset.hurt=v.flash>0;b.dataset.threat=s.enemies.some(e=>e.target===i&&e.warning&&e.hp>0);b.dataset.repair=(v.repairFlash||0)>.15;b.dataset.wreck=v.hp<=0;const h=b.querySelector('i');h.style.width=100*v.hp/v.max+'%';h.style.background=v.hp/v.max<.3?'#ef795c':'#a9bd78';b.querySelector('small').textContent=(v.hp<=0?'WRECK':Math.ceil(v.hp)+'HP')+(v.capacity?' · S'+v.supplies:'')+' E'+v.eng+' M'+v.mar});
- $('carName').textContent=carName(c,c.i);$('carInfo').textContent=c.hp<=0?'Destroyed — no repair':c.kind==='freight'?c.supplies+'/200 supplies · Armor '+c.armor:c.kind==='engine'?'Locomotive · Armor '+c.armor:'Manual turret · Armor '+c.armor;
+ [...$('cards').children].forEach((b,i)=>{const v=s.cars[i];b.classList.toggle('on',i===s.sel);b.setAttribute('aria-pressed',String(i===s.sel));b.dataset.hurt=v.flash>0;b.dataset.threat=s.enemies.some(e=>e.target===i&&e.warning&&e.hp>0);b.dataset.drill=s.enemies.some(e=>e.k==='drill'&&e.target===i&&e.drillState==='extract'&&e.hp>0);b.dataset.repair=(v.repairFlash||0)>.15;b.dataset.wreck=v.hp<=0;const h=b.querySelector('i');h.style.width=100*v.hp/v.max+'%';h.style.background=v.hp/v.max<.3?'#ef795c':'#a9bd78';b.querySelector('small').textContent=(v.hp<=0?'WRECK':Math.ceil(v.hp)+'HP')+(v.capacity?' · S'+v.supplies:'')+' E'+v.eng+' M'+v.mar});
+ $('carName').textContent=carName(c,c.i);$('carInfo').textContent=c.hp<=0?'Destroyed — no repair':c.kind==='freight'?c.supplies+'/200 supplies · Armor '+c.armor+(s.enemies.some(e=>e.k==='drill'&&e.target===c.i&&e.drillState==='extract'&&e.hp>0)?' · DRILLING!':''):c.kind==='engine'?'Locomotive · Armor '+c.armor:'Manual turret · Armor '+c.armor;
  caption('weapon','WEAPON',w.name);$('weapon').disabled=save.owned.length<2||cab().hp<=0;
  caption('engineer','ENGINEER',c.eng+' / 5 here');$('engineer').disabled=c.hp<=0||c.eng>=5||!s.cars.some(v=>v!==c&&v.hp>0&&v.eng>0);
  caption('marshal','MARSHAL',c.mar+' / 5 here');$('marshal').disabled=c.kind!=='freight'||c.hp<=0||c.mar>=5||!s.cars.some(v=>v!==c&&v.hp>0&&v.mar>0);
@@ -420,13 +424,13 @@ function heal(c,dt){c.repairFlash=Math.max(0,(c.repairFlash||0)-dt);if(c.hp<=0||
 function chooseVictim(k){
  const live=s.cars.filter(c=>c.hp>0);
  const cargo=live.filter(c=>c.supplies>0);
- const pool=k==='looter'&&cargo.length?cargo:live;
+ const pool=(k==='looter'||k==='drill')&&cargo.length?cargo:live;
  return pool[Math.floor(Math.random()*pool.length)]||s.cars[0];
 }
 function spawn(k,side=Math.random()<.5?-1:1,slot=0){
  const t=chooseVictim(k),hp=(k==='boss'?95:ENEMIES[k].hp)*(s.contract?1.15:1);
  const x=k==='boss'?X:clamp(t.x+side*(75+slot*9),15,W-15);
- s.enemies.push({k,x,y:-15-slot*17,side,target:t.i,hp,max:hp,age:0,cd:rnd(2.8,3.4)+slot*.65,phase:rnd(0,6.28),warning:false,vx:0,vy:0});
+ s.enemies.push({k,x,y:-15-slot*17,side,target:t.i,hp,max:hp,age:0,cd:rnd(2.8,3.4)+slot*.65,phase:rnd(0,6.28),warning:false,vx:0,vy:0,...(k==='drill'?{drillState:'approach',drillTime:0,drillExtension:0,drillAngle:side<0?0:Math.PI,drillRest:0,drillTick:0,drillStress:0,drillEscape:false}:{} )});
 }
 function sendWave(){
  const wave=WAVES[s.index][s.wave];if(!wave||s.d<s.r.len*wave[0])return;
@@ -435,7 +439,7 @@ function sendWave(){
  if(s.contract&&s.wave%3===0)spawn('speeder',sides[0]==='L'?1:-1,2);
  const label=ENEMIES[kind].label;
  msg(label+' · '+(sides.includes('L')&&sides.includes('R')?'BOTH SIDES':sides[0]==='L'?'LEFT FLANK':'RIGHT FLANK'));
- flag(label,kind==='looter'||kind==='drill'?'danger':'good',1.25);
+ flag(label,kind==='looter'||kind==='drill'?'danger':'good',1.25);if(kind==='drill')msg('DRILLCAR RAID · destroy the drill before it docks!');
 }
 function obstacle(k){if(k==='boss'){spawn(k);msg('COMMAND DIRIGIBLE APPROACHING!');flag('COMMAND DIRIGIBLE APPROACHING','danger',2.25);chime('alarm');return}if(k==='gate'){s.gate=true;s.boost=false;s.ramp=0;s.gateCount=s.index===0?2:s.index===1?3:4;
  const y=clamp(s.cars[0].y-28,18,H-36),x=trackRow(y).x;
@@ -450,7 +454,7 @@ function target(c,manual=false){const pref=manual?'Any':c.priority;if(pref==='No
  const reach=manual&&(s.weapon!=='flame'||s.alt)?340:w.range;
  const list=s.enemies.filter(e=>e.hp>0&&e.y>=-1&&e.y<H&&e.k!=='mail'&&dist(c,e)<=reach);
  const zone=e=>{const d=dist(engine,e);return d<30?0:d<88?1:2};
- const rank=e=>dist(c,e)+zone(e)*22+(e.targeted&&!manual?110:0)-(e.k==='generator'?350:e.event?160:e.k==='looter'?65:e.warning?40:0);
+ const rank=e=>dist(c,e)+zone(e)*22+(e.targeted&&!manual?110:0)-(e.k==='generator'?350:e.event?160:e.k==='drill'&&e.drillState==='extract'?110:e.k==='drill'||e.k==='looter'?65:e.warning?40:0);
  const preferred=list.filter(e=>pref==='Any'||category(e)===pref);const pool=preferred.length?preferred:list;return pool.sort((a,b)=>rank(a)-rank(b))[0]||null
 }
 function hostile(e,c,d,v=92){const a=Math.atan2(c.y-e.y,c.x-e.x);s.bad.push({x:e.x,y:e.y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,d,cargo:0,life:4})}
@@ -468,6 +472,78 @@ function predictedAim(c,e,speed){
  const lead=Math.min(.55,dist(c,e)/speed);
  return {x:clamp(e.x+(e.vx||0)*lead,0,W),y:clamp(e.y+(e.vy||0)*lead,0,H)};
 }
+function drillDock(c,side){
+ const a=c.heading||0,dx=Math.cos(a)*side,dy=Math.sin(a)*side;
+ return {x:c.x+dx*DRILL.dock,y:c.y+dy*DRILL.dock,angle:Math.atan2(-dy,-dx),contactX:c.x+dx*11,contactY:c.y+dy*11}
+}
+function drillTip(e,extension=e.drillExtension||0){
+ const a=e.drillAngle||0,length=DRILL.restTip+DRILL.travel*extension;
+ return {x:e.x+Math.cos(a)*length,y:e.y+Math.sin(a)*length-3}
+}
+function moveTo(e,x,y,maxStep){
+ const dx=x-e.x,dy=y-e.y,d=Math.hypot(dx,dy),q=d>0?Math.min(1,maxStep/d):0;
+ e.x+=dx*q;e.y+=dy*q;return d<=maxStep
+}
+function retractDrill(e,escape=false){
+ e.drillState='retract';e.drillTime=0;e.drillFrom=e.drillExtension;e.drillEscape=escape;e.warning=false
+}
+function retreatDrill(e,dt){
+ e.retreat=true;e.warning=false;e.drillExtension=0;e.x+=e.side*66*dt;e.y+=45*dt;
+ if(e.x<-36||e.x>W+36||e.y>H+32)e.hp=0
+}
+function tickDrill(e,dt,speed){
+ const px=e.x,py=e.y;
+ let c=s.cars[e.target];
+ const loaded=s.cars.filter(v=>v.hp>0&&v.supplies>0);
+ const valid=c&&c.hp>0&&c.supplies>0;
+ if(e.retreat){retreatDrill(e,dt);return}
+ if(e.age>ENEMIES.drill.life&&e.drillState!=='retract'){
+  if(e.drillExtension>0)retractDrill(e,true);else{retreatDrill(e,dt);return}
+ }
+ if(!valid&&e.drillState!=='retract'){
+  if(e.drillExtension>0)retractDrill(e,!loaded.length);
+  else if(loaded.length){c=loaded.reduce((a,b)=>dist(e,a)<dist(e,b)?a:b);e.target=c.i;e.drillState='approach';e.drillTime=0}
+  else{retreatDrill(e,dt);return}
+ }
+ const dock=c?drillDock(c,e.side):null,attached=e.drillState!=='approach';
+ // Attached vehicles follow the exact car normal through curves, not a stale screen position.
+ if(attached&&dock&&c.hp>0){e.x=dock.x;e.y=dock.y;e.drillAngle=dock.angle}
+ if(e.drillState==='approach'){
+  const reached=moveTo(e,dock.x,dock.y,DRILL.approach*dt);
+  e.drillAngle=Math.atan2(c.y-e.y,c.x-e.x);
+  e.drillRest=Math.max(0,e.drillRest-dt);e.warning=reached||dist(e,dock)<15;
+  if(reached&&e.drillRest<=0){e.x=dock.x;e.y=dock.y;e.drillAngle=dock.angle;e.drillState='extend';e.drillTime=0;e.drillStress=0;msg('DRILLCAR DOCKED · shoot it before the drill bites!');flag('DRILL INCOMING','danger',.9)}
+ }else{
+  if(e.drillState==='extend'||e.drillState==='extract'){
+   e.drillStress=speed>78?e.drillStress+dt:Math.max(0,e.drillStress-dt*2);
+   if(e.drillStress>=DRILL.boostBreak){retractDrill(e,true);msg('Boost shook off a drillcar!');flag('DRILL SHAKEN OFF','good',.9)}
+  }
+  e.drillTime+=dt;
+  if(e.drillState==='extend'){
+   e.drillExtension=clamp(e.drillTime/DRILL.extend,0,1);e.warning=true;
+   if(e.drillTime>=DRILL.extend){e.drillState='extract';e.drillExtension=1;e.drillTime=0;e.drillTick=DRILL.interval;msg('DRILLCAR EXTRACTING CARGO!');flag('CARGO BEING STOLEN','danger',1.1);sfx(95,.15,'sawtooth')}
+  }else if(e.drillState==='extract'){
+   e.warning=true;e.drillTick-=dt;
+   while(e.drillTick<=0&&c&&c.hp>0&&c.supplies>0&&e.hp>0){e.drillTick+=DRILL.interval;hurt(c,DRILL.damage,DRILL.cargo);const tip=drillTip(e);burst(tip.x,tip.y,'#ffc46d',5);if(!s.ended)sfx(105,.055,'triangle')}
+   if(e.drillTime>=DRILL.extract||!c||c.hp<=0||c.supplies<=0)retractDrill(e,!loaded.length)
+  }else if(e.drillState==='retract'){
+   e.drillExtension=Math.max(0,(e.drillFrom||0)*(1-e.drillTime/DRILL.retract));
+   if(e.drillTime>=DRILL.retract){
+    e.drillExtension=0;
+    if(e.drillEscape||e.age>ENEMIES.drill.life||!loaded.length){retreatDrill(e,dt)}
+    else{e.drillState='approach';e.drillRest=DRILL.rest;e.drillTime=0;e.drillStress=0}
+   }
+  }
+ }
+ e.vx=(e.x-px)/dt;e.vy=(e.y-py)/dt;
+}
+function flightHeight(e){return (e.k==='boss'?34:23)+(motion.matches?0:Math.sin(e.age*1.8+(e.phase||0))*3)}
+function enemyAimDistance(e,p){
+ if(e.k!=='drill')return dist(e,p);
+ const tip=drillTip(e),dx=tip.x-e.x,dy=tip.y-e.y,len=dx*dx+dy*dy;
+ const t=len?clamp(((p.x-e.x)*dx+(p.y-e.y)*dy)/len,0,1):0;
+ return Math.min(dist(e,p),Math.hypot(p.x-(e.x+t*dx),p.y-(e.y+t*dy)))
+}
 function tickEnemy(e,dt,speed){
  if(e.hp<=0)return;
  const engine=s.cars[0];
@@ -480,14 +556,15 @@ function tickEnemy(e,dt,speed){
   return
  }
  e.age+=dt;
+ if(e.k==='drill'){tickDrill(e,dt,speed);return}
  let c=s.cars[e.target];
  if(!c||c.hp<=0||e.k==='looter'&&c.supplies<=0&&s.cars.some(v=>v.hp>0&&v.supplies>0)){c=chooseVictim(e.k);e.target=c.i}
  if(e.k==='boss'){
-  const px=e.x,py=e.y;e.x=X+Math.sin(e.age*.8)*67;e.y+=clamp(37-e.y,-30*dt,30*dt);e.vx=(e.x-px)/dt;e.vy=(e.y-py)/dt;e.cd-=dt;e.warning=e.cd<.6;
+  const px=e.x,py=e.y;e.x=X+Math.sin(e.age*.8)*67;e.y+=clamp((37+(motion.matches?0:Math.sin(e.age*1.15)*4))-e.y,-30*dt,30*dt);e.vx=(e.x-px)/dt;e.vy=(e.y-py)/dt;e.cd-=dt;e.warning=e.cd<.6;
   if(e.cd<=0){for(const v of s.cars.filter(v=>v.hp>0).slice(0,e.hp<e.max/2?3:2))hostile(e,v,13);e.cd=e.hp<e.max/2?1.25:2.1;e.warning=false}
   return
  }
- const cfg=ENEMIES[e.k],close=e.k==='looter'||e.k==='drill',px=e.x,py=e.y;
+ const cfg=ENEMIES[e.k],close=e.k==='looter',px=e.x,py=e.y;
  if(e.age>cfg.life){
   e.warning=false;e.retreat=true;e.x+=e.side*60*dt;e.y+=44*dt;if(e.x<-25||e.x>W+25||e.y>H+25)e.hp=0;
  }else if(e.k==='turret'){
@@ -496,7 +573,7 @@ function tickEnemy(e,dt,speed){
  }else{
   const sway=close?5:e.k==='airship'?21:15;
   const tx=clamp(c.x+e.side*(cfg.range+Math.sin(e.age*1.8+e.phase)*sway),12,W-12);
-  const ty=c.y+Math.sin(e.age*1.35+e.phase)*(close?13:e.k==='airship'?39:29);
+  const ty=c.y+Math.sin(e.age*1.35+e.phase)*(close?13:e.k==='airship'?39:29)-(e.k==='airship'?flightHeight(e)*.28:0);
   e.x+=clamp(tx-e.x,-62*dt,62*dt);e.y+=clamp(ty-e.y,-76*dt,76*dt);
  }
  e.vx=(e.x-px)/dt;e.vy=(e.y-py)/dt;
@@ -506,15 +583,28 @@ function tickEnemy(e,dt,speed){
  e.cd-=dt;e.warning=e.cd<.65;
  if(e.cd<=0){
   if(e.k==='looter'){hurt(c,cfg.damage,c.supplies>0?10:0);if(!s.ended){msg(c.kind==='freight'?'LOOTER RAID · freight under attack':'LOOTER RAID · train under attack');ring(c.x,c.y,'#ffaf75',15)}}
-  else if(e.k==='drill'){hurt(c,cfg.damage);if(!s.ended)ring(c.x,c.y,'#ffad70',14)}
   else hostile(e,c,cfg.damage,e.k==='airship'?103:126);
   e.cd=cfg.delay;e.warning=false
  }
 }
+// Continuous segment/box collision. The drill head and extended shaft are hit targets too.
+function segmentBox(ax,ay,bx,by,l,r,t,b){
+ let lo=0,hi=1;
+ for(const [p,d,min,max] of [[ax,bx-ax,l,r],[ay,by-ay,t,b]]){
+  if(Math.abs(d)<1e-9){if(p<min||p>max)return false;continue}
+  const a=(min-p)/d,z=(max-p)/d;lo=Math.max(lo,Math.min(a,z));hi=Math.min(hi,Math.max(a,z));if(lo>hi)return false
+ }
+ return true
+}
 function projectileHit(b,e,px,py){
- const dx=b.x-px,dy=b.y-py,len=dx*dx+dy*dy,t=len?clamp(((e.x-px)*dx+(e.y-py)*dy)/len,0,1):0;
- const rx=e.k==='boss'?29:e.k==='airship'?15:e.event?12:11,ry=e.k==='boss'?19:12;
- return Math.abs(e.x-(px+t*dx))<rx&&Math.abs(e.y-(py+t*dy))<ry
+ if(e.k==='drill'){
+  const a=e.drillAngle||0,co=Math.cos(a),si=Math.sin(a);
+  const local=(x,y)=>{const dx=x-e.x,dy=y-e.y+3;return [dx*co+dy*si,-dx*si+dy*co]};
+  const [ax,ay]=local(px,py),[bx,by]=local(b.x,b.y);
+  return segmentBox(ax,ay,bx,by,-13,12,-11,11)||segmentBox(ax,ay,bx,by,10,DRILL.restTip+DRILL.travel*(e.drillExtension||0),-5,5)
+ }
+ const rx=e.k==='boss'?31:e.k==='airship'?20:e.event?12:11,ry=e.k==='boss'?24:e.k==='airship'?16:12;
+ return segmentBox(px,py,b.x,b.y,e.x-rx,e.x+rx,e.y-ry,e.y+ry)
 }
 function update(dt){
  if(dt<=0)return;
@@ -754,24 +844,151 @@ function drawCar(c){const x=c.x,y=c.y,w=c.kind==='cab'?s.weapon:c.weapon;
 }
 function depotSprite(c){const node=document.createElement('canvas');node.width=76;node.height=100;node.setAttribute('aria-hidden','true');const prev=g;try{g=node.getContext('2d');g.imageSmoothingEnabled=false;g.setTransform(2,0,0,2,0,0);carBody({...c,x:19,y:26,hp:150,max:150,angle:-Math.PI/2,flash:0},c.kind==='cab'?'cannon':c.weapon,0,false,true)}finally{g=prev}return node}
 
-function drawDirigible(e){const x=e.x,y=e.y,b=e.k==='boss',rx=b?28:15,ry=b?18:11;
- shadow(x-rx,y-ry,rx*2,ry*2);
- pixEllipse(x,y,rx,ry,'#262b27');pixEllipse(x,y-.5,rx-1,ry-1,'#806042');pixEllipse(x-.5,y-1,rx-2,ry-2,'#ad8454');
- for(let iy=-ry+3;iy<ry-2;iy+=.5){const a=iy/ry,ww=Math.sqrt(Math.max(0,1-a*a))*(rx-2);rect(x-ww,y+iy,ww*2,.5,a<-.45?'#d4b581':a<-.1?'#c29d69':a<.45?'#ad8454':'#8a613e')}
- for(const t of [-.62,-.32,0,.32,.62]){const xx=x+rx*t,yy=ry*Math.sqrt(1-t*t)-1;line(xx,y-yy,xx,y+yy,'#72543d',.7);line(xx+.5,y-yy+.6,xx+.5,y+yy-.6,'#d2b07a',.5)}
- for(const side of [-1,1]){const xx=x+side*(rx-3);iron(xx-2.5,y+2,5,7);rect(xx-1,y+2.5,2,5,'#c7a779');const a=Math.floor(e.age*15)%2;line(xx-3,y+6-a,xx+3,y+6+a,'#d5c8a4',1)}
- panelMetal(x-rx*.44,y+ry-4,rx*.88,7);for(let j=-rx*.34;j<rx*.34;j+=3)rect(x+j,y+ry-2,1.5,2,'#d1ad65');
- if(b){copper(x-10,y-3,20,8);panelMetal(x-7,y-2,14,6);for(const a of [-1,1]){iron(x+a*15-3,y+2,6,10);rect(x+a*15-1,y+7,2,6,'#333a34')}rect(x-2,y-.5,4,2,'#ffce83')}
+// Sprite stacking: independent, pixel-rasterized horizontal slices are cached
+// and then projected bottom-to-top. World y is not changed by cosmetic elevation.
+const SLICE_SCALE=2, SLICE_MODELS=new Map();
+function layerModel(key,w,h,count,painter){
+ if(SLICE_MODELS.has(key))return SLICE_MODELS.get(key);
+ const layers=[];
+ for(let z=0;z<count;z++){
+  const cv=document.createElement('canvas');cv.width=Math.ceil(w*SLICE_SCALE);cv.height=Math.ceil(h*SLICE_SCALE);
+  const ctx=cv.getContext('2d');ctx.imageSmoothingEnabled=false;ctx.setTransform(SLICE_SCALE,0,0,SLICE_SCALE,cv.width/2,cv.height/2);
+  const pixel=(x,y,c,size=.5)=>{ctx.fillStyle=c;ctx.fillRect(Math.round(x*2)/2,Math.round(y*2)/2,size,size)};
+  const box=(x,y,ww,hh,c)=>{if(ww<=0||hh<=0)return;ctx.fillStyle=c;ctx.fillRect(Math.round(x*2)/2,Math.round(y*2)/2,Math.round(ww*2)/2,Math.round(hh*2)/2)};
+  const oval=(x,y,rx,ry,c)=>{if(rx<=0||ry<=0)return;for(let iy=-ry;iy<=ry;iy+=.5){const xx=Math.sqrt(Math.max(0,1-(iy/ry)**2))*rx;box(x-xx,y+iy,xx*2+.5,.5,c)}};
+  painter({pixel,box,oval},z);layers.push(cv)
+ }
+ const m={w,h,layers};SLICE_MODELS.set(key,m);return m
 }
-function drawDrill(e){const x=e.x,y=e.y,dir=e.side<0?1:-1;shadow(x-9,y-11,18,22);
- // Orange metal palette sampled visually from the intact TEX_DrillcarBase texture; geometry is newly drawn.
- for(const side of [-1,1]){const a=y+side*8;rect(x-9,a-3.5,18,7,'#1d2521');rect(x-8,a-2.5,16,5,'#3f4940');for(let j=-7;j<8;j+=2)rect(x+j,a-2,1,4,'#6a7160')}
- rect(x-10,y-7,20,14,'#433020');rect(x-9,y-6,18,12,'#bd710d');rect(x-8,y-5,16,10,'#e29213');rect(x-8,y-5,16,1.5,'#ffbf3d');rect(x-8,y+3,16,1.5,'#ac5c08');
- for(let j=0;j<10;j++)rect(x-7+(j*7)%14,y-3+(j*3)%6,1,.5,j%2?'#f0a326':'#c7790c');
- panelMetal(x-5*dir-3,y-3,6,6);rect(x-5*dir-2,y-2,4,2,'#8eaba0');copper(x+dir*4-2,y-4,4,8);
- const spin=Math.floor(e.age*20)%4;
- for(let j=0;j<13;j++){const half=Math.max(.5,5.5-j*.4),xx=x+dir*(8+j);rect(xx-.5,y-half,1,half*2,'#343c35');rect(xx-.5,y-half+.5,1,Math.max(.5,half*2-1),((j+spin)%4<2)?'#9da49a':'#6c756d');if((j+spin)%4===0)rect(xx-.5,y-half+.5,.5,Math.max(.5,half),'#c1c6b4')}
- rect(x+dir*21,y-.5,1,1,'#d7d5ba');
+function drawSlices(model,x,y,angle=0,scale=1,step=.82){
+ // Round the translated ground origin to output pixels. Each horizontal slice
+ // rotates in the same local plane while its elevation shifts it up the view.
+ for(let z=0;z<model.layers.length;z++){
+  g.save();g.translate(Math.round(x*2)/2,Math.round((y-z*step*scale)*2)/2);g.rotate(angle);g.scale(scale,scale);
+  g.imageSmoothingEnabled=false;g.drawImage(model.layers[z],-model.w/2,-model.h/2,model.w,model.h);g.restore()
+ }
+}
+function crawlerModel(phase){
+ const tracks=['#212821','#414b40','#626b5b','#89917a'],panels=['#6b451f','#9b571f','#be7629','#de9936','#efb75e'];
+ return layerModel('crawler'+phase,30,26,9,({box,oval,pixel},z)=>{
+  if(z<=3){
+   for(const side of [-1,1]){
+    const ty=side*8.2;
+    oval(0,ty,12.3,3.7,tracks[0]);box(-10.5,ty-3.6,21,7.2,tracks[z]);
+    // Track cleats travel around the continuous belts rather than looking like wheels.
+    for(let i=-11;i<11;i+=2.5){const xx=i+phase*.8;if(xx<10.8)box(xx,ty-3.1,1.1,6.2,z===3?'#333c32':'#232d26')}
+    if(z===3){box(-10,ty-3.3,20,.8,'#a0a28c');box(-10,ty+2.6,20,.7,'#252b24');for(const hub of [-7,7]){oval(hub,ty,1.8,2,'#3c4540');oval(hub,ty,1,1,'#98a18b')}}
+   }
+  }
+  if(z<=5){
+   const c=panels[Math.min(4,z)];
+   box(-10,-5.9,19.5,11.8,'#3e382c');box(-9.5,-5.4,18.5,10.8,c);
+   if(z===4||z===5){box(-9,-5.2,17.5,.9,'#f0b963');box(-9,4.7,17.5,.8,'#955724');for(const yy of [-4,3.5])for(const xx of [-7,0,7])pixel(xx,yy,'#f5cf88',.9);for(let xx=-2;xx<4;xx+=1.5)box(xx,-2, .6,4,'#65492c')}
+  }
+  // Raised rear driving cab, stepped armor and forward drive collar.
+  if(z>=4&&z<=8){
+   const cut=(z-4)*.22;
+   box(-9+cut,-4.3+cut,7.5-cut*2,8.6-2*cut,z<6?'#493d2e':'#a46932');
+   if(z>=6){box(-4.4-cut,-3.1,2.2,6.2,'#2c473e');box(-4.4-cut,-3, .7,5.5,'#a2bfb0');box(-8+cut,-3.2,2.5,1,'#e7aa50')}
+   if(z===8){box(-8,-3.3,4.6,6.6,'#444c40');box(-7.5,-3,3.4,.8,'#9ca38c');box(-7,-1.3,2.7,2.6,'#a6743d')}
+  }
+  if(z>=2&&z<=5){box(7,-3.8,5.4,7.6,'#303a34');box(7.5,-3.1,4.5,6.2,z===5?'#d29e54':'#8c714d');box(10,-2,3,4,'#818d83')}
+ })
+}
+function bitModel(phase){
+ const steel=['#343934','#566158','#859185','#b1b9a6','#d6d8bc'];
+ return layerModel('bit'+phase,20,13,9,({box,pixel},z)=>{
+  const dz=(z-4)*1.05;
+  // True shrinking cross sections form a conical helix, not just a flat triangle.
+  for(let x=-8;x<7.5;x+=.5){
+   const r=Math.max(.65,4.8-(x+8)*.265);
+   if(Math.abs(dz)>r)continue;
+   const half=Math.sqrt(Math.max(0,r*r-dz*dz));
+   for(let y=-half;y<=half;y+=.5){
+    const helix=((x+8)*1.8+Math.atan2(dz,y)*2+phase)%5;
+    const groove=(helix+5)%5<1.5;
+    const light=clamp(Math.round(2.0+dz*.36-y*.16)-(groove?1:0),0,4);
+    pixel(x,y,steel[light])
+   }
+  }
+  if(z>=2&&z<=6)box(-9,-2.2,2.5,4.4,z===6?'#a89b76':'#4b5b50')
+ })
+}
+function airshipModel(boss){
+ const skin=boss?['#4b3330','#724337','#a05a43','#c27f55','#e3b278','#f1d19c']:['#594b38','#8b6e47','#ac8b57','#cda76b','#ebca91','#f4dda9'];
+ return layerModel(boss?'airship-command':'airship-scout',48,34,22,({pixel,box,oval},z)=>{
+  // Suspended gondola and tail fins occupy separate, lower slices.
+  if(z<6){
+   const r=z===0?2.5:z===5?3.5:4.3;
+   oval(0,6.0,10.8,r,'#293229');oval(0,6,9.7,Math.max(.8,r-.6),z<3?'#5c4938':'#96805a');
+   if(z>=3){for(let x=-7;x<=7;x+=4){box(x,7.0,2.8,1.7,'#34554e');box(x,7,2.8,.5,'#a5c3a4')}}
+   if(z===5){box(-7,4,14,1.1,'#e3ba72');box(-1,8.6,2.5,1,'#413d34')}
+   if(boss&&z>1){for(const side of [-1,1]){box(side*9-2,3,4,7,'#353b34');box(side*9-1.3,3.5,2.6,2,'#d1a05f')}}
+  }
+  if(z>=4&&z<=11){
+   for(const x of [-8,8]){box(x-.5,1,1,7,'#71624f');box(x-1,5,2,1.5,'#a9a17b')}
+   for(let x=-23;x<-15;x+=.5){const width=1+(x+23)*.65;box(x,-width,.6,width*2,z>=8?'#a87549':'#514737')}
+  }
+  if(z<6)return;
+  const zz=(z-13.0)/7.7;if(Math.abs(zz)>=1)return;
+  const rx=19.4,ry=10.7,r=Math.sqrt(1-zz*zz);
+  // Each voxel is lit from the upper-left. Panel seams are integral to the
+  // cross section so the curvature survives sprite rotation at pixel resolution.
+  for(let y=-ry*r;y<=ry*r;y+=.5){
+   const hw=rx*Math.sqrt(Math.max(0,r*r-(y/ry)**2));
+   for(let x=-hw;x<=hw;x+=.5){
+    const nx=x/rx,ny=y/ry,lit=.50-.12*nx-.29*ny+.35*zz;
+    const seam=Math.abs(((x+24.8)%6+6)%6-3)<.42;
+    const shade=clamp(Math.round(lit*5)-(seam?1:0),0,5);
+    pixel(x,y,skin[shade]);
+    if(z>=16&&seam&&ny<-.15&&Math.abs(nx)<.8)pixel(x,y,skin[Math.min(5,shade+1)])
+   }
+  }
+  // Small riveted keel cap and a brass navigation strip above the main envelope.
+  if(z===13){box(-20,-1,2,2,'#483c32');box(17,-1,3,2,'#78654c')}
+  if(z===20){box(-4,-1,8,2,boss?'#c69a61':'#ead4a0')}
+ })
+}
+function drawAirShadow(e){
+ const height=flightHeight(e),scale=e.k==='boss'?1.6:1,xx=e.x+height*.38,yy=e.y+height;
+ // It is cast separately on the terrain before the train and airborne sprites.
+ g.globalAlpha=.13;pixEllipse(xx+1,yy+2,21*scale,11*scale,'#31271e');
+ g.globalAlpha=.19;pixEllipse(xx,yy,18.3*scale,8.5*scale,'#282b22');
+ g.globalAlpha=1
+}
+function drawDirigible(e){
+ const x=e.x,y=e.y,b=e.k==='boss',scale=b?1.55:1;
+ const sway=motion.matches?0:Math.sin(e.age*.95+(e.phase||0))*.075;
+ drawSlices(airshipModel(b),x,y+11*scale,sway,scale,.86);
+ // Rotating engine nacelles and hanging fins create readable motion apart from the ground shadow.
+ const phase=motion.matches?0:Math.floor(e.age*23)%4;
+ for(const side of [-1,1]){
+  const xx=x+side*15.8*scale,yy=y+8.8*scale;
+  iron(xx-2.6*scale,yy-2.1*scale,5.2*scale,4.2*scale);brass(xx-1.6*scale,yy-1.5*scale,3.2*scale,3.0*scale);
+  const a=(phase*Math.PI/4)+side*.2,r=4.3*scale;line(xx-Math.cos(a)*r,yy-Math.sin(a)*r,xx+Math.cos(a)*r,yy+Math.sin(a)*r,'#ebd6a9',.85*scale);line(xx-Math.sin(a)*r,yy+Math.cos(a)*r,xx+Math.sin(a)*r,yy-Math.cos(a)*r,'#777f71',.75*scale);
+  rect(xx-.7*scale,yy-.7*scale,1.4*scale,1.4*scale,'#f6dc9b');
+ }
+}
+function drawDrill(e){
+ const x=e.x,y=e.y,a=e.drillAngle||0,co=Math.cos(a),si=Math.sin(a),ext=e.drillExtension||0;
+ const phase=motion.matches?0:Math.floor(e.age*14)%3,rotation=motion.matches?0:Math.floor(e.age*(e.drillState==='extract'?35:17))%6;
+ // Normal-mounted crawler body, telescoping shaft, and separate spinning cone.
+ shadow(x-12,y-10,24,20);
+ drawSlices(crawlerModel(phase),x,y+1,a,1,.79);
+ const length=DRILL.restTip+DRILL.travel*ext,base=length-15.5;
+ const at=u=>({x:x+co*u,y:y+si*u-3});
+ const head=at(base+8),p=at(9),q=at(base+1);
+ line(p.x,p.y,q.x,q.y,'#29382f',6);line(p.x,p.y-1,q.x,q.y-1,'#aeb2a0',2.8);line(p.x,p.y+1,q.x,q.y+1,'#58665b',1.3);
+ // Visible extension rod and collars move with simulation progress.
+ const collar=at(Math.max(10,base-2));pixEllipse(collar.x,collar.y,3.1,2.9,'#90764a');pixEllipse(collar.x,collar.y,2.1,2,'#d5b275');
+ drawSlices(bitModel(rotation),head.x,head.y+3.1,a,1,.79);
+ if(e.drillState==='extract'){
+  const tip=drillTip(e);pixEllipse(tip.x,tip.y,3.5,2.8,'#4c3428');
+  const f=motion.matches?.5:(e.age*4)%1;
+  for(let i=0;i<4;i++){const u=length-((f+i*.25)%1)*(length-10),p=at(u);rect(p.x-.7,p.y-1,1.5,1.5,i%2?'#fff0ad':'#efad55')}
+  if(!motion.matches)for(let i=0;i<5;i++){const f=((e.age*9+i*.17)%1),ang=i*1.26;line(tip.x+Math.cos(ang)*f*3,tip.y+Math.sin(ang)*f*3,tip.x+Math.cos(ang)*f*9,tip.y+Math.sin(ang)*f*9,'#ffd48b',.8)}
+  rect(tip.x-2,tip.y-8,4,1.2,'#ffd693')
+ }
 }
 function drawRaider(e){
  const x=e.x,y=e.y,side=e.side,k=e.k,loot=k==='looter',stationary=k==='turret';
@@ -794,11 +1011,12 @@ function drawEnemy(e){const x=e.x,y=e.y,k=e.k;
  else if(k==='airship'||k==='boss')drawDirigible(e);
  else if(k==='drill')drawDrill(e);
  else drawRaider(e);
- const w=k==='boss'?52:19;rect(x-w/2,y-(k==='boss'?24:17),w,2,'#6f3f32');rect(x-w/2,y-(k==='boss'?24:17),w*e.hp/e.max,2,'#eac47a')}
+ const w=k==='boss'?56:k==='airship'?34:k==='drill'?23:19,top=k==='boss'?29:k==='airship'?21:k==='drill'?19:17;
+ rect(x-w/2,y-top,w,2,'#6f3f32');rect(x-w/2,y-top,w*e.hp/e.max,2,e.k==='drill'&&e.drillState==='extract'?'#ffb765':'#eac47a')}
 function attackWarning(e){
  if(!e.warning||e.event||e.hp<=0||e.retreat)return;
  const c=s.cars[e.target];if(!c||c.hp<=0)return;
- const color=e.k==='looter'?'#ffe29b':'#ffa587';
+ const color=e.k==='looter'||e.k==='drill'?'#ffe29b':'#ffa587';if(e.k==='drill'&&e.drillState==='extract')return;
  const range=dist(e,c),steps=Math.max(1,Math.floor(range/7));
  g.globalAlpha=.75;
  for(let i=0;i<steps;i++){const a=i/steps,b=(i+.43)/steps;line(e.x+(c.x-e.x)*a,e.y+(c.y-e.y)*a,e.x+(c.x-e.x)*b,e.y+(c.y-e.y)*b,color,.9)}
@@ -808,9 +1026,9 @@ function draw(){
  // Translate only the landscape+sprites; inputs and gauges remain in world coordinates.
  const shake=motion.matches?0:s.shake*7;
  rect(0,0,W,H,'#352720');g.save();g.translate(shake*Math.sin(s.visual*99),shake*Math.cos(s.visual*111)*.6);
- terrain();drawCouplers();for(const c of s.cars)drawCar(c);atmosphere();
+ terrain();for(const e of s.enemies)if(e.k==='airship'||e.k==='boss')drawAirShadow(e);drawCouplers();for(const c of s.cars)drawCar(c);atmosphere();
  for(const e of s.enemies)attackWarning(e);
- for(const e of s.enemies){drawEnemy(e);if(e.impact>0&&!motion.matches){const r=e.k==='boss'?15:8;g.globalAlpha=e.impact*5;line(e.x-r,e.y-4,e.x+r,e.y+4,'#fff2cd',1.5);g.globalAlpha=1}}
+ for(const e of [...s.enemies.filter(v=>v.k!=='airship'&&v.k!=='boss'),...s.enemies.filter(v=>v.k==='airship'||v.k==='boss')]){drawEnemy(e);if(e.impact>0&&!motion.matches){const r=e.k==='boss'?15:8;g.globalAlpha=e.impact*5;line(e.x-r,e.y-4,e.x+r,e.y+4,'#fff2cd',1.5);g.globalAlpha=1}}
  for(const c of s.cars)if(c.kick>.068&&c.hp>0){
   const a=c.angle,x=c.x+Math.cos(a)*17,y=c.y+Math.sin(a)*17;
   const color=WEAPONS[c.muzzleKind]?.color||'#ffe19b';
@@ -828,4 +1046,5 @@ function draw(){
 function frame(now){const dt=last?clamp((now-last)/1000,0,.05):0;last=now;if(s?.transition){fxClock(dt);if(s.visual>=s.transition.until)revealResults(s.transition.win);else draw()}else if(active()){if(!s.paused){fxClock(dt);update(dt);ui+=dt;if(ui>.12&&active()){sync();ui=0}}if(active()||s?.transition)draw()}requestAnimationFrame(frame)}
 show('depot');depot();tab('equipment');requestAnimationFrame(frame);
 </script></body></html>
+
 
