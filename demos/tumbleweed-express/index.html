@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><title>Tumbleweed Express — Railroad Command</title><style>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><meta name="build" content="tactical-rail-20261218"><title>Tumbleweed Express — Railroad Command</title><style>
 :root{color-scheme:dark;--gold:#edbc72;--line:#70543c;--panel:#302720;--muted:#c4a88b;--green:#a5bf80}*{box-sizing:border-box}body{margin:0;background:#211c19;color:#f3dfbd;font:13px ui-monospace,monospace;overscroll-behavior:none}main{max-width:510px;margin:auto;padding:8px 8px max(8px,env(safe-area-inset-bottom))}h1,h2,h3,p{margin:0}h1{color:var(--gold);font-size:20px}h2{color:var(--gold);font-size:16px}h3{color:var(--gold);font-size:13px}p,small{color:var(--muted);line-height:1.4}small{font-size:10px}header,.row{display:flex;align-items:center;justify-content:space-between;gap:6px}header{border-bottom:2px solid var(--line);padding-bottom:6px;margin-bottom:6px}button{font:inherit;color:inherit;background:#423228;border:1px solid var(--line);border-radius:4px;min-height:43px;padding:6px;touch-action:manipulation;cursor:pointer}button:disabled{opacity:.4}button.on,button.primary{background:#715033;border-color:#d3a365;color:#ffdf9d}button:focus-visible{outline:2px solid var(--gold)}.panel{padding:9px;border:1px solid var(--line);border-radius:4px;background:var(--panel);margin:7px 0}.panel h3{margin-bottom:6px}.tabs{display:flex;gap:5px}.tabs button{flex:1}.shop{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 0;border-bottom:1px solid #4e3d30}.shop:last-child{border:0}.shop b,.shop small{display:block}.shop button{min-width:80px}.chips{display:flex;flex-wrap:wrap;gap:4px;margin:8px 0}.chip{background:#493629;border:1px solid var(--line);padding:5px;color:var(--gold);font-size:11px}.route{display:block;text-align:left;width:100%;margin:5px 0}.route small{display:block}.wide{width:100%}.note{color:var(--gold);font-size:11px;margin:6px 0;min-height:15px}.money{font-size:19px;color:var(--gold)}[hidden]{display:none!important}.stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px}.stat{background:var(--panel);border:1px solid var(--line);padding:4px;min-width:0}.stat small,.stat b{display:block;white-space:nowrap;overflow:hidden}.stat b{font-size:15px}.field{position:relative;display:flex;justify-content:center;background:#171715;border:1px solid var(--line);height:clamp(185px,calc(100dvh - 318px),530px);margin:5px 0;overflow:hidden}canvas{height:100%;width:auto;max-width:100%;object-fit:contain;image-rendering:pixelated;touch-action:none}.cards{display:grid;gap:3px;margin:5px 0}.car{min-width:0;padding:4px;text-align:left;font-size:10px;min-height:42px}.car b{display:block;overflow:hidden;white-space:nowrap}.hp{background:#713c34;height:5px;margin:4px 0}.hp i{display:block;height:100%;background:var(--green)}.actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.actions button{font-size:11px;min-height:40px;text-align:left}.actions small{display:block;font-size:9px}.detail{min-height:19px;font-size:11px;margin:4px 0}.detail b{color:var(--gold)}.overlay{position:absolute;inset:0;display:grid;place-items:center;background:#17120fc7;padding:12px}.dialog{background:#30251f;border:2px solid #c79860;padding:12px;max-width:270px;text-align:center}.dialog p{margin:8px 0}.dialog button{width:100%;margin-top:4px}.stars{color:var(--gold);font-size:29px;letter-spacing:4px}.report{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0}.report div{background:#44342a;padding:8px}.report b{display:block;font-size:19px;color:var(--gold)}.check{display:flex;gap:8px;align-items:center;margin:8px 0}.check input{width:20px;height:20px;accent-color:var(--gold)}.mini{min-height:29px;font-size:10px}.foot{margin:8px 0;font-size:10px}@media(max-height:650px){.field{height:clamp(165px,calc(100dvh - 285px),350px)}.actions button{min-height:35px}.car{min-height:36px}}
 
 :root{--gold:#f1cb80;--line:#8e6b3f;--panel:#30231c;--muted:#cdb18b}body{background:radial-gradient(ellipse at 50% 5%,#493426 0,#211b18 55%,#151410 100%);font-family:ui-monospace,Consolas,monospace}main{max-width:540px}header{border-image:linear-gradient(90deg,#51432c,#ddb576,#51432c) 1}h1{letter-spacing:1px;text-shadow:2px 2px #150d09,0 0 14px #f3bc6a33}h2,h3{letter-spacing:.4px}.panel,.dialog{position:relative;background:repeating-linear-gradient(0deg,#5b35192a 0px,#5b35192a 1px,#38251b00 2px,#38251b00 4px),linear-gradient(120deg,#432b1b,#30251f 50%,#38251b);border:2px solid #89693d;box-shadow:inset 0 0 0 2px #251a13,0 3px 0 #100e0a}.panel:before,.panel:after{content:"";position:absolute;top:2px;width:7px;height:7px;background:#bc9454;box-shadow:inset 1px 1px #f9d99d;pointer-events:none}.panel:before{left:2px}.panel:after{right:2px}button{background:linear-gradient(#5c412b,#38271e);border-color:#927149;box-shadow:inset 0 1px #b48d5a55,0 2px #16110d;border-radius:3px}button.primary{background:linear-gradient(#87603b,#684124);color:#fff0c4;border-color:#e3b978}button.on{background:linear-gradient(#795936,#543a28);box-shadow:inset 0 0 0 1px #d7ac65}.field{border:3px ridge #ac854a;background:#29231b;height:clamp(180px,calc(100dvh - 342px),560px)}.stats .stat{background:linear-gradient(#382b21,#251c17);border-color:#87643c}.stat b{color:#f5d797}.cards{grid-template-columns:repeat(3,minmax(0,1fr))}.car{min-height:43px}.hp{height:6px;border:1px solid #201914}.car small{font-size:9px}.weaponbar{margin-top:5px}#crewSources{margin:5px 0;font-size:10px;gap:4px}#crewSources label{flex:1;min-width:0}#crewSources select{display:block;width:100%;height:32px;color:#efdcba;background:#33261e;border:1px solid #927149;font:11px monospace}.weaponbar #meter{flex:1;font-size:10px;color:#d4c097;text-align:center}.shop{padding:9px 0}.shop button{font-size:11px}.trainrow{display:flex;gap:4px;overflow-x:auto;padding:4px 0}.trainrow button{flex:1;min-width:70px;font-size:10px;padding:4px}.trainrow canvas{width:50px;height:54px;margin:auto;display:block;image-rendering:pixelated}.shopgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:4px}.shopgrid button{font-size:11px;text-align:left}.shopgrid small{display:block}.depotTools{display:flex;gap:4px;margin:6px 0}.depotTools button{flex:1;font-size:11px}.label{color:#f1cb80;font-size:12px}.muted{color:#b59b7b}.foot{font-size:10px}@media(max-height:650px){.field{height:clamp(150px,calc(100dvh - 300px),360px)}.actions button,.car{min-height:34px}.weaponbar button{min-height:28px}}@media(min-width:720px){main{max-width:620px}.field{height:560px}}
@@ -107,9 +107,27 @@ button:focus-visible{outline-offset:2px}
 #results[data-win="true"] .report div:last-child{background:#e3e5a9;border-color:#95945e}
 @media(max-height:650px){#battle .field{height:clamp(175px,calc(100dvh - 318px),345px)}}
 @media(prefers-reduced-motion:reduce){button,.gauge i,#battle .hp i{transition:none}#results .dispatch .stars span,#battle .callout.pop{animation:none}}
+/* Compact command deck and explicit weapon readiness. */
+#battle .command-car{display:grid;grid-template-columns:20px minmax(0,1fr);align-items:center;column-gap:4px;padding:4px 3px}
+.command-car canvas{grid-column:1;grid-row:1 / span 3;width:20px;height:30px;max-width:100%;margin:auto;image-rendering:pixelated;pointer-events:none}
+.command-car b,.command-car .hp,.command-car small{grid-column:2;margin:0;min-width:0}
+.command-car small{line-height:1.1;overflow-wrap:anywhere}
+.command-car .hp{height:5px;margin:2px 0}
+
+.arms{display:flex;gap:4px;margin:5px 0}.arms button{flex:1 1 0;min-width:0;min-height:38px;padding:4px 2px;font-size:10px;letter-spacing:.02em}
+.arms button small{display:block;font-size:9px;white-space:nowrap}.arms button.on{color:#fff2c8}.arms button[data-hot="true"]{color:#ffb18c;border-color:#ca774d}
+#battle #weaponGauge.heat{background:linear-gradient(90deg,#e2c184,#df8647,#d75e43)}
+#battle #meter[data-low="true"] .gauge i{background:#ff946b}
+#battle #combo{min-height:40px;max-width:46%;text-align:left;white-space:normal}#battle #combo small{display:block}
+#battle #cards .car[data-threat="true"]{border-color:#f49465;box-shadow:inset 0 0 0 1px #ef8c58}
+#battle #cards .car[data-wreck="true"] .hp{background:#3c2822}
+#battle .weaponbar #meter{max-width:none}
+#battle .stat[data-critical="true"] .gauge i{background:#ff8f73}
+@media(max-width:540px){#battle .field{height:clamp(180px,calc(100dvh - 387px),540px)}#battle .actions button{min-height:42px}}
+@media(max-height:650px){#battle .field{height:clamp(155px,calc(100dvh - 345px),350px)}}
 </style></head><body><main>
-<section id="depot"><header><div><small>AMERICAN WEST · 1885</small><h1>TUMBLEWEED EXPRESS</h1><small>RAILROAD COMMAND · WESTERN DIVISION</small></div><div><small>FUNDS</small><div class="money" id="cash"></div></div></header><div class="tabs dispatch-tabs"><button id="equipmentTab" class="on">EQUIPMENT</button><button id="routesTab"><i aria-hidden="true"></i>SHIP OUT</button><button id="mailTab">MAIL</button></div><div class="panel"><h2>Company Warehouse</h2><p>Dirigibaus rules the sky. Restore the railway and deliver freight to isolated settlements. Begin with a cannon-equipped caboose and one engineer. Ship Out opens the first route; enable Fire Lock in battle to manage crew while shooting.</p><div class="chips" id="train"></div><small id="crew"></small></div><div class="panel" id="equipmentPanel"><h3>Outfit the train</h3><div id="shop"></div></div><div class="panel" id="routesPanel" hidden><h3>Route map</h3><div id="routes"></div><label class="check"><input type="checkbox" id="contract">Accept bonus shipping contract</label><p id="brief"></p><button id="depart" class="wide primary">DEPART →</button></div><div class="panel" id="mailPanel" hidden><h3>Recovered telegrams</h3><div id="mail"></div></div><div class="note" id="depotNote"></div><div class="row"><small>Progress saved on this device</small><button id="reset" class="mini">RESET CAMPAIGN</button></div><p class="foot">Unofficial, source-informed browser demake of the 2016 game. Original procedural pixel art; compact prototype campaign.</p></section>
-<section id="battle" hidden><header><div><small>TRAVEL DEFENSE</small><h2 id="title"></h2></div><button id="pause" class="mini">PAUSE</button></header><div class="stats"><div class="stat"><small>ROUTE</small><b id="progress"></b><span class="gauge" aria-hidden="true"><i id="routeGauge"></i></span></div><div class="stat"><small>SUPPLIES</small><b id="ammo"></b><span class="gauge cargo" aria-hidden="true"><i id="cargoGauge"></i></span></div><div class="stat"><small>SALVAGE</small><b id="parts"></b></div><div class="stat"><small>STEAM</small><b id="steam"></b><span class="gauge" aria-hidden="true"><i id="steamGauge"></i></span></div><div class="stat"><small>TIME</small><b id="time"></b><span class="gauge" aria-hidden="true"><i id="timeGauge"></i></span></div></div><div class="cabstrip"><div><small id="objective"></small><div class="note" id="log" role="status"></div></div><button id="lock"></button></div><div class="field"><canvas id="canvas" width="512" height="704" aria-label="Vertical train combat; touch to aim and fire"></canvas><div class="frame-trim" aria-hidden="true"></div><div id="callout" class="callout" hidden aria-hidden="true"></div><div id="overlay" class="overlay" hidden><div class="dialog"><h2>Train command</h2><p>Battle paused. Reassign crew and manage supplies below, or return to combat.</p><button id="resume" class="primary">RESUME</button><button id="abort">ABANDON ROUTE</button></div></div></div><div id="cards" class="cards"></div><div class="detail row"><b id="carName"></b><small id="carInfo"></small></div><div class="actions"><button id="weapon"></button><button id="engineer" aria-label="Move an engineer to the selected car"></button><button id="marshal" aria-label="Move a marshal to the selected car"></button><button id="priority"></button><button id="boost"></button></div><div class="row" id="crewSources"><label class="muted">Engineer from <select id="engSource" aria-label="Engineer donor car"></select></label><label class="muted">Marshal from <select id="marSource" aria-label="Marshal donor car"></select></label></div><div class="row weaponbar"><button id="alt" class="mini"></button><div id="meter"><span id="meterLabel"></span><span class="gauge" aria-hidden="true"><i id="weaponGauge"></i></span></div><button id="combo" class="mini"></button></div><div class="row"><small>Audio</small><button id="sound" class="mini">SFX ON</button></div><p class="foot">Drag to fire · Fire lock keeps firing while you command crew · Select a car to change targeting.</p></section>
+<section id="depot"><header><div><small>AMERICAN WEST · 1885</small><h1>TUMBLEWEED EXPRESS</h1><small>RAILROAD COMMAND · WESTERN DIVISION</small></div><div><small>FUNDS</small><div class="money" id="cash"></div></div></header><div class="tabs dispatch-tabs"><button id="equipmentTab" class="on">EQUIPMENT</button><button id="routesTab"><i aria-hidden="true"></i>SHIP OUT</button><button id="mailTab">MAIL</button></div><div class="panel"><h2>Company Warehouse</h2><p>Dirigibaus rules the sky. Restore the railway and deliver freight to isolated settlements. Your crew defends the freight while you operate the caboose gun. Move engineers to damaged cars, assign marshals to turrets, and buy upgrades between deliveries. Ship Out opens the route map.</p><div class="chips" id="train"></div><small id="crew"></small></div><div class="panel" id="equipmentPanel"><h3>Outfit the train</h3><div id="shop"></div></div><div class="panel" id="routesPanel" hidden><h3>Route map</h3><div id="routes"></div><label class="check"><input type="checkbox" id="contract">Accept bonus shipping contract</label><p id="brief"></p><button id="depart" class="wide primary">DEPART →</button></div><div class="panel" id="mailPanel" hidden><h3>Recovered telegrams</h3><div id="mail"></div></div><div class="note" id="depotNote"></div><div class="row"><small>Progress saved on this device</small><button id="reset" class="mini">RESET CAMPAIGN</button></div><p class="foot">Unofficial, source-informed browser demake of the 2016 game. Original procedural pixel art; compact prototype campaign.</p></section>
+<section id="battle" hidden><header><div><small>TRAVEL DEFENSE</small><h2 id="title"></h2></div><button id="pause" class="mini">PAUSE</button></header><div class="stats"><div class="stat"><small>ROUTE</small><b id="progress"></b><span class="gauge" aria-hidden="true"><i id="routeGauge"></i></span></div><div class="stat"><small>SUPPLIES</small><b id="ammo"></b><span class="gauge cargo" aria-hidden="true"><i id="cargoGauge"></i></span></div><div class="stat"><small>SALVAGE</small><b id="parts"></b></div><div class="stat"><small>STEAM</small><b id="steam"></b><span class="gauge" aria-hidden="true"><i id="steamGauge"></i></span></div><div class="stat"><small>TIME</small><b id="time"></b><span class="gauge" aria-hidden="true"><i id="timeGauge"></i></span></div></div><div class="cabstrip"><div><small id="objective"></small><div class="note" id="log" role="status"></div></div><button id="lock"></button></div><div class="field"><canvas id="canvas" width="512" height="704" aria-label="Vertical train combat; touch to aim and fire"></canvas><div class="frame-trim" aria-hidden="true"></div><div id="callout" class="callout" hidden aria-hidden="true"></div><div id="overlay" class="overlay" hidden><div class="dialog"><h2>Train command</h2><p>Battle paused. Reassign crew and manage supplies below, or return to combat.</p><button id="resume" class="primary">RESUME</button><button id="abort">ABANDON ROUTE</button></div></div></div><div id="cards" class="cards"></div><div class="detail row"><b id="carName"></b><small id="carInfo"></small></div><div class="actions"><button id="weapon"></button><button id="engineer" aria-label="Move an engineer to the selected car"></button><button id="marshal" aria-label="Move a marshal to the selected car"></button><button id="priority"></button><button id="boost"></button></div><div class="row" id="crewSources"><label class="muted">Engineer from <select id="engSource" aria-label="Engineer donor car"></select></label><label class="muted">Marshal from <select id="marSource" aria-label="Marshal donor car"></select></label></div><div id="arms" class="arms" hidden aria-label="Caboose weapons"></div><div class="row weaponbar"><button id="alt" class="mini"></button><div id="meter"><span id="meterLabel"></span><span class="gauge" aria-hidden="true"><i id="weaponGauge"></i></span></div><button id="combo" class="mini"></button></div><div class="row"><small>Audio</small><button id="sound" class="mini">SFX ON</button></div><p class="foot">Drag to aim and fire · Red attack lines warn of incoming raids · Fire Lock: tap a hostile to track it while moving crew · Shift fire between sides to keep cargo safe.</p></section>
 <section id="results" hidden><header><h1 id="resultTitle"></h1><small>DISPATCH REPORT</small></header><div class="panel dispatch"><div id="stars" class="stars"></div><p id="summary"></p><div id="report" class="report"></div></div><div class="tabs"><button id="replay">REPLAY</button><button id="back">WAREHOUSE</button><button id="nextRoute" class="primary" hidden>NEXT ROUTE →</button></div></section></main>
 <script>
 'use strict';
@@ -117,7 +135,7 @@ const $=id=>document.getElementById(id),cv=$('canvas'),W=256,H=352,X=128;let g=c
 g.imageSmoothingEnabled=false;g.setTransform(2,0,0,2,0,0);
 const clamp=(x,a,b)=>Math.max(a,Math.min(b,x)), rnd=(a,b)=>a+Math.random()*(b-a),dist=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y);
 const ROUTES=[
-{name:'1–1 Cactus Plains',land:0,len:2350,par:65,pay:600,goal:10,desc:'Wind through Twin Buttes before the raiders close in.'},
+{name:'1–1 Cactus Plains',land:0,len:2350,par:65,pay:600,goal:10,desc:'Escort the freight through raider ambushes and a two-generator blockade.'},
 {name:'1–2 Copper Canyon',land:1,len:2880,par:90,pay:850,goal:15,desc:'Bridge controls, track explosives and a fortified gate.'},
 {name:'1–3 Dirigibaus Oilworks',land:2,len:3350,par:115,pay:1200,goal:20,desc:'Generator blockade and the command dirigible.'}];
 const WEAPONS={
@@ -127,9 +145,20 @@ tnt:{name:'TNT launcher',alt:'Dynamite',price:800,altPrice:400,tiers:[600,600,60
 tesla:{name:'Tesla cannon',alt:'Tesla ball',price:1000,altPrice:500,tiers:[1000,1000,2000],damage:2.2,delay:.24,range:230,speed:460,draw:9,regen:25,color:'#8ee9f2',resource:'ENERGY'}
 };
 const PRIORITIES=['Any','Ground','Air','Turret','Boss','None'], HEAL=[2,1.5,1.1,.9,.7], PRICE=[300,600,900];
+const MIN_DELIVERY=.501;
+const COMBO_NAMES=['FIELD REPAIR','SHOCKWAVE','SPEED BURST','FUEL REFILL','DAMAGE SURGE'];
+// Distance-based encounters keep a boosted train from bypassing attacks. Each route is original.
+const WAVES=[
+ [[.035,'speeder','L'],[.13,'speeder','R'],[.24,'looter','LR'],[.35,'airship','R'],[.45,'speeder','LR'],[.55,'looter','L'],[.64,'airship','LR'],[.79,'speeder','LR'],[.90,'looter','R']],
+ [[.045,'speeder','LR'],[.15,'looter','R'],[.24,'turret','LR'],[.33,'airship','LR'],[.44,'drill','L'],[.52,'looter','LR'],[.65,'speeder','LR'],[.75,'drill','LR'],[.87,'airship','RR'],[.93,'looter','L']],
+ [[.035,'speeder','LR'],[.12,'airship','LR'],[.22,'looter','LR'],[.32,'turret','LR'],[.41,'drill','LR'],[.50,'airship','LR'],[.59,'looter','LR'],[.69,'drill','LR'],[.77,'airship','LR'],[.83,'speeder','LR']]
+];
+const ENEMIES={speeder:{hp:4,damage:7,range:78,delay:3.2,life:19,label:'RAIDERS'},looter:{hp:5,damage:7,range:31,delay:3.5,life:20,label:'LOOTERS · PROTECT FREIGHT'},airship:{hp:8,damage:12,range:67,delay:3.6,life:22,label:'AIR RAID'},drill:{hp:10,damage:15,range:33,delay:3.8,life:20,label:'DRILL ATTACK'},turret:{hp:10,damage:12,range:66,delay:2.8,life:24,label:'TRACKSIDE GUNS'}};
+// The manual gun needs bursts and cooling. Automated turrets retain their separate charge economy.
+const MANUAL={cannon:{delay:.36,draw:23},flame:{delay:.12,draw:8},tnt:{delay:.88,draw:45},tesla:{delay:.24,draw:18}};
 const MAIL=['Supplies are scarce beyond the desert. Reopen the old trade line before the sky fleet notices.','The canyon bridge crew reports a blockade and charges along the rails. Clear a path.','The air fleet is gathering at the oilworks. Break the blockade to reopen the railway.'];
 const KEY='tumbleweed_railroad_command_1', makeCar=(kind='freight')=>({kind,weapon:kind==='cab'?'cannon':'none',tier:kind==='cab'?1:0,armor:0,damage:0,resource:0,refire:0,eng:0,mar:0,priority:'Any',paint:0});
-function fresh(){const engine=makeCar('engine'),freight=makeCar(),cab=makeCar('cab');engine.eng=1;return {cash:1100,unlocked:0,stars:[0,0,0],mail:[],cars:[engine,freight,cab],owned:['cannon'],alts:[],boost:0,radar:false};}
+function fresh(){const engine=makeCar('engine'),freight=makeCar(),cab=makeCar('cab');engine.eng=1;freight.mar=1;freight.weapon='cannon';freight.tier=1;for(const c of [engine,freight,cab])c.armor=1;return {cash:900,unlocked:0,stars:[0,0,0],mail:[],cars:[engine,freight,cab],owned:['cannon'],alts:[],boost:1,radar:false};}
 function valid(z){return z&&Number.isFinite(z.cash)&&Array.isArray(z.cars)&&z.cars.length>=3&&z.cars.length<=6&&z.cars[0].kind==='engine'&&z.cars.at(-1).kind==='cab'&&Array.isArray(z.owned)&&Array.isArray(z.stars)&&Array.isArray(z.mail)}
 let save=fresh();try{const z=JSON.parse(localStorage.getItem(KEY));if(valid(z))save=z;else{const legacy=JSON.parse(localStorage.getItem('tumbleweed_v2_campaign_202612'));if(legacy&&Array.isArray(legacy.stars)){save.unlocked=clamp(legacy.unlocked||0,0,2);save.stars=legacy.stars.slice(0,3);save.mail=(legacy.mail||[]).filter(i=>i>=0&&i<=2);save.cash=Math.max(1100,Number(legacy.cash)||0);for(const k of (legacy.cars||[]).slice(1,4)){const c=makeCar();if(k==='gun'){c.weapon='cannon';c.tier=1;c.mar=1}save.cars.splice(-1,0,c)}save.boost=clamp(legacy.boost||0,0,3);if(legacy.flame)save.owned.push('flame')}}}catch{}
 function persist(){try{localStorage.setItem(KEY,JSON.stringify(save))}catch{}}
@@ -158,7 +187,7 @@ function depot(msg=''){
  if(c.kind==='freight'){
    for(const [k,w] of Object.entries(WEAPONS)){const next=c.weapon===k?c.tier+1:1;if(next>3)continue;item(w.name+' Mk. '+['','I','II','III'][next],c.weapon!==k&&c.weapon!=='none'?'Replaces current turret; sell it first':'Automated weapon · requires marshal',w.tiers[next-1],unlocked(k,next)&&(c.weapon===k||c.weapon==='none'),()=>{c.weapon=k;c.tier=next})}
    if(c.weapon!=='none')simple('Sell turret','50% of purchased tiers',true,()=>sale(WEAPONS[c.weapon].tiers.slice(0,c.tier).reduce((a,b)=>a+b,0),()=>{c.weapon='none';c.tier=0},'Turret sold'));
-   item('Hire marshal ('+c.mar+'/5)','Operates turret; transferable in battle.',350,save.unlocked>=1&&c.mar<5,()=>c.mar++);
+   item('Hire marshal ('+c.mar+'/5)','Operates turret; transferable in battle.',350,c.mar<5,()=>c.mar++);
  }
  if(c.kind==='cab'){for(const [k,w] of Object.entries(WEAPONS)){if(!save.owned.includes(k))item(w.name,'Primary weapon',w.price,unlocked(k),()=>save.owned.push(k));else if(!save.alts.includes(k))item(w.alt,'Alternate firing mode for '+w.name,w.altPrice,true,()=>save.alts.push(k));else simple(w.name+' + '+w.alt,'Installed',false,()=>{})}}
  if(c.kind==='engine'){if(save.boost<3)item('Boost Mk. '+['I','II','III'][save.boost],'Higher tiers consume less fuel.',200,save.boost<=save.unlocked,()=>save.boost++);if(!save.radar)item('Radar','Enemy direction indicator on HUD.',200,true,()=>save.radar=true)}
@@ -271,12 +300,19 @@ function arrival(win){
 // Track geometry is evaluated in route space. The world scrolls vertically;
  // the same centerline and tangent drive sleepers, rails, cars and collisions.
 const BEND={start:90,half:112,offset:29,anchor:144};
+// Each corridor has a different rhythm of broad, continuous curves, not abrupt lane shifts.
+const BENDS=[
+ [[90,112,29],[670,150,-24],[1330,130,26],[1860,145,-24]],
+ [[150,155,-28],[715,180,30],[1460,160,-31],[2270,175,28]],
+ [[170,170,26],[680,160,-28],[1320,175,27],[2040,165,-27],[2750,170,28]]
+];
 function trackAt(d){
- if(s?.r.land!==0)return {x:X,a:0};
- const u=(d-BEND.start)/BEND.half;
- if(u<=0||u>=2)return {x:X,a:0};
- const sign=u<1?1:-1,t=(u<1?u:u-1)*Math.PI*2;
- return {x:X+sign*BEND.offset*(1-Math.cos(t))/2,a:Math.atan(sign*BEND.offset*Math.PI/BEND.half*Math.sin(t))};
+ for(const [start,half,offset] of BENDS[s?.r.land||0]){
+  const u=(d-start)/half;if(u<=0||u>=2)continue;
+  const sign=u<1?1:-1,t=(u<1?u:u-1)*Math.PI*2;
+  return {x:X+sign*offset*(1-Math.cos(t))/2,a:Math.atan(sign*offset*Math.PI/half*Math.sin(t))};
+ }
+ return {x:X,a:0}
 }
 function trackRow(y){return trackAt(s.d+BEND.anchor-y)}
 function alignCars(){for(const c of s.cars){const {x,a}=trackRow(c.y);c.x=x;c.heading=a}}
@@ -287,74 +323,111 @@ function hitCar(c,b){
 function start(){
  if(chosen>save.unlocked)return;
  const r=ROUTES[chosen],spacing=save.cars.length===6?44:47,cars=save.cars.map((c,i)=>({...c,i,x:X,y:Math.round(176+(i-(save.cars.length-1)/2)*spacing),max:150,hp:150,supplies:c.kind==='freight'?200:0,capacity:c.kind==='freight'?200:0,charge:100,cd:0,heal:HEAL[Math.max(0,c.eng-1)],angle:-Math.PI/2,flash:0}));
- s={r,index:chosen,cars,contract:$('contract').checked,d:0,t:0,scroll:0,fuel:1,boost:false,ramp:0,cooldown:0,kills:0,bounty:0,mail:false,sel:0,aim:{x:55,y:100},lock:false,paused:false,ended:false,weapon:save.owned[0],alt:false,resources:{},next:70,events:[[.17,'barrier'],[.32,'mail'],[.43,'charge'],[.58,chosen?'gate':'switch'],[.75,chosen?'bridge':'barrier'],...(chosen===2?[[.86,'boss']]:[])].map(([a,k])=>({d:a*r.len,k,done:false})),enemies:[],shots:[],bad:[],fx:[],pickups:[],bossDead:false,gate:false,gateCount:0,checkpoint:0,combo:0,comboCount:0,comboTime:0,comboType:0,boostCombo:0,notice:'Protect the supplies. Hold or drag to fire.',until:5,visual:0,visualSeed:1193,steamIn:0,motes:[],labels:[],rings:[],shake:0,impact:0,transition:null};
- for(const k of save.owned)s.resources[k]=100;alignCars();
- held=null;show('battle');$('overlay').hidden=true;$('pause').textContent='PAUSE';$('title').textContent=r.name;buildCards();sync();last=0;flag('DEPARTURE · '+r.name,'good',1.8);chime('depart')
+ s={r,index:chosen,cars,contract:$('contract').checked,d:0,t:0,scroll:0,fuel:1,boost:false,ramp:0,cooldown:0,kills:0,bounty:0,mail:false,sel:0,aim:{x:55,y:100},lock:false,lockTarget:null,paused:false,ended:false,weapon:save.owned[0],alt:false,resources:{},overheat:{},wave:0,events:[[.17,'barrier'],[.32,'mail'],[.43,'charge'],[chosen?.58:.66,'gate'],[.75,chosen?'bridge':'switch'],...(chosen===2?[[.86,'boss']]:[])].map(([a,k])=>({d:a*r.len,k,done:false})),enemies:[],shots:[],bad:[],fx:[],pickups:[],bossDead:false,gate:false,gateCount:0,checkpoint:0,combo:0,comboCount:0,comboType:0,boostCombo:0,notice:'Aim and fire from the caboose. Your marshal watches the freight.',until:5,visual:0,visualSeed:1193,steamIn:0,motes:[],labels:[],rings:[],shake:0,impact:0,transition:null};
+ for(const k of save.owned){s.resources[k]=100;s.overheat[k]=false}alignCars();
+ held=null;show('battle');$('overlay').hidden=true;$('pause').textContent='PAUSE';$('title').textContent=r.name;buildCards();buildArms();sync();last=0;flag('DEPARTURE · '+r.name,'good',1.8);chime('depart')
 }
 function active(){return screen==='battle'&&s&&!s.ended&&!s.transition}
 const current=()=>s.cars[s.sel],cab=()=>s.cars.at(-1),totalSupply=()=>s.cars.reduce((n,c)=>n+c.supplies,0),capacity=()=>s.cars.reduce((n,c)=>n+c.capacity,0);
 function flag(label,tone='good',seconds=1.45){const n=$('callout');n.textContent=label;n.dataset.tone=tone;n.hidden=false;n.classList.remove('pop');void n.offsetWidth;n.classList.add('pop');s.flagUntil=s.visual+seconds;}
 function msg(t){s.notice=t;s.until=s.t+4}
-function assign(k,remove=false){if(!active())return;const c=current();if(c.hp<=0||(k==='mar'&&c.kind!=='freight'))return;if(remove){if(c[k]>0){const dest=s.cars.find(v=>v!==c&&v.hp>0&&v[k]<5&&(k!=='mar'||v.kind==='freight'));if(dest){c[k]--;dest[k]++;msg('Crew moved to '+carName(dest,dest.i))}}}else if(c[k]<5){const donors=s.cars.filter(v=>v!==c&&v.hp>0&&v[k]>0);const preferred=Number($(k==='eng'?'engSource':'marSource').value);const donor=donors.find(v=>v.i===preferred)||donors[0];if(donor){donor[k]--;c[k]++;msg('Crew reassigned from '+carName(donor,donor.i))}}sync()}
+function assign(k,remove=false){if(!active())return;const c=current();if(c.hp<=0||(k==='mar'&&c.kind!=='freight'))return;if(remove){if(c[k]>0){const dest=s.cars.find(v=>v!==c&&v.hp>0&&v[k]<5&&(k!=='mar'||v.kind==='freight'));if(dest){c[k]--;dest[k]++;if(k==='eng')dest.heal=HEAL[dest.eng-1];msg('Crew moved to '+carName(dest,dest.i))}}}else if(c[k]<5){const donors=s.cars.filter(v=>v!==c&&v.hp>0&&v[k]>0);const preferred=Number($(k==='eng'?'engSource':'marSource').value);const donor=donors.find(v=>v.i===preferred)||donors[0];if(donor){donor[k]--;c[k]++;if(k==='eng')c.heal=HEAL[c.eng-1];msg('Crew reassigned from '+carName(donor,donor.i))}}sync()}
 function cyclePriority(){if(!active()||current().kind!=='freight')return;const c=current();c.priority=PRIORITIES[(PRIORITIES.indexOf(c.priority)+1)%PRIORITIES.length];save.cars[c.i].priority=c.priority;persist();sync()}
-function cycleWeapon(){if(!active())return;s.weapon=save.owned[(save.owned.indexOf(s.weapon)+1)%save.owned.length];s.alt=false;sync()}
+function selectWeapon(k){if(!active()||!save.owned.includes(k)||cab().hp<=0)return;s.weapon=k;s.alt=false;cab().cd=Math.max(cab().cd,.15);sync()}
+function cycleWeapon(){if(!active())return;selectWeapon(save.owned[(save.owned.indexOf(s.weapon)+1)%save.owned.length])}
 function alt(){if(!active()||!save.alts.includes(s.weapon))return;s.alt=!s.alt;sync()}
-function boost(){if(!active()||!save.boost||s.paused||s.cooldown>0||s.fuel<=0||s.gate)return;s.boost=!s.boost;msg(s.boost?'Full steam ahead!':'Boost disengaged');sfx(70,.15,'sawtooth');sync()}
-function lock(){if(!active()||cab().hp<=0)return;s.lock=!s.lock;sfx(s.lock?355:195,.06,'triangle');sync()}
-function useCombo(){if(!active()||s.combo<1)return;const type=s.comboType%5;s.combo--;s.comboType++;if(type===0){for(const c of s.cars)if(c.hp>0)c.hp=Math.min(c.max,c.hp+Math.floor(c.max*.2));msg('COMBO: field healing')}if(type===1){for(const e of s.enemies)if(!e.event&&e.hp>0){e.hp-=6;if(e.hp<=0)kill(e)}msg('COMBO: shockwave')}if(type===2){s.boostCombo=5;msg('COMBO: speed')}if(type===3){s.fuel=1;msg('COMBO: fuel restored')}if(type===4){s.damageCombo=8;msg('COMBO: increased damage')}sync()}
+function boost(){if(!active()||!save.boost||s.paused||s.cooldown>0||(!s.boost&&s.fuel<.05)||s.gate)return;s.boost=!s.boost;msg(s.boost?'Full steam ahead!':'Boost disengaged');sfx(70,.15,'sawtooth');sync()}
+function lockedTarget(){const e=s.lockTarget;if(!s.lock||!e||e.hp<=0||e.retreat||!s.enemies.includes(e)||e.y<0||e.y>H)return null;const reach=s.weapon==='flame'&&!s.alt?WEAPONS.flame.range:340;return dist(cab(),e)<=reach?e:null}
+function designate(point,clear=false){
+ const e=s.enemies.filter(v=>v.hp>0&&!v.retreat&&v.y>=0&&v.y<=H&&dist(v,point)<(v.k==='boss'?34:22)).sort((a,b)=>dist(a,point)-dist(b,point))[0];
+ if(e)s.lockTarget=e;else if(clear)s.lockTarget=null
+}
+function lock(){if(!active()||cab().hp<=0)return;s.lock=!s.lock;if(!s.lock)s.lockTarget=null;else msg('Fire Lock armed · tap a hostile to track it.');sfx(s.lock?355:195,.06,'triangle');sync()}
+function useCombo(){if(!active()||s.combo<1)return;const type=s.comboType%COMBO_NAMES.length;s.combo--;s.comboType++;if(type===0){for(const c of s.cars)if(c.hp>0)c.hp=Math.min(c.max,c.hp+Math.floor(c.max*.2));msg('COMBO: field healing')}if(type===1){for(const e of s.enemies)if(!e.event&&e.hp>0){e.hp-=6;if(e.hp<=0)kill(e)}msg('COMBO: shockwave')}if(type===2){s.boostCombo=5;msg('COMBO: speed')}if(type===3){s.fuel=1;msg('COMBO: fuel restored')}if(type===4){s.damageCombo=8;msg('COMBO: increased damage')}sync()}
 function pause(){if(!active())return;s.paused=!s.paused;if(s.paused)stopRail();held=null;$('overlay').hidden=!s.paused;$('pause').textContent=s.paused?'RESUME':'PAUSE';last=0;sync()}
 $('depart').onclick=start;$('replay').onclick=start;$('nextRoute').onclick=()=>{if(!s?.ended||s.index>=save.unlocked)return;chosen=s.index+1;$('contract').checked=false;show('depot');depot();tab('routes');$('routesPanel').scrollIntoView({block:'nearest'});};$('back').onclick=()=>{show('depot');tab('equipment');depot()};$('weapon').onclick=cycleWeapon;$('engineer').onclick=()=>assign('eng');$('marshal').onclick=()=>assign('mar');$('priority').onclick=cyclePriority;$('boost').onclick=boost;$('lock').onclick=lock;$('alt').onclick=alt;$('combo').onclick=useCombo;$('pause').onclick=pause;$('resume').onclick=pause;$('abort').onclick=()=>{if(confirm('Abandon delivery?'))finish(false,false,'Delivery abandoned at your request.')};$('sound').onclick=()=>{sound=!sound;if(!sound)stopRail();else sfx(175,.04,'triangle');try{localStorage.setItem(AUDIO_KEY,sound?'on':'off')}catch{}syncSound()};
-function buildCards(){$('cards').innerHTML='';$('cards').style.gridTemplateColumns='repeat('+Math.min(3,s.cars.length)+',minmax(0,1fr))';for(const c of s.cars){const b=button($('cards'),'', '',true,()=>{s.sel=c.i;sync()});b.className='car';b.setAttribute('aria-pressed','false');b.innerHTML='<b>'+carName(c,c.i)+'</b><div class="hp"><i></i></div><small></small>'}}
-function caption(id,title,detail){const b=$(id);if(b.dataset.caption!==detail){b.dataset.caption=detail;b.innerHTML=title+'<small>'+detail+'</small>'}}
+function buildCards(){$('cards').innerHTML='';$('cards').style.gridTemplateColumns='repeat('+Math.min(3,s.cars.length)+',minmax(0,1fr))';for(const c of s.cars){const b=button($('cards'),'', '',true,()=>{s.sel=c.i;sync()});b.className='car command-car';b.setAttribute('aria-pressed','false');b.innerHTML='<b>'+carName(c,c.i)+'</b><div class="hp"><i></i></div><small></small>';b.prepend(depotSprite(c))}}
+function buildArms(){
+ const row=$('arms');row.innerHTML='';
+ for(const k of save.owned){const b=button(row,WEAPONS[k].name.split(' ')[0],'READY',true,()=>selectWeapon(k));b.dataset.weapon=k}
+ row.hidden=save.owned.length<2;
+}
+function caption(id,title,detail){const b=$(id);if(b.dataset.caption!==title+'|'+detail){b.dataset.caption=title+'|'+detail;b.innerHTML=title+'<small>'+detail+'</small>'}}
 function sync(){
  if(!s)return;const c=current(),w=WEAPONS[s.weapon];
- const progress=s.d/s.r.len,cargo=totalSupply()/capacity();
- const advanced=save.owned.length>1||save.alts.length>0;
- $('weapon').hidden=!advanced;$('boost').hidden=!save.boost;
+ const progress=s.d/s.r.len,cargo=totalSupply()/capacity(),hot=s.overheat[s.weapon],reserve=s.resources[s.weapon],heat=w.resource==='HEAT';
+ $('weapon').hidden=true;$('boost').hidden=!save.boost;
  $('alt').hidden=!save.alts.includes(s.weapon);
- $('meter').dataset.low=String(s.resources[s.weapon]<24);
+ $('meter').dataset.low=String(hot||reserve<24);$('weaponGauge').classList.toggle('heat',heat);
 
- for(const [id,value] of [['routeGauge',progress],['cargoGauge',cargo],['steamGauge',save.boost?s.fuel:0],['timeGauge',Math.max(0,1-s.t/s.r.par)],['weaponGauge',s.resources[s.weapon]/100]])$(id).style.width=(100*value)+'%';
+ for(const [id,value] of [['routeGauge',progress],['cargoGauge',cargo],['steamGauge',save.boost?s.fuel:0],['timeGauge',Math.max(0,1-s.t/s.r.par)],['weaponGauge',heat?(100-reserve)/100:reserve/100]])$(id).style.width=(100*value)+'%';
  $('ammo').parentElement.dataset.critical=cargo<.65;$('time').parentElement.dataset.critical=s.t>s.r.par;
  $('objective').closest('.cabstrip').dataset.tone=s.gate||cargo<.65?'danger':s.mail?'good':'';
  for(const [k,id] of [['eng','engSource'],['mar','marSource']]){const node=$(id),prev=node.value,options=s.cars.filter(v=>v!==c&&v.hp>0&&v[k]>0).map(v=>({i:v.i,n:carName(v,v.i)+' ('+v[k]+')'}));const markup=options.length?options.map(v=>'<option value="'+v.i+'">'+v.n+'</option>').join(''):'<option value="-1">No available crew</option>';if(node.dataset.options!==markup){node.innerHTML=markup;node.dataset.options=markup;if(options.some(v=>String(v.i)===prev))node.value=prev;}node.disabled=!options.length;node.parentElement.hidden=options.length<2||(k==='mar'&&c.kind!=='freight')||c.hp<=0||c[k]>=5;} $('crewSources').hidden=$('engSource').parentElement.hidden&&$('marSource').parentElement.hidden;$('progress').textContent=Math.floor(s.d/s.r.len*100)+'%';$('ammo').textContent=totalSupply()+'/'+capacity();$('parts').textContent='$'+s.bounty;$('steam').textContent=(save.boost?Math.round(s.fuel*100)+'%':'—');$('time').textContent=Math.floor(s.t/60)+':'+String(Math.floor(s.t%60)).padStart(2,'0');
- [...$('cards').children].forEach((b,i)=>{const v=s.cars[i];b.classList.toggle('on',i===s.sel);b.setAttribute('aria-pressed',String(i===s.sel));b.dataset.hurt=v.flash>0;b.dataset.repair=(v.repairFlash||0)>.15;b.dataset.wreck=v.hp<=0;const h=b.querySelector('i');h.style.width=100*v.hp/v.max+'%';h.style.background=v.hp/v.max<.3?'#ef795c':'#a9bd78';b.querySelector('small').textContent=(v.hp<=0?'WRECK':Math.ceil(v.hp)+'HP')+(v.capacity?' · S'+v.supplies:'')+' E'+v.eng+' M'+v.mar});
+ [...$('cards').children].forEach((b,i)=>{const v=s.cars[i];b.classList.toggle('on',i===s.sel);b.setAttribute('aria-pressed',String(i===s.sel));b.dataset.hurt=v.flash>0;b.dataset.threat=s.enemies.some(e=>e.target===i&&e.warning&&e.hp>0);b.dataset.repair=(v.repairFlash||0)>.15;b.dataset.wreck=v.hp<=0;const h=b.querySelector('i');h.style.width=100*v.hp/v.max+'%';h.style.background=v.hp/v.max<.3?'#ef795c':'#a9bd78';b.querySelector('small').textContent=(v.hp<=0?'WRECK':Math.ceil(v.hp)+'HP')+(v.capacity?' · S'+v.supplies:'')+' E'+v.eng+' M'+v.mar});
  $('carName').textContent=carName(c,c.i);$('carInfo').textContent=c.hp<=0?'Destroyed — no repair':c.kind==='freight'?c.supplies+'/200 supplies · Armor '+c.armor:c.kind==='engine'?'Locomotive · Armor '+c.armor:'Manual turret · Armor '+c.armor;
  caption('weapon','WEAPON',w.name);$('weapon').disabled=save.owned.length<2||cab().hp<=0;
  caption('engineer','ENGINEER',c.eng+' / 5 here');$('engineer').disabled=c.hp<=0||c.eng>=5||!s.cars.some(v=>v!==c&&v.hp>0&&v.eng>0);
  caption('marshal','MARSHAL',c.mar+' / 5 here');$('marshal').disabled=c.kind!=='freight'||c.hp<=0||c.mar>=5||!s.cars.some(v=>v!==c&&v.hp>0&&v.mar>0);
  caption('priority','TARGET',c.priority);$('priority').disabled=c.kind!=='freight'||c.hp<=0;
- caption('boost','BOOST',save.boost?(s.cooldown>0?'Cool '+s.cooldown.toFixed(1)+'s':s.boost?'ON':'OFF · Mk '+save.boost):'Buy at depot');$('boost').disabled=!save.boost||s.paused||s.gate||s.cooldown>0;$('boost').classList.toggle('on',s.boost);
- if($('lock').dataset.mode!==String(s.lock)){$('lock').innerHTML='FIRE LOCK<small>'+(s.lock?'● AUTO AIM':'○ OFF')+'</small>';$('lock').dataset.mode=String(s.lock);}$('lock').classList.toggle('on',s.lock);$('lock').setAttribute('aria-pressed',String(s.lock));$('lock').disabled=cab().hp<=0;
+ caption('boost','BOOST',save.boost?(s.cooldown>0?'Cool '+s.cooldown.toFixed(1)+'s':s.boost?'ON':'OFF · Mk '+save.boost):'Buy at depot');$('boost').disabled=!save.boost||s.paused||s.gate||s.cooldown>0||(!s.boost&&s.fuel<.05);$('boost').classList.toggle('on',s.boost);
+ const lockMode=s.lock?(lockedTarget()?'● TRACKING':'● TAP TARGET'):'○ OFF';if($('lock').dataset.mode!==lockMode){$('lock').innerHTML='FIRE LOCK<small>'+lockMode+'</small>';$('lock').dataset.mode=lockMode;}$('lock').classList.toggle('on',s.lock);$('lock').setAttribute('aria-pressed',String(s.lock));$('lock').disabled=cab().hp<=0;
  $('alt').textContent=s.alt?w.alt:'PRIMARY';$('alt').disabled=!save.alts.includes(s.weapon);$('alt').classList.toggle('on',s.alt);
- $('meterLabel').textContent=w.resource+' '+Math.round(w.resource==='HEAT'?100-s.resources[s.weapon]:s.resources[s.weapon])+'%';$('combo').textContent='COMBO '+s.combo;$('combo').disabled=s.combo<1;
- $('objective').textContent=s.gate?'GATE · '+s.gateCount+' generators left':s.contract?'Contract '+s.kills+'/'+s.r.goal:'Checkpoint '+s.checkpoint+'/3 · '+(s.mail?'Mail recovered':'Find mail');if($('log').textContent!==s.notice)$('log').textContent=s.notice
+ $('meterLabel').textContent=(hot?'COOLING · ':w.name+' · ')+w.resource+' '+Math.round(heat?100-reserve:reserve)+'%';
+ for(const b of $('arms').children){const k=b.dataset.weapon,busy=s.overheat[k];b.classList.toggle('on',s.weapon===k);b.setAttribute('aria-pressed',String(s.weapon===k));b.dataset.hot=String(busy);b.disabled=cab().hp<=0;b.querySelector('small').textContent=busy?'COOLING':Math.round(s.resources[k])+'% READY'}
+ caption('combo',s.combo?'COMBO ×'+s.combo:'COMBO '+s.comboCount+'/5',s.combo?COMBO_NAMES[s.comboType%COMBO_NAMES.length]:'Earn with kills');$('combo').disabled=s.combo<1;
+ $('objective').textContent=s.gate?'GATE · '+s.gateCount+' generators left':s.contract?'Contract '+s.kills+'/'+s.r.goal:'Wave '+s.wave+'/'+WAVES[s.index].length+' · '+(cargo<MIN_DELIVERY?'CARGO BELOW MINIMUM':s.mail?'Mail recovered':'Find mail');if($('log').textContent!==s.notice)$('log').textContent=s.notice
 }
 function aim(e){const r=cv.getBoundingClientRect(),q=Math.min(r.width/W,r.height/H);s.aim={x:clamp((e.clientX-r.left-(r.width-W*q)/2)/q,0,W),y:clamp((e.clientY-r.top-(r.height-H*q)/2)/q,0,H)}}
-cv.addEventListener('pointerdown',e=>{if(!active()||s.paused||held!==null)return;e.preventDefault();held=e.pointerId;cv.setPointerCapture(held);aim(e)});cv.addEventListener('pointermove',e=>{if(active()&&held===e.pointerId)aim(e)});for(const k of ['pointerup','pointercancel','lostpointercapture'])cv.addEventListener(k,e=>{if(held===e.pointerId)held=null});
+cv.addEventListener('pointerdown',e=>{if(!active()||s.paused||held!==null)return;e.preventDefault();held=e.pointerId;cv.setPointerCapture(held);aim(e);if(s.lock)designate(s.aim,true)});cv.addEventListener('pointermove',e=>{if(active()&&held===e.pointerId){aim(e);if(s.lock)designate(s.aim)}});for(const k of ['pointerup','pointercancel','lostpointercapture'])cv.addEventListener(k,e=>{if(held===e.pointerId)held=null});
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)return;if(s?.transition)revealResults(s.transition.win);else if(active()&&!s.paused)pause()});window.addEventListener('keydown',e=>{if(!active()||e.repeat)return;const k=e.key.toLowerCase();if(k==='escape')pause();else if(k==='e')assign('eng');else if(k==='m')assign('mar');else if(k==='b')boost();else if(k==='f')lock();else if(k==='q')cycleWeapon();else if(k==='v')alt();else if(k==='c')useCombo();else if(k==='t')cyclePriority();else if(/^[1-6]$/.test(k)&&+k<=s.cars.length){s.sel=+k-1;sync()}});
 function burst(x,y,color,n=6){for(let i=0;i<n&&s.fx.length<400;i++)s.fx.push({x,y,vx:rnd(-44,44),vy:rnd(-44,44),life:rnd(.16,.5),max:.5,color})}
 function fire(c,t,manual){
  if(c.hp<=0)return false;const kind=manual?s.weapon:c.weapon,w=WEAPONS[kind];if(!w)return false;
  const alternate=manual&&s.alt, d=dist(c,t);if(!manual&&d>w.range)return false;
  let delay=w.delay,damage=w.damage,range=w.range,speed=w.speed,draw=w.draw,spread=[0],radius=kind==='tnt'?22:kind==='cannon'&&manual?8:0;
- if(manual&&(kind==='cannon'||kind==='tesla'||kind==='tnt'))range=340;
+ if(manual){delay=MANUAL[kind].delay;draw=MANUAL[kind].draw;if(kind!=='flame')range=340;}
  if(kind==='flame')spread=[-.23,0,.23];
- if(alternate){if(kind==='cannon'){delay=.12;damage=1.1;draw=3.4;radius=0}if(kind==='flame'){delay=.55;damage=4;draw=18;range=340;speed=210;spread=[0];radius=16}if(kind==='tnt'){spread=[-.22,0,.22];damage=3.3;radius=16;draw=28}if(kind==='tesla'){delay=.8;damage=7;draw=24;radius=20;speed=220}}
- const tier=manual?1:c.tier;damage*=1+.15*c.damage+(tier-1)*.35;draw/=1+.15*c.resource;delay/=(1+.15*c.refire)*(manual?1:Math.sqrt(Math.max(1,c.mar)));
+ if(alternate){if(kind==='cannon'){delay=.12;damage=1.1;draw=8;radius=0}if(kind==='flame'){delay=.55;damage=4;draw=30;range=340;speed=210;spread=[0];radius=16}if(kind==='tnt'){spread=[-.22,0,.22];damage=3.3;radius=16;draw=48}if(kind==='tesla'){delay=.8;damage=7;draw=36;radius=20;speed=220}}
+ const tier=manual?1:c.tier;damage*=(1+.15*c.damage+(tier-1)*.35)*(manual?1:.4);draw/=1+.15*c.resource;delay*=manual?1:3.8;delay/=(1+.15*c.refire)*(manual?1:Math.sqrt(Math.max(1,c.mar)));
  if(s.damageCombo>0)damage*=1.35;
- if((manual?s.resources[kind]:c.charge)<draw)return false;
- if(manual)s.resources[kind]-=draw;else c.charge-=draw;
+ if(manual){
+  if(s.overheat[kind])return false;
+  s.resources[kind]=Math.max(0,s.resources[kind]-draw);
+  if(!s.resources[kind]){s.overheat[kind]=true;msg(w.name+' depleted · switch weapons or wait.');flag('WEAPON COOLING','danger',1.1)}
+ }else{if(c.charge<draw)return false;c.charge-=draw;}
  const angle=Math.atan2(t.y-c.y,t.x-c.x);c.angle=angle;c.cd=delay;c.kick=.12;c.muzzleKind=kind;
  for(const off of spread){const a=angle+off;s.shots.push({x:c.x+Math.cos(a)*12,y:c.y+Math.sin(a)*12,vx:Math.cos(a)*speed,vy:Math.sin(a)*speed,life:range/speed,d:damage,radius,kind,color:w.color})}
  burst(c.x+Math.cos(angle)*14,c.y+Math.sin(angle)*14,w.color,3);if(manual)sfx(kind==='tesla'?300:kind==='tnt'?85:170,.035);return true
 }
-function hurt(c,d,cargo=0){if(c.hp<=0)return;const before=c.hp,freight=c.supplies;c.hp=Math.max(0,c.hp-Math.max(1,Math.floor(d*(1-c.armor*.1))));c.supplies=Math.max(0,c.supplies-cargo);c.flash=.22;s.shake=Math.max(s.shake,c.kind==='engine'?.19:.12);s.impact=Math.max(s.impact,.2);floatText(c.x-20,c.y-17,'−'+(before-c.hp)+' HP','#ffd0a3',-1);if(c.supplies<freight)floatText(c.x+22,c.y-9,'−'+(freight-c.supplies)+' CARGO','#ffba8d',1);burst(c.x,c.y,'#e68e46',5);if(!c.hp){c.supplies=0;msg(carName(c,c.i)+' destroyed — supplies lost!');burst(c.x,c.y,'#f49a53',20);if(c.kind==='cab')s.lock=false;if(c.kind==='engine')finish(false)}}
+function hurt(c,d,cargo=0){if(c.hp<=0)return;const before=c.hp,freight=c.supplies;c.hp=Math.max(0,c.hp-Math.max(1,Math.floor(d*(1-c.armor*.1))));c.supplies=Math.max(0,c.supplies-cargo);c.flash=.22;s.shake=Math.max(s.shake,c.kind==='engine'?.19:.12);s.impact=Math.max(s.impact,.2);floatText(c.x-20,c.y-17,'−'+(before-c.hp)+' HP','#ffd0a3',-1);if(c.supplies<freight)floatText(c.x+22,c.y-9,'−'+(freight-c.supplies)+' CARGO','#ffba8d',1);burst(c.x,c.y,'#e68e46',5);if(!c.hp){c.supplies=0;c.eng=0;c.mar=0;msg(carName(c,c.i)+' destroyed — supplies lost!');burst(c.x,c.y,'#f49a53',20);if(c.kind==='cab'){s.lock=false;s.lockTarget=null};if(c.kind==='engine')finish(false)}}
 function heal(c,dt){c.repairFlash=Math.max(0,(c.repairFlash||0)-dt);if(c.hp<=0||!c.eng)return;const interval=HEAL[clamp(c.eng-1,0,4)];if(c.hp>=c.max){c.heal=interval;return}c.heal-=dt;if(c.heal<=0){c.heal=interval;const p=c.hp/c.max;const n=p<.1?6:p<.3?4:p<.6?3:p<.8?2:1;const hp=c.hp;c.hp=Math.min(c.max,c.hp+n);floatText(c.x+19,c.y-17,'+'+(c.hp-hp)+' HP','#dcf3a8',1);c.repairFlash=.5;burst(c.x+8,c.y-6,'#a4d77e',2)}}
-function spawn(k){const side=Math.random()<.5?-1:1,alive=s.cars.filter(c=>c.hp>0),freight=alive.filter(c=>c.kind==='freight'),pool=freight.length&&Math.random()<.7?freight:alive,t=pool[Math.floor(Math.random()*pool.length)],hp={speeder:4,looter:5,airship:7,drill:9,turret:10,boss:95}[k]*(s.contract?1.2:1);s.enemies.push({k,x:k==='boss'?X:X+side*rnd(65,108),y:-24,side,target:t.i,hp,max:hp,age:0,cd:rnd(.9,2.2),phase:rnd(0,6.28)})}
-function obstacle(k){if(k==='boss'){spawn(k);msg('COMMAND DIRIGIBLE APPROACHING!');flag('COMMAND DIRIGIBLE APPROACHING','danger',2.25);chime('alarm');return}if(k==='gate'){s.gate=true;s.boost=false;s.gateCount=4;for(let i=0;i<4;i++)s.enemies.push({k:'generator',x:i%2?206:50,y:25+Math.floor(i/2)*37,hp:10,max:10,event:true});msg('GATE LOCKED — destroy all four generators');flag('GATE LOCKED · 4 GENERATORS','danger',2.05);chime('alarm');return}const hp={barrier:5,charge:3,bridge:4,switch:2,mail:1}[k];s.enemies.push({k,x:k==='mail'?X+59:trackRow(-12).x,y:-12,hp,max:hp,event:true});msg(({barrier:'Barricade ahead — shoot to clear!',charge:'Explosives on the rails!',bridge:'Bridge control ahead — shoot!',switch:'Track switch ahead — shoot the signal!',mail:'Shoot the envelope to recover it!'})[k])}
+function chooseVictim(k){
+ const live=s.cars.filter(c=>c.hp>0);
+ const cargo=live.filter(c=>c.supplies>0);
+ const pool=k==='looter'&&cargo.length?cargo:live;
+ return pool[Math.floor(Math.random()*pool.length)]||s.cars[0];
+}
+function spawn(k,side=Math.random()<.5?-1:1,slot=0){
+ const t=chooseVictim(k),hp=(k==='boss'?95:ENEMIES[k].hp)*(s.contract?1.15:1);
+ const x=k==='boss'?X:clamp(t.x+side*(75+slot*9),15,W-15);
+ s.enemies.push({k,x,y:-15-slot*17,side,target:t.i,hp,max:hp,age:0,cd:rnd(2.8,3.4)+slot*.65,phase:rnd(0,6.28),warning:false,vx:0,vy:0});
+}
+function sendWave(){
+ const wave=WAVES[s.index][s.wave];if(!wave||s.d<s.r.len*wave[0])return;
+ const [,kind,sides]=wave;s.wave++;
+ [...sides].forEach((side,i)=>spawn(kind,side==='L'?-1:1,i));
+ if(s.contract&&s.wave%3===0)spawn('speeder',sides[0]==='L'?1:-1,2);
+ const label=ENEMIES[kind].label;
+ msg(label+' · '+(sides.includes('L')&&sides.includes('R')?'BOTH SIDES':sides[0]==='L'?'LEFT FLANK':'RIGHT FLANK'));
+ flag(label,kind==='looter'||kind==='drill'?'danger':'good',1.25);
+}
+function obstacle(k){if(k==='boss'){spawn(k);msg('COMMAND DIRIGIBLE APPROACHING!');flag('COMMAND DIRIGIBLE APPROACHING','danger',2.25);chime('alarm');return}if(k==='gate'){s.gate=true;s.boost=false;s.ramp=0;s.gateCount=s.index===0?2:s.index===1?3:4;
+ const y=clamp(s.cars[0].y-28,18,H-36),x=trackRow(y).x;
+ for(let i=0;i<s.gateCount;i++){const hp=s.index===0?7:10;s.enemies.push({k:'generator',x:clamp(x+(i%2?1:-1)*(i<2?55:78),14,W-14),y:y+Math.floor(i/2)*35,hp,max:hp,event:true})}
+ msg('RAIL BLOCKADE — destroy '+s.gateCount+' generators');flag('GATE LOCKED · '+s.gateCount+' GENERATORS','danger',2.05);chime('alarm');return}const hp={barrier:5,charge:3,bridge:4,switch:2,mail:1}[k];s.enemies.push({k,x:k==='mail'?X+59:trackRow(-12).x,y:-12,hp,max:hp,event:true});msg(({barrier:'Barricade ahead — shoot to clear!',charge:'Explosives on the rails!',bridge:'Bridge control ahead — shoot!',switch:'Track switch ahead — shoot the signal!',mail:'Shoot the envelope to recover it!'})[k])}
 function kill(e){if(e.dead)return;e.dead=true;e.hp=0;if(e.k==='mail'){s.mail=true;msg('Telegram recovered!');flag('TELEGRAM RECOVERED');ring(e.x,e.y,'#fbebad',13);chime('good');return}if(e.k==='generator'){s.gateCount--;burst(e.x,e.y,'#faad54',15);if(!s.gateCount){s.gate=false;msg('Gate open — proceed!');flag('GATE OPEN · ALL CLEAR');chime('good')}return}if(e.event){s.bounty+=10;msg('Track cleared');burst(e.x,e.y,'#e8bb77',10);return}
- s.kills++;s.comboCount=s.comboTime>0?s.comboCount+1:1;s.comboTime=5;if(s.comboCount>=5){s.combo=Math.min(3,s.combo+1);s.comboCount=0;msg('Combo earned!');flag('COMBO READY');chime('good')}
+ s.kills++;s.comboCount++;if(s.comboCount>=5){s.combo=Math.min(3,s.combo+1);s.comboCount=0;msg('Combo earned: '+COMBO_NAMES[s.comboType%COMBO_NAMES.length]);flag('COMBO READY');chime('good')}
  s.pickups.push({x:e.x,y:e.y,k:'gear',value:e.k==='boss'?180:e.k==='airship'?30:20,age:0});if(Math.random()<.3)s.pickups.push({x:e.x+5,y:e.y,k:'juice',value:.12,age:0});if(e.k==='boss'){s.bossDead=true;msg('Command dirigible destroyed!');flag('COMMAND DIRIGIBLE DOWN','good',2);s.shake=.24;chime('good')}ring(e.x,e.y,'#ffe0a0',e.k==='boss'?32:17);burst(e.x,e.y,'#f28f43',e.k==='boss'?30:12);sfx(85,.09)
 }
 function category(e){return e.k==='boss'?'Boss':e.k==='airship'?'Air':e.k==='turret'||e.k==='generator'?'Turret':'Ground'}
@@ -362,10 +435,10 @@ function target(c,manual=false){const pref=manual?'Any':c.priority;if(pref==='No
  const reach=manual&&(s.weapon!=='flame'||s.alt)?340:w.range;
  const list=s.enemies.filter(e=>e.hp>0&&e.y>=-1&&e.y<H&&e.k!=='mail'&&dist(c,e)<=reach);
  const zone=e=>{const d=dist(engine,e);return d<30?0:d<88?1:2};
- const rank=e=>zone(e)*1000+dist(c,e)+(e.targeted&&!manual?140:0)-(e.event?120:0);
+ const rank=e=>dist(c,e)+zone(e)*22+(e.targeted&&!manual?110:0)-(e.k==='generator'?350:e.event?160:e.k==='looter'?65:e.warning?40:0);
  const preferred=list.filter(e=>pref==='Any'||category(e)===pref);const pool=preferred.length?preferred:list;return pool.sort((a,b)=>rank(a)-rank(b))[0]||null
 }
-function hostile(e,c,d,v=92){const a=Math.atan2(c.y-e.y,c.x-e.x);s.bad.push({x:e.x,y:e.y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,d,cargo:e.k==='looter'?9:e.k==='drill'?7:Math.random()<.3?4:0,life:4})}
+function hostile(e,c,d,v=92){const a=Math.atan2(c.y-e.y,c.x-e.x);s.bad.push({x:e.x,y:e.y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,d,cargo:0,life:4})}
 function gateRecovery(){
  if(!s.gate||cab().hp>0)return '';
  const generators=s.enemies.filter(e=>e.k==='generator'&&e.hp>0);
@@ -376,36 +449,90 @@ function gateRecovery(){
  if(generators.some(e=>!guns.some(c=>c.mar>0&&c.priority!=='None'&&inRange(c,e))))return 'crew';
  return '';
 }
+function predictedAim(c,e,speed){
+ const lead=Math.min(.55,dist(c,e)/speed);
+ return {x:clamp(e.x+(e.vx||0)*lead,0,W),y:clamp(e.y+(e.vy||0)*lead,0,H)};
+}
+function tickEnemy(e,dt,speed){
+ if(e.hp<=0)return;
+ const engine=s.cars[0];
+ if(e.event){
+  if(e.k==='generator')return;
+  e.y+=dt*speed*1.15;
+  if(e.k!=='mail')e.x=trackRow(e.y).x;
+  if(e.k!=='mail'&&e.y>=engine.y-14){hurt(engine,e.k==='charge'?32:e.k==='bridge'?40:22);e.hp=0;if(!s.ended)msg('Track collision!')}
+  else if(e.y>H+16)e.hp=0;
+  return
+ }
+ e.age+=dt;
+ let c=s.cars[e.target];
+ if(!c||c.hp<=0||e.k==='looter'&&c.supplies<=0&&s.cars.some(v=>v.hp>0&&v.supplies>0)){c=chooseVictim(e.k);e.target=c.i}
+ if(e.k==='boss'){
+  const px=e.x,py=e.y;e.x=X+Math.sin(e.age*.8)*67;e.y+=clamp(37-e.y,-30*dt,30*dt);e.vx=(e.x-px)/dt;e.vy=(e.y-py)/dt;e.cd-=dt;e.warning=e.cd<.6;
+  if(e.cd<=0){for(const v of s.cars.filter(v=>v.hp>0).slice(0,e.hp<e.max/2?3:2))hostile(e,v,13);e.cd=e.hp<e.max/2?1.25:2.1;e.warning=false}
+  return
+ }
+ const cfg=ENEMIES[e.k],close=e.k==='looter'||e.k==='drill',px=e.x,py=e.y;
+ if(e.age>cfg.life){
+  e.warning=false;e.retreat=true;e.x+=e.side*60*dt;e.y+=44*dt;if(e.x<-25||e.x>W+25||e.y>H+25)e.hp=0;
+ }else if(e.k==='turret'){
+  e.y+=speed*dt;e.x=clamp(trackRow(e.y).x+e.side*cfg.range,15,W-15);
+  if(e.y>H+25)e.hp=0;
+ }else{
+  const sway=close?5:e.k==='airship'?21:15;
+  const tx=clamp(c.x+e.side*(cfg.range+Math.sin(e.age*1.8+e.phase)*sway),12,W-12);
+  const ty=c.y+Math.sin(e.age*1.35+e.phase)*(close?13:e.k==='airship'?39:29);
+  e.x+=clamp(tx-e.x,-62*dt,62*dt);e.y+=clamp(ty-e.y,-76*dt,76*dt);
+ }
+ e.vx=(e.x-px)/dt;e.vy=(e.y-py)/dt;
+ if(e.retreat||e.hp<=0)return;
+ const inPosition=e.y>0&&Math.abs(e.y-c.y)<(close?24:95)&&dist(c,e)<(close?44:136);
+ if(!inPosition){e.warning=false;return}
+ e.cd-=dt;e.warning=e.cd<.65;
+ if(e.cd<=0){
+  if(e.k==='looter'){hurt(c,cfg.damage,c.supplies>0?10:0);if(!s.ended){msg(c.kind==='freight'?'LOOTER RAID · freight under attack':'LOOTER RAID · train under attack');ring(c.x,c.y,'#ffaf75',15)}}
+  else if(e.k==='drill'){hurt(c,cfg.damage);if(!s.ended)ring(c.x,c.y,'#ffad70',14)}
+  else hostile(e,c,cfg.damage,e.k==='airship'?103:126);
+  e.cd=cfg.delay;e.warning=false
+ }
+}
+function projectileHit(b,e,px,py){
+ const dx=b.x-px,dy=b.y-py,len=dx*dx+dy*dy,t=len?clamp(((e.x-px)*dx+(e.y-py)*dy)/len,0,1):0;
+ const rx=e.k==='boss'?29:e.k==='airship'?15:e.event?12:11,ry=e.k==='boss'?19:12;
+ return Math.abs(e.x-(px+t*dx))<rx&&Math.abs(e.y-(py+t*dy))<ry
+}
 function update(dt){
- s.t+=dt;const engine=s.cars[0];s.comboTime=Math.max(0,s.comboTime-dt);s.damageCombo=Math.max(0,(s.damageCombo||0)-dt);s.boostCombo=Math.max(0,s.boostCombo-dt);s.cooldown=Math.max(0,s.cooldown-dt);s.fuel=clamp(s.fuel+dt*.02-(s.boost?dt*.1/1.33*[0,1,.66,.33][save.boost]:0),0,1);if(s.boost&&s.fuel<=.01){s.boost=false;s.cooldown=5;s.fuel=0;msg('Boost exhausted · cooling down')}
+ if(dt<=0)return;
+ s.t+=dt;const engine=s.cars[0];s.damageCombo=Math.max(0,(s.damageCombo||0)-dt);s.boostCombo=Math.max(0,s.boostCombo-dt);s.cooldown=Math.max(0,s.cooldown-dt);s.fuel=clamp(s.fuel+dt*(s.boost?-.17*([0,1,.66,.33][save.boost]||1):.02),0,1);if(s.boost&&s.fuel<=.01){s.boost=false;s.cooldown=5;s.fuel=0;msg('Boost exhausted · cooling down')}
  s.ramp=clamp(s.ramp+dt*((s.boost||s.boostCombo>0)&&!s.gate?.5:-1),0,1);
  const speed=s.gate?0:(42)*(engine.hp/engine.max<.35?.65:engine.hp/engine.max<.65?.85:1)*(1+1.5*s.ramp);
  s.running=speed;const previous=s.d;if(s.d<s.r.len)s.scroll=(s.scroll+speed*dt)%8192;s.d=Math.min(s.r.len,s.d+speed*dt);alignCars();
  const pulse=Math.floor(s.d/9);if(pulse!==Math.floor(previous/9))railBeat(pulse%2===0);
  const check=Math.min(3,Math.floor(s.d/s.r.len*4));if(check>s.checkpoint){s.checkpoint=check;msg('Checkpoint '+check+' reached');flag('CHECKPOINT '+check+' / 3');chime('checkpoint')}
- for(const k of save.owned)s.resources[k]=Math.min(100,s.resources[k]+dt*WEAPONS[k].regen*(1+.15*cab().resource));
- for(const e of s.enemies)e.targeted=false;
- for(const c of s.cars){c.flash=Math.max(0,c.flash-dt);c.cd-=dt;heal(c,dt);if(c.weapon!=='none'&&WEAPONS[c.weapon])c.charge=Math.min(100,c.charge+dt*WEAPONS[c.weapon].regen*(1+.15*c.resource));if(c.hp>0&&c.mar>0&&c.kind==='freight'&&c.cd<=0){const e=target(c);if(e&&fire(c,e,false))e.targeted=true;else if(c.weapon==='none'&&c.priority!=='None'){const e=s.enemies.find(e=>!e.event&&e.hp>0&&dist(c,e)<45);if(e){e.hp-=.8*c.mar;c.cd=.7;if(e.hp<=0)kill(e)}}}}
- for(const e of s.events)if(!e.done&&s.d>=e.d){e.done=true;obstacle(e.k)}
- if(s.d>=s.next&&s.d<s.r.len-90&&s.enemies.filter(e=>!e.event&&e.k!=='boss').length<8){const n=Math.random();spawn(s.index>0&&n<.13?'drill':n<.35?'airship':n<.58?'looter':n<.67&&s.index>0?'turret':'speeder');s.next=s.d+rnd(82,124)/(1+s.index*.10+(s.contract?.30:0))}
- const m=cab(),t=held!==null?s.aim:s.lock?target(m,true):null;if(t&&m.hp>0){m.angle=Math.atan2(t.y-m.y,t.x-m.x);if(m.cd<=0)fire(m,t,true)}
- for(const e of s.enemies){
-  if(e.hp<=0)continue;if(e.event){if(e.k==='generator')continue;e.y+=dt*speed*1.15;if(e.k!=='mail')e.x=trackRow(e.y).x;if(e.k!=='mail'&&e.y>=engine.y-14){hurt(engine,e.k==='charge'?32:e.k==='bridge'?40:22);e.hp=0;if(s.ended)return;msg('Track collision!')}else if(e.y>H+16)e.hp=0;continue}
-  e.age+=dt;e.cd-=dt;let c=s.cars[e.target];if(c.hp<=0){c=s.cars.find(v=>v.hp>0);if(!c)continue;e.target=c.i}
-  if(e.k==='boss'){e.x=X+Math.sin(e.age*.8)*67;e.y+=clamp(37-e.y,-30*dt,30*dt);if(e.cd<=0){for(const v of s.cars.filter(v=>v.hp>0).slice(0,e.hp<e.max/2?3:2))hostile(e,v,13);e.cd=e.hp<e.max/2?1.25:2.1}continue}
-  const tx=clamp(c.x+e.side*(e.k==='drill'?39:78)+Math.sin(e.age*1.6+e.phase)*12,14,W-14),ty=c.y+Math.sin(e.age*1.7+e.phase)*34;e.x+=clamp(tx-e.x,-55*dt,55*dt);e.y+=clamp(ty-e.y,-75*dt,75*dt);
-  if(e.cd<=0&&e.y>0&&Math.abs(e.y-c.y)<85){if(e.k==='looter'&&Math.abs(e.y-c.y)<24&&c.supplies){c.supplies=Math.max(0,c.supplies-12);msg('Looter stole supplies!')}hostile(e,c,e.k==='drill'?14:e.k==='airship'?10:e.k==='turret'?12:6);e.cd=e.k==='airship'?1.9:2.5}
+ const manualGun=cab(),requested=held!==null?s.aim:lockedTarget();
+ for(const k of save.owned){
+  const rate=s.overheat[k]?42:k===s.weapon?(requested?14:34):25;
+  s.resources[k]=Math.min(100,s.resources[k]+dt*rate*(1+.15*manualGun.resource));
+  if(s.overheat[k]&&s.resources[k]>=72)s.overheat[k]=false
  }
- for(const b of s.shots){b.x+=b.vx*dt;b.y+=b.vy*dt;b.life-=dt;if(b.life<=0)continue;for(const e of s.enemies){if(e.hp>0&&Math.abs(e.x-b.x)<(e.k==='boss'?29:e.k==='airship'?15:11)&&Math.abs(e.y-b.y)<(e.k==='boss'?19:12)){e.hp-=b.d;e.impact=.09;b.life=0;burst(e.x,e.y,b.color,3);if(e.hp<=0)kill(e);if(b.radius)for(const other of s.enemies){if(other!==e&&other.hp>0&&dist(e,other)<b.radius){other.hp-=b.d*.65;if(other.hp<=0)kill(other)}}break}}}
+ for(const e of s.enemies)e.targeted=false;
+ for(const c of s.cars){c.flash=Math.max(0,c.flash-dt);c.cd-=dt;heal(c,dt);if(c.weapon!=='none'&&WEAPONS[c.weapon])c.charge=Math.min(100,c.charge+dt*WEAPONS[c.weapon].regen*(1+.15*c.resource));if(c.hp>0&&c.mar>0&&c.kind==='freight'&&c.cd<=0){const e=target(c);if(e&&fire(c,predictedAim(c,e,WEAPONS[c.weapon].speed),false))e.targeted=true;else if(c.weapon==='none'&&c.priority!=='None'){const e=s.enemies.find(e=>!e.event&&e.hp>0&&dist(c,e)<45);if(e){e.hp-=.8*c.mar;c.cd=.7;if(e.hp<=0)kill(e)}}}}
+ for(const e of s.events)if(!e.done&&s.d>=e.d){e.done=true;obstacle(e.k)}
+ if(s.d<s.r.len&&!s.gate)sendWave();
+ const m=cab(),t=held!==null?s.aim:lockedTarget();
+ if(t&&m.hp>0){const a=held!==null?t:predictedAim(m,t,WEAPONS[s.weapon].speed);m.angle=Math.atan2(a.y-m.y,a.x-m.x);if(m.cd<=0)fire(m,a,true)}
+ for(const e of s.enemies){tickEnemy(e,dt,speed);if(s.ended)return}
+ for(const b of s.shots){const px=b.x,py=b.y;b.x+=b.vx*dt;b.y+=b.vy*dt;b.life-=dt;if(b.life<=0)continue;for(const e of s.enemies){if(e.hp>0&&projectileHit(b,e,px,py)){e.hp-=b.d;e.impact=.09;b.life=0;burst(e.x,e.y,b.color,3);if(e.hp<=0)kill(e);if(b.radius)for(const other of s.enemies){if(other!==e&&other.hp>0&&dist(e,other)<b.radius){other.hp-=b.d*.65;if(other.hp<=0)kill(other)}}break}}}
  for(const b of s.bad){b.x+=b.vx*dt;b.y+=b.vy*dt;b.life-=dt;if(b.life<=0)continue;for(const c of s.cars){if(c.hp>0&&hitCar(c,b)){b.life=0;hurt(c,b.d,b.cargo);break}}if(s.ended)return}
  for(const p of s.pickups){p.age+=dt;p.x+=(engine.x-p.x)*dt*5;p.y+=(engine.y-p.y)*dt*4;if(dist(p,engine)<9||p.age>1.4){p.collected=true;if(p.k==='gear'){s.bounty+=p.value;floatText(engine.x+17,engine.y-22,'+$'+p.value,'#ffe19b',1)}else{s.fuel=Math.min(1,s.fuel+p.value);floatText(engine.x-17,engine.y-15,'+ STEAM','#c6ebca',-1)}}}
  const live=b=>b.life>0&&b.x>-32&&b.x<W+32&&b.y>-32&&b.y<H+32;s.shots=s.shots.filter(live);s.bad=s.bad.filter(live);s.enemies=s.enemies.filter(e=>e.hp>0);s.pickups=s.pickups.filter(p=>!p.collected);
  for(const p of s.fx){p.x+=p.vx*dt;p.y+=p.vy*dt;p.life-=dt}s.fx=s.fx.filter(p=>p.life>0);
  const recovery=gateRecovery();if(recovery==='blocked'){finish(false,false,'Caboose lost. No crewed turret can clear the gate.');return}
  if(s.t>s.until){s.notice=s.gate?(recovery==='crew'?'Crew a turret in range. Set Target to Any.':'Destroy the remaining generators.'):s.d>=s.r.len?'Defeat the command dirigible!':'Protect the supplies and keep moving.';s.until=Infinity}
- if(s.d>=s.r.len&&(s.index!==2||s.bossDead))arrival(totalSupply()/capacity()>=.501)
+ if(s.d>=s.r.len&&(s.index!==2||s.bossDead))arrival(totalSupply()/capacity()>=MIN_DELIVERY);
+ else if(s.d>=s.r.len&&s.index===2&&!s.bossDead&&cab().hp<=0&&(!s.cars.some(c=>c.hp>0&&c.kind==='freight'&&c.mar>0)||!s.cars.some(c=>c.hp>0&&c.kind==='freight'&&WEAPONS[c.weapon])))finish(false,false,'No surviving gun crew can defeat the command airship.');
 }
-function finish(win,arrived=false,reason='',present=false){if(!active())return;s.ended=true;stopRail();held=null;const ratio=totalSupply()/capacity(),stars=win?1+(s.t<=s.r.par?1:0)+(ratio>=.85?1:0):0,bonus=win&&s.contract&&s.kills>=s.r.goal&&ratio>=.75?Math.floor(s.r.pay*.5):0,pay=win?Math.round(s.r.pay*ratio)+s.bounty+bonus+stars*35:Math.floor(s.bounty*.3);save.cash+=pay;if(win){save.stars[s.index]=Math.max(save.stars[s.index],stars);save.unlocked=Math.min(2,Math.max(save.unlocked,s.index+1))}if(s.mail&&!save.mail.includes(s.index))save.mail.push(s.index);persist();$('resultTitle').textContent=win?'DELIVERY COMPLETE':arrived?'DELIVERY FAILED':'EXPRESS LOST';$('results').dataset.win=String(win);$('stars').setAttribute('aria-label',stars+' of 3 stars');$('stars').innerHTML=Array.from({length:3},(_,i)=>'<span aria-hidden="true" style="--order:'+i+'">'+(i<stars?'★':'☆')+'</span>').join('');$('summary').textContent=s.r.name+(reason?' · '+reason:arrived&&!win?' · Less than half the supplies survived.':'');$('nextRoute').hidden=!win||s.index>=ROUTES.length-1;$('back').classList.toggle('primary',$('nextRoute').hidden);$('report').innerHTML=[['Time',Math.ceil(s.t)+'s'],['Supplies',totalSupply()+'/'+capacity()],['Enemies',s.kills],['Contract','$'+bonus],['Mail',s.mail?'Recovered':'Missing'],['Earnings','$'+pay]].map(([a,b])=>'<div><small>'+a+'</small><b>'+b+'</b></div>').join('');if(present){sync();s.transition={until:s.visual+.76,win};flag(win?'FREIGHT DELIVERED':'SHORT DELIVERY',win?'win':'danger',1);$('pause').disabled=true;$('lock').disabled=true;chime(win?'checkpoint':'alarm')}else revealResults(win)}
+function finish(win,arrived=false,reason='',present=false){if(!active())return;s.ended=true;stopRail();held=null;const ratio=totalSupply()/capacity(),stars=win?1+(s.t<=s.r.par?1:0)+(ratio>=.85?1:0):0,bonus=win&&s.contract&&s.kills>=s.r.goal&&ratio>=.75?Math.floor(s.r.pay*.5):0,pay=win?Math.round(s.r.pay*ratio)+s.bounty+bonus+stars*35:Math.floor(s.bounty*.3);save.cash+=pay;if(win){save.stars[s.index]=Math.max(save.stars[s.index],stars);save.unlocked=Math.min(2,Math.max(save.unlocked,s.index+1))}if(s.mail&&!save.mail.includes(s.index))save.mail.push(s.index);persist();$('resultTitle').textContent=win?'DELIVERY COMPLETE':arrived?'DELIVERY FAILED':'EXPRESS LOST';$('results').dataset.win=String(win);$('stars').setAttribute('aria-label',stars+' of 3 stars');$('stars').innerHTML=Array.from({length:3},(_,i)=>'<span aria-hidden="true" style="--order:'+i+'">'+(i<stars?'★':'☆')+'</span>').join('');$('summary').textContent=s.r.name+(reason?' · '+reason:arrived&&!win?' · Delivery below the 50.1% supply minimum.':'');$('nextRoute').hidden=!win||s.index>=ROUTES.length-1;$('back').classList.toggle('primary',$('nextRoute').hidden);$('report').innerHTML=[['Time',Math.ceil(s.t)+'s'],['Supplies',totalSupply()+'/'+capacity()],['Enemies',s.kills],['Contract','$'+bonus],['Mail',s.mail?'Recovered':'Missing'],['Earnings','$'+pay]].map(([a,b])=>'<div><small>'+a+'</small><b>'+b+'</b></div>').join('');if(present){sync();s.transition={until:s.visual+.76,win};flag(win?'FREIGHT DELIVERED':'SHORT DELIVERY',win?'win':'danger',1);$('pause').disabled=true;$('lock').disabled=true;chime(win?'checkpoint':'alarm')}else revealResults(win)}
 
 function revealResults(win){s.transition=null;$('pause').disabled=false;$('lock').disabled=false;show('results');if(win)chime('arrival');else sfx(85,.23,'triangle')}
 
@@ -420,7 +547,7 @@ function cactus(x,y){shadow(x-5,y-4,10,12);rect(x-3,y-12,6,23,'#344e36');rect(x-
 function rock(x,y){shadow(x-6,y-2,13,7);rect(x-6,y-2,11,7,'#8d6040');rect(x-4,y-4,9,6,'#b58357');rect(x-3,y-4,6,2,'#d1a16c');rect(x+3,y-1,4,4,'#91613e')}
 function building(x,y,oil){shadow(x-16,y-14,34,29);rect(x-15,y-13,30,26,'#48372c');rect(x-13,y-11,26,23,oil?'#697069':'#b77d4d');rect(x-15,y-13,30,6,oil?'#35453e':'#6d4131');for(let j=-12;j<14;j+=3)rect(x+j,y-10,1,20,oil?'#4f554b':'#98603c');for(let k=-10;k<12;k+=8){rect(x+k,y-3,5,6,'#342b23');rect(x+k+.5,y-2.5,4,1,'#d7a866')}rect(x-4,y+4,8,8,'#3b3029');if(oil){iron(x+5,y-29,6,17);brass(x+4,y-30,8,3);rect(x-11,y-20,9,7,'#465149');line(x-10,y-20,x-10,y-12,'#a48d62',1)}}
 const COUNTRY=[
- {base:'#c48e58',sand:['#ac7046','#d6a36b','#ebbb81'],ledge:['#754734','#a36342','#db9a5e'],landmarks:[[.045,'yard','FRONTIER DEPOT'],[.34,'ranch','DRY CREEK'],[.67,'water','WATER STOP'],[.93,'yard','CACTUS PLAINS']]},
+ {base:'#bc885b',sand:['#a46b49','#d4a16d','#e5b98a'],ledge:['#75483d','#a86b4b','#d69b6b'],landmarks:[[.045,'yard','FRONTIER DEPOT'],[.34,'ranch','DRY CREEK'],[.67,'water','WATER STOP'],[.93,'yard','CACTUS PLAINS']]},
  {base:'#b17b55',sand:['#a3644e','#c59162','#dca574'],ledge:['#653d39','#9b5643','#d28b61'],landmarks:[[.04,'yard','CANYON SIDING'],[.31,'ranch','COPPER RIDGE'],[.71,'water','TRESTLE CAMP'],[.94,'yard','COPPER CANYON']]},
  {base:'#82785f',sand:['#76664e','#968466','#b69b6b'],ledge:['#3f4140','#66604b','#a28b60'],landmarks:[[.045,'yard','OIL COUNTRY'],[.29,'water','PUMP STATION'],[.68,'mill','DIRIGIBAUS WORKS'],[.94,'mill','OILWORKS TERMINAL']]}
 ];
@@ -507,24 +634,28 @@ function twinButtes(){
  const y=s.d+BEND.anchor-112;
  if(y>-55&&y<H+14){const x=80;line(x,y,x,y+11,'#69452f',2);rect(x-20,y-8,40,9,'#4d3629');rect(x-19,y-7,38,7,'#d5a76b');pixelText('TWIN BUTTES',x-18,y-1.5,'#32231c')}
 }
+function scrub(x,y,seed){
+ const shade=['#82674b','#9b855b','#aa8961'][seed%3];rect(x-2,y+1,5,.7,'#795e4444');
+ line(x,y+1,x-2,y-2,shade,.65);line(x,y+1,x+2,y-3,shade,.7);line(x,y+1,x,y-4,'#c5a275',.65);
+}
 function terrain(){
  const land=s.r.land,country=COUNTRY[land];rect(0,0,W,H,country.base);countryLayer(country);const r0=Math.floor(s.scroll/40),off=s.scroll%40;
  for(let i=-1;i<11;i++){const y=i*40+off,n=((r0-i)%193+193)%193;
  for(let j=0;j<22;j++){let x=(n*73+j*53+9)%W,yy=y+(j*13)%39;if(Math.abs(x-X)>29){rect(x,yy,1+(j%4)*.5,.5,land===2?'#67604e':'#a77348');rect(x+.5,yy+1,1,.5,land===2?'#9b8f70':'#e0ab6d')}}
- if(land===0){if(n%2===0)cactus(17+n*27%72,y+13);if(n%3===0)cactus(174+n*17%60,y+27);if(n%9===0)building(44,y+14,false);rock(32+n*17%55,y+30);if(n%5===0)rock(185+n*11%60,y+9)}
+ if(land===0){for(const side of [-1,1]){const x=X+side*(67+n*7%47);scrub(x,y+6,n);if(n%3===0)scrub(x+side*9,y+9,n+1)}if(n%2===0)cactus(17+n*27%72,y+13);if(n%3===0)cactus(174+n*17%60,y+27);if(n%9===0)building(44,y+14,false);rock(32+n*17%55,y+30);if(n%5===0)rock(185+n*11%60,y+9)}
  if(land===1){for(const x of [2,231]){rect(x,y,23,40,'#784a37');rect(x+2,y+2,19,11,'#a56a43');rect(x+4,y+14,15,5,'#c68957');line(x+2,y+23,x+18,y+24,'#8d533b',2);rect(x+3,y+29,18,9,'#955b3c')}if(n%3===0)cactus(49,y+14);rock(58+n%21,y+24)}
  if(land===2){if(n%2===0)building(30,y+20,true);if(n%3===0)building(218,y+10,true);rect(0,y+38,W,.7,'#666352');if(n%4===0){iron(72,y+6,16,22);brass(75,y+4,10,4);line(80,y+22,96,y+22,'#3a433c',3)}}
  if(n%4===0){shadow(163,y+3,3,21);rect(164,y+3,2.5,19,'#684c36');rect(164.5,y+4,.5,17,'#be9b68');rect(158,y+3,14,2,'#684c36');for(const a of [159,170])rect(a,y+2,1.5,2,'#d3c3a1')}
  }
  routeLandmarks(country);
  if(land===0)twinButtes();
- const curveVisible=land===0&&s.d+BEND.anchor+24>BEND.start&&s.d+BEND.anchor-H-24<BEND.start+BEND.half*2;
+ const curveVisible=BENDS[land].some(([start,half])=>s.d+BEND.anchor+24>start&&s.d+BEND.anchor-H-24<start+half*2);
  if(curveVisible)curvedRails();else{
  rect(X-24,0,48,H,'#a17b54');rect(X-20,0,40,H,'#8a735b');
  for(let y=-14+s.scroll%14;y<H;y+=14){for(let j=0;j<9;j++){const x=X-19+j*4.5;rect(x,y+(j%3)*3,1.5,1,'#665b4b');rect(x+2,y+6,1,.5,'#b5a181')}rect(X-20,y,40,4.5,'#493b30');rect(X-20,y,40,1,'#ac8a60');rect(X-20,y+3.5,40,.7,'#2e2b25');for(const x of [X-12,X+10]){rect(x-2,y+1,5,2,'#4b4941');rect(x-1.5,y+1,.8,1,'#b6aa86')}}
  for(const x of [X-11,X+9]){rect(x,0,3,H,'#424940');rect(x+.5,0,1.5,H,'#c8c5ae');rect(x+1,0,.5,H,'#f2e2b6')}
  }
- if(s.gate){const y=s.cars[0].y-34;for(const x of [X-32,X+19]){iron(x,y-8,13,20);brass(x-1,y-9,15,4)}iron(X-21,y,42,7);for(let x=X-19;x<X+20;x+=6)rect(x,y+1,3,5,'#d5a352')}
+ if(s.gate){const y=s.cars[0].y-34,x0=trackRow(y).x;for(const x of [x0-32,x0+19]){iron(x,y-8,13,20);brass(x-1,y-9,15,4)}iron(x0-21,y,42,7);for(let x=x0-19;x<x0+20;x+=6)rect(x,y+1,3,5,'#d5a352')}
 }
 function turret(c,w){const recoil=motion.matches?0:Math.max(0,(c.kick||0)-.035)*14;const a=c.angle,x=c.x-Math.cos(a)*recoil,y=c.y-Math.sin(a)*recoil,tier=c.tier||1;iron(x-8.5,y-8.5,17,17);brass(x-7,y-7,14,14);iron(x-5.5,y-5.5,11,11);if(w==='tesla'){rect(x-4,y-4,8,8,'#547b7b');rect(x-2,y-2,4,4,'#d1ffec');for(let k=1;k<=3;k++){let bx=x+Math.cos(a)*k*4,by=y+Math.sin(a)*k*4;rect(bx-2,by-2,4,4,k%2?'#9ed8d4':'#465f5d')}}else{for(let j=0;j<Math.min(4,tier===3?4:tier);j++){const off=(j-(Math.min(4,tier===3?4:tier)-1)/2)*2.8,xx=x+Math.cos(a+Math.PI/2)*off,yy=y+Math.sin(a+Math.PI/2)*off;line(xx,yy,xx+Math.cos(a)*17,yy+Math.sin(a)*17,'#222a27',w==='tnt'?6:3.8);line(xx,yy,xx+Math.cos(a)*17,yy+Math.sin(a)*17,'#91948a',w==='tnt'?3:1.5)}if(w==='flame'){brass(x-10,y-5,4,10);brass(x+6,y-5,4,10)}if(w==='tnt'){rect(x-3,y-4,6,8,'#92543b');rect(x-3,y-1,6,1,'#e3b66a')}}
  rivet(x-6,y-6);rivet(x+4,y-6);rivet(x-6,y+4);rivet(x+4,y+4)}
@@ -603,7 +734,9 @@ function drawCar(c){const x=c.x,y=c.y,w=c.kind==='cab'?s.weapon:c.weapon;
  rect(x-18,y-18,2.5,36,'#754637');rect(x-18,y+18-36*c.hp/c.max,2.5,36*c.hp/c.max,c.hp/c.max<.35?'#ed795b':'#b5ce83');
  if(c.capacity){rect(x+16,y-18,1.5,36,'#594331');rect(x+16,y+18-36*c.supplies/c.capacity,1.5,36*c.supplies/c.capacity,'#efc371')}
  if(c.i===s.sel){line(x-20,y-22,x-14,y-22,'#fff2bc');line(x-20,y-22,x-20,y-16,'#fff2bc');line(x+14,y+22,x+20,y+22,'#fff2bc');line(x+20,y+16,x+20,y+22,'#fff2bc')}
- if(c.eng)rect(x+13,y-13,2.5,4,'#b7d67f');if(c.mar)rect(x+13,y-6,2.5,4,'#ebc075');}
+ if(c.eng)rect(x+13,y-13,2.5,4,'#b7d67f');if(c.mar)rect(x+13,y-6,2.5,4,'#ebc075');
+ if(c.kind==='cab'&&s.overheat[s.weapon]&&c.hp>0){const phase=motion.matches?0:(s.visual*16)%6;pixEllipse(x+2,y-18-phase,2.4,1.8,'#dcc5a788');pixelText('HOT',x-5,y-24,'#ffce98')}
+}
 function depotSprite(c){const node=document.createElement('canvas');node.width=76;node.height=100;node.setAttribute('aria-hidden','true');const prev=g;try{g=node.getContext('2d');g.imageSmoothingEnabled=false;g.setTransform(2,0,0,2,0,0);carBody({...c,x:19,y:26,hp:150,max:150,angle:-Math.PI/2,flash:0},c.kind==='cab'?'cannon':c.weapon,0,false,true)}finally{g=prev}return node}
 
 function drawDirigible(e){const x=e.x,y=e.y,b=e.k==='boss',rx=b?28:15,ry=b?18:11;
@@ -625,19 +758,43 @@ function drawDrill(e){const x=e.x,y=e.y,dir=e.side<0?1:-1;shadow(x-9,y-11,18,22)
  for(let j=0;j<13;j++){const half=Math.max(.5,5.5-j*.4),xx=x+dir*(8+j);rect(xx-.5,y-half,1,half*2,'#343c35');rect(xx-.5,y-half+.5,1,Math.max(.5,half*2-1),((j+spin)%4<2)?'#9da49a':'#6c756d');if((j+spin)%4===0)rect(xx-.5,y-half+.5,.5,Math.max(.5,half),'#c1c6b4')}
  rect(x+dir*21,y-.5,1,1,'#d7d5ba');
 }
+function drawRaider(e){
+ const x=e.x,y=e.y,side=e.side,k=e.k,loot=k==='looter',stationary=k==='turret';
+ if(stationary){shadow(x-12,y-12,24,24);iron(x-12,y-10,24,20);copper(x-8,y-8,16,16);iron(x-5,y-5,10,10);line(x,y,x-side*14,y,'#38433a',5);line(x,y-1,x-side*14,y-1,'#9fa89b',2);return}
+ if(loot){
+  shadow(x-11,y-11,22,22);iron(x-11,y-10,22,20);
+  for(const d of [-1,1])for(const q of [-1,1]){iron(x+d*10-2.5,y+q*6-3,5,6);rect(x+d*10-1,y+q*6-2,1,4,'#89866d')}
+  copper(x-8,y-9,16,7,true);panelMetal(x-6,y-8,12,5);rect(x-4,y-7,8,2,'#a1b7a5');
+  for(const dx of [-4,4]){brass(x+dx-3,y,6,8);line(x+dx-2,y+1,x+dx+2,y+7,'#6d472d',.7)}
+  line(x-side*7,y+3,x-side*14,y+3,'#323c35',3);line(x-side*14,y+3,x-side*16,y-1,'#e1b981',1.3);line(x-side*14,y+3,x-side*16,y+7,'#e1b981',1.3)
+ }else{
+  shadow(x-7,y-12,14,25);iron(x-3.5,y-13,7,9);iron(x-3.5,y+5,7,9);copper(x-4,y-7,8,15);rect(x-2,y-10,4,4,'#f7cc7e');
+  panelMetal(x-7,y-2,14,6);pixEllipse(x,y-1,3.3,3.4,'#d0a477');iron(x-4,y+1,8,4);line(x-side*4,y-1,x-side*13,y-1,'#303831',2.7);line(x-side*5,y-2,x-side*12,y-2,'#d6c6a2',.8)
+ }
+}
 function drawEnemy(e){const x=e.x,y=e.y,k=e.k;
  if(k==='mail'){shadow(x-8,y-5,16,10);rect(x-8,y-5,16,10,'#f2dfb3');line(x-8,y-5,x,y+1,'#8e5f42');line(x+8,y-5,x,y+1,'#8e5f42');rect(x+3,y-4,3,3,'#a34c3b');return}
- if(k==='generator'){shadow(x-11,y-12,22,24);iron(x-11,y-12,22,24);brass(x-8,y-9,16,18);for(let j=-6;j<=6;j+=3){rect(x+j,y-6,1.5,12,'#554c34');rect(x+j,y-5,.7,10,'#ffd37d')}rect(x-3,y-3,6,6,'#84ddd0');rect(x-1,y-2,2,4,'#edffee')}
+ if(k==='generator'){shadow(x-11,y-12,22,24);iron(x-11,y-12,22,24);brass(x-8,y-9,16,18);for(let j=-6;j<=6;j+=3){rect(x+j,y-6,1.5,12,'#554c34');rect(x+j,y-5,.7,10,'#ffd37d')}rect(x-3,y-3,6,6,'#84ddd0');rect(x-1,y-2,2,4,'#edffee');if(!motion.matches){const pulse=Math.floor(s.visual*7)%3;line(x-8,y+11,x+8,y+11,pulse?'#98e7cf':'#4d8b7e',.9)}}
  else if(e.event){shadow(x-13,y-6,26,12);iron(x-13,y-5,26,10);if(k==='charge'){rect(x-8,y-5,16,10,'#b54c36');rect(x-1,y-5,2,10,'#e0c47d');rect(x+4,y-8,3,3,'#f5c56a')}else if(k==='bridge'||k==='switch'){brass(x-3,y-12,6,17);rect(x-6,y-13,12,7,'#a84c38');rect(x-4,y-12,8,3,'#e5a05a')}else for(let j=-12;j<12;j+=5){rect(x+j,y-7,2,14,'#d2a86b');rivet(x+j,y-5)}return}
  else if(k==='airship'||k==='boss')drawDirigible(e);
  else if(k==='drill')drawDrill(e);
- else{shadow(x-8,y-11,16,22);panelMetal(x-8,y-11,16,22);copper(x-6,y-9,12,18,k==='looter');panelMetal(x-5,y-7,10,7);rect(x-3,y-5,6,3,'#86978a');for(const a of [-9,6]){iron(x+a,y-7,4,5);iron(x+a,y+4,4,6)}iron(x-3,y+1,6,6);line(x,y+3,x-e.side*12,y+3,'#343d34',2.5)}
+ else drawRaider(e);
  const w=k==='boss'?52:19;rect(x-w/2,y-(k==='boss'?24:17),w,2,'#6f3f32');rect(x-w/2,y-(k==='boss'?24:17),w*e.hp/e.max,2,'#eac47a')}
+function attackWarning(e){
+ if(!e.warning||e.event||e.hp<=0||e.retreat)return;
+ const c=s.cars[e.target];if(!c||c.hp<=0)return;
+ const color=e.k==='looter'?'#ffe29b':'#ffa587';
+ const range=dist(e,c),steps=Math.max(1,Math.floor(range/7));
+ g.globalAlpha=.75;
+ for(let i=0;i<steps;i++){const a=i/steps,b=(i+.43)/steps;line(e.x+(c.x-e.x)*a,e.y+(c.y-e.y)*a,e.x+(c.x-e.x)*b,e.y+(c.y-e.y)*b,color,.9)}
+ g.globalAlpha=1;rect(e.x-2,e.y-24,4,8,'#3d2b22');rect(e.x-1,e.y-23,2,4,color);rect(e.x-1,e.y-18,2,1.5,color);
+}
 function draw(){
  // Translate only the landscape+sprites; inputs and gauges remain in world coordinates.
  const shake=motion.matches?0:s.shake*7;
  rect(0,0,W,H,'#352720');g.save();g.translate(shake*Math.sin(s.visual*99),shake*Math.cos(s.visual*111)*.6);
  terrain();drawCouplers();for(const c of s.cars)drawCar(c);atmosphere();
+ for(const e of s.enemies)attackWarning(e);
  for(const e of s.enemies){drawEnemy(e);if(e.impact>0&&!motion.matches){const r=e.k==='boss'?15:8;g.globalAlpha=e.impact*5;line(e.x-r,e.y-4,e.x+r,e.y+4,'#fff2cd',1.5);g.globalAlpha=1}}
  for(const c of s.cars)if(c.kick>.068&&c.hp>0){
   const a=c.angle,x=c.x+Math.cos(a)*17,y=c.y+Math.sin(a)*17;
@@ -650,9 +807,10 @@ function draw(){
  for(const p of s.fx)rect(p.x,p.y,p.life>.2?1.5:.8,p.life>.2?1.5:.8,p.color);
  g.restore();feedback();
  if(s.impact>0&&!motion.matches){g.globalAlpha=s.impact*1.5;rect(0,4,2,H-4,'#b34a2d');rect(W-2,4,2,H-4,'#b34a2d');g.globalAlpha=1;}
- if(held!==null){const a=s.aim;line(a.x-6,a.y,a.x-2,a.y,'#fff0b7');line(a.x+2,a.y,a.x+6,a.y,'#fff0b7');line(a.x,a.y-6,a.x,a.y-2,'#fff0b7');line(a.x,a.y+2,a.x,a.y+6,'#fff0b7')}
+ if(held!==null||s.lock){const a=held!==null?s.aim:lockedTarget();if(a){line(a.x-6,a.y,a.x-2,a.y,'#fff0b7');line(a.x+2,a.y,a.x+6,a.y,'#fff0b7');line(a.x,a.y-6,a.x,a.y-2,'#fff0b7');line(a.x,a.y+2,a.x,a.y+6,'#fff0b7')}}
  if(save.radar){rect(5,7,34,26,'#252e28aa');rect(5,7,34,1,'#b69c66');for(const e of s.enemies.filter(e=>!e.event))rect(7+e.x/W*29,9+clamp(e.y/H,0,1)*22,1.5,1.5,'#ee8b5d');rect(21,19,2,3,'#eac47a')}
  rect(0,0,W,4,'#4c4034');rect(0,0,W*s.d/s.r.len,4,'#edc17d');for(let i=1;i<=3;i++)rect(W*i/4,0,.7,4,'#392c22');if(s.gate)pixelText('GATE LOCKED',104,11);if(s.boost||s.boostCombo>0)pixelText('FULL STEAM',5,42)}
 function frame(now){const dt=last?clamp((now-last)/1000,0,.05):0;last=now;if(s?.transition){fxClock(dt);if(s.visual>=s.transition.until)revealResults(s.transition.win);else draw()}else if(active()){if(!s.paused){fxClock(dt);update(dt);ui+=dt;if(ui>.12&&active()){sync();ui=0}}if(active()||s?.transition)draw()}requestAnimationFrame(frame)}
 show('depot');depot();tab('equipment');requestAnimationFrame(frame);
 </script></body></html>
+
